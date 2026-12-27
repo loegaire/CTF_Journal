@@ -1,4 +1,0 @@
-Volatility 3 Framework 2.28.2
-
-PageVAddr	PagePAddr	MappingAddr	Index	DumpSafe	Flags	Output File
-

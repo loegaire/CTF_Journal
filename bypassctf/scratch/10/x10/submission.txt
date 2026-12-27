@@ -1,5 +1,0 @@
-Use only complete measurement groups from the latest recording generation, in chronological order.
-
-Concatenate the samples as six unsigned 16-bit little-endian words per sample: serial, ADC0, ADC1, ADC2, ADC3, T1 total. No separators or padding.
-
-Flag: BYPASS_CTF{lowercase SHA-256 hex digest of the resulting byte stream}

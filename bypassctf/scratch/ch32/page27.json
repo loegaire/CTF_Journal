@@ -1,1 +1,0 @@
-{"id":"A27","record":"Divisor residue","specification":"F splits into distinct linear factors. An unknown degree-four monic divisor G of F divides Q-R over F257. Return G coefficients in ascending order.","observations":{"p":257,"F":[230,111,35,140,135,137,56,204,211,1],"Q":[54,119,81,34,166,15,150,164,117,58,161,65],"R":[180,200,107,46]}}

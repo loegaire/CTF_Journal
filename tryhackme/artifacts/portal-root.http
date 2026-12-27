@@ -1,0 +1,58 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.12.3
+Date: Sun, 06 Dec 2026 17:52:50 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1654
+Connection: close
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cypher Creek Ransom Portal</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>❄ The Yeti's Ransom Portal ❄</h1>
+  <p class="lede">
+    Your files are gone. Every villager's are. But the Bandit Yeti is a
+    showman at heart. Beat his game and your files come back, free.
+  </p>
+
+  <div class="sheriff">
+    <p><strong>Sheriff Hashley:</strong> "Five years now. I've watched every
+    soul in this town line up for that game. Not one has ever won. Doesn't
+    stop the kids queuing up again the next morning, though. Maybe you'll be
+    the one. Maybe you won't. Either way, good luck."</p>
+  </div>
+
+  <div id="game-panel">
+    <div class="hud">
+      <span>Score: <span id="score">0</span></span>
+      <button id="start-btn">Play</button>
+    </div>
+    <div id="grid">
+      <div class="cell" data-i="0"></div>
+      <div class="cell" data-i="1"></div>
+      <div class="cell" data-i="2"></div>
+      <div class="cell" data-i="3"></div>
+      <div class="cell" data-i="4"></div>
+      <div class="cell" data-i="5"></div>
+      <div class="cell" data-i="6"></div>
+      <div class="cell" data-i="7"></div>
+      <div class="cell" data-i="8"></div>
+    </div>
+    <p class="hint">Click the Yeti before he vanishes.</p>
+
+    <div id="game-over" class="hidden">
+      <p>Game over. Final score: <span id="final-score">0</span></p>
+      <button id="retry-btn">Try again</button>
+    </div>
+    <p id="result-message"></p>
+  </div>
+</div>
+<script src="/static/sha256.js"></script>
+<script src="/static/game.js"></script>
+</body>
+</html>

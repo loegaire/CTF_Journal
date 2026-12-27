@@ -1,2 +1,0 @@
-dead-air 200 1625
-sanity 200 1625

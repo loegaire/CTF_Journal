@@ -1,1 +1,0 @@
-Dispatch log exported by the gate clerk. Clock source UTC. A seal is printed on each dispatch; VOIDED rows never authorize a transfer.

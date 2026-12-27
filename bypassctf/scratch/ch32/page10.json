@@ -1,1 +1,0 @@
-{"id":"A10","record":"Curve witness","specification":"Toy curve y\u00b2=x\u00b3+a*x+b over F65537. Given point G and four points kG, each unique k in [0,15999]. Return scalar vector in target order. Infinity is null.","observations":{"p":65537,"a":2,"b":3,"G":[53959,48954],"points":[[3994,20547],[25491,35617],[40356,34540],[8015,23431]]}}

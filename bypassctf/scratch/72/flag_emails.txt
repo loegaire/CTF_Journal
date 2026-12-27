@@ -1,2 +1,0 @@
-BYPASS_CTF{test}
-BYPASS_CTF{test}

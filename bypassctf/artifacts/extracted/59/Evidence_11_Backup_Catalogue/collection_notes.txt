@@ -1,1 +1,0 @@
-Multiple snapshots per key were expected. Resolve the reconstructed archive key and revision, then apply the blackout rule in relay_blackout.txt. Hash is of the exact archived member bytes. UNVERIFIED snapshots may be captured drafts or abandoned transactions; later VERIFIED snapshots may be recovery material.

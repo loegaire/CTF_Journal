@@ -1,1 +1,0 @@
-{"id":"A22","record":"Intersecting cyclic witnesses","specification":"Rows: [prime modulus p, prime order q, base g of order q, witness g^N mod p]. 0\u2264N<product of all q. Recover N as JSON integer.","observations":{"rows":[[10091,1009,9389,6492],[2027,1013,1753,249],[2039,1019,485,510],[10211,1021,7388,4394],[2063,1031,1083,1452],[4133,1033,2961,3639],[4157,1039,216,2331]]}}

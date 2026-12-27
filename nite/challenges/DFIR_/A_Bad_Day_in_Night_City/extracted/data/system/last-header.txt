@@ -1,7 +1,0 @@
-Build: google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.043/12960925:userdebug/dev-keys
-Hardware: goldfish_x86_64
-Revision: 0
-Bootloader: unknown
-Radio: 1.0.0.0
-Kernel: Linux version 6.6.50-android15-8-g8adecb593e9b-ab12525588 (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Fri Oct 18 23:59:20 UTC 2024
-

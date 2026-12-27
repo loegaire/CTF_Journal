@@ -1,9 +1,0 @@
-https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL
-https://encrypted-tbn1.gstatic.com/faviconV2?url=https://senstay.vn&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL
-https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.facebook.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL
-https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.instagram.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL
-https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.klook.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL
-https://encrypted-tbn2.gstatic.com/faviconV2?url=https://vnexpress.net&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL
-https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL
-https://encrypted-tbn1.gstatic.com/faviconV2?url=https://senstay.vn&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL
-https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.facebook.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL

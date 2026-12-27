@@ -1,1 +1,0 @@
-Bitstream image of a 1.44 MiB FAT12 recorder volume, no partition table. Files are committed LOCAL recorder entries, not proof of a downstream archive transaction. The FAT timestamps use UTC with two-second precision. Match volume + record_tag + capture_id from the relay transfer. Do not execute or modify any recovered data.

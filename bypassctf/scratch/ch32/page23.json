@@ -1,1 +1,0 @@
-{"id":"A23","record":"Irreducible factor register","specification":"A monic degree-fourteen polynomial splits into seven distinct monic irreducible quadratics over F31. Return their constant-first coefficient lists sorted lexicographically.","observations":{"p":31,"polynomial":[22,9,25,20,10,15,24,27,9,15,27,30,23,19,1]}}

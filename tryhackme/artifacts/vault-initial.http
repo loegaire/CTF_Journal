@@ -1,0 +1,14 @@
+HTTP/1.1 302 FOUND
+Server: Werkzeug/3.1.9 Python/3.12.3
+Date: Sun, 06 Dec 2026 17:59:34 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 189
+Location: /
+Vary: Cookie
+Connection: close
+
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/">/</a>. If not, click the link.

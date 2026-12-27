@@ -1,4 +1,0 @@
-session rtt 0.56s {"sessionId": "467334c0-c0ce-44d5-85e6-7f0c970d1b47", "phase": "playing", "seconds": -1798356753, "letters": ["N", "Q"]}
-eval allPassed True playing
-LOCK 0.13s 200 {"locked": true, "length": 131, "secondsAllowed": 105}
-CONFIRM 0.13s 400 {"error": "Suspicious instant submission detected. Type your password normally."}

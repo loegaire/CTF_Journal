@@ -1,1 +1,0 @@
-BYPASS_CTF{ashen_testament_f2bb92ca22d2d6683f745cf3da6b7e86}

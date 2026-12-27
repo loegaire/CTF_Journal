@@ -1,0 +1,46 @@
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: text/html; charset=utf-8
+Content-Length: 1736
+ETag: W/"6c8-04AyGe35hp2YHikomAFdf3wUW9E"
+Set-Cookie: connect.sid=s%3AbqQKzg4cMDo0cUTJDFbkmeIHjxY9DkZT.nVtdKjz0HRSaOKgzAhpcpWTmJDCF5BAaO78uTxE5Gnk; Path=/; HttpOnly
+Date: Sat, 19 Dec 2026 16:48:15 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      *{box-sizing:border-box}
+      body{margin:0;padding:2.5rem 1.5rem;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(circle at 20% -10%,#3b1f6e 0%,#140a24 60%);color:#f5ead6;min-height:100vh}
+      h1{font-size:2.9rem;font-weight:800;letter-spacing:-.03em;margin:0 0 1.6rem;background:linear-gradient(90deg,#ff5fa2,#ffd24a 50%,#7df2a6);-webkit-background-clip:text;background-clip:text;color:transparent}
+      form{margin:0 0 1.1rem}
+      form>div{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+      input[type=text]{flex:1;min-width:220px;padding:.72rem .95rem;border:0;border-radius:999px;background:#241640;color:#f5ead6;font-size:1rem;outline:2px solid transparent}
+      input[type=text]:focus{outline-color:#7df2a6}
+      input[type=text]::placeholder{color:#a894c9}
+      input[type=submit]{padding:.72rem 1.5rem;border:0;border-radius:999px;font-weight:700;cursor:pointer;background:#7df2a6;color:#140a24;font-size:.95rem}
+      ul{list-style:none;padding:0;margin:1.6rem 0;display:flex;flex-direction:column;gap:.55rem}
+      li{padding:.8rem 1rem;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);font-weight:600;word-break:break-word}
+    </style>
+  </head>
+  <body>
+    <h1>Notes</h1>
+    <form id="create" action="/new" method="post">
+      <div>
+        <input type="text" name="note" required />
+        <input type="submit" value="Create" />
+      </div>
+    </form>
+    <ul>
+      
+    </ul>
+    <form action="/" method="get">
+      <div>
+        <input type="text" name="query" />
+        <input type="submit" value="Search" />
+      </div>
+    </form>
+  </body>
+</html>

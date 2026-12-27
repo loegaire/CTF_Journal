@@ -1,1 +1,0 @@
-{"id":"A38","record":"Dilated coefficient register","specification":"Q(t)=P(s*t) over F257. Return [s,[P(s*i) for i=1..7]].","observations":{"p":257,"P":[27,155,171,46,247,160,73,29],"Q":[27,161,83,44,131,174,111,21]}}

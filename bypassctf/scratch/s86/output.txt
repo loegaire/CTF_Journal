@@ -1,5 +1,0 @@
-VANTAGE cipher capture
-The message begins with the ASCII header 'vantage-markets:' (16 bytes).
-
-nonce  = 7c7d270478f4b00bbab4afb4
-cipher = f5c366776ce3985e0899f49503e30799c1fb58425ed7a23031befdca47a0635ab0fd6b327decce013a9eb295ea1543eab3da576f3ceace4717a7e48cad2f7d40b290315c7cf1ce0154cbf583

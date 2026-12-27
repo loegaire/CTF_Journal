@@ -1,1 +1,0 @@
-{"blocks":[{"name":{"block":"b-page_type_search-by-image__link","mods":{}},"params":{"originalImageUrl":"https://avatars.mds.yandex.net/get-images-cbir/2246024/tTjLTxsXjah-39sHuDsn-A1511/orig","cbirId":"2246024/tTjLTxsXjah-39sHuDsn-A1511"}}],"cnt":"pageview_candidate"}

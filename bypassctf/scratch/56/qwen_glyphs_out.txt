@@ -1,34 +1,0 @@
-Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 126/729 [00:00<00:00, 1034.60it/s]Loading weights:  32%|███▏      | 230/729 [00:00<00:00, 674.15it/s] Loading weights:  42%|████▏     | 304/729 [00:00<00:00, 589.73it/s]Loading weights:  53%|█████▎    | 387/729 [00:00<00:00, 649.21it/s]Loading weights:  63%|██████▎   | 456/729 [00:00<00:00, 632.63it/s]Loading weights:  76%|███████▋  | 556/729 [00:00<00:00, 729.05it/s]Loading weights:  87%|████████▋ | 637/729 [00:00<00:00, 729.67it/s]Loading weights: 100%|██████████| 729/729 [00:01<00:00, 724.36it/s]
-=== band U
-u1 'L' 'L'
-u2 'H' 'A'
-u3 'P' 'P'
-u4 'T' 'Triangle'
-u5 'Z' 'Z'
-u6 'Z' 'Z'
-u7 'F' 'F'
-u8 'A' 'F'
-u9 'J' 'J'
-u10 'E' 'E'
-u11 'T' 'T'
-u12 'S' 'S'
-u13 'L' 'F'
-u14 'F' 'F'
-u15 'F' 'F'
-u16 'L' 't'
-u17 'T' 'Triangle'
-u18 'T' 'T'
-u19 'J' 'J'
-=== band L
-l1 'E' 'E'
-l2 'E' 'u'
-l3 'Z' 'Z'
-l4 'J' 'J'
-l5 'Z' 'Z'
-l6 'P' 'P'
-l7 'D' 'd'
-l8 'E' 'E'
-l9 'L' 'a'
-l10 'J' 'J'
-l11 'B' 'B'
-l12 'S' 'S'

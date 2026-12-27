@@ -1,1 +1,0 @@
-["CJ", "window", "globalThis", "constructor", "decrypt", "encrypt", "deriveKey", "deriveBits", "TextEncoder", "TextDecoder", "btoa", "atob", "fetch", "JSON", "Uint8Array", "crypto", "subtle", "BLACKBOX", "derivedKey", "sharedSecret", "privateKey", "publicKey", "keyPair", "generateKey", "exportKey", "importKey", "encryptData", "decryptData", "aadBytes", "plaintext", "ciphertext"]

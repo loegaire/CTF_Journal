@@ -1,1 +1,0 @@
-{"id":"A18","record":"Formal inverse","specification":"Find G with zero constant such that F(G(t))\u2261t modulo t^19 over F257. Return nineteen constant-first coefficients.","observations":{"p":257,"F":[0,218,139,205,188,194,51,136,98,13,167,5,241,146,129,16,15,245,133],"truncation":19}}

@@ -1,0 +1,40 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.12.3
+Date: Sun, 06 Dec 2026 18:01:32 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1073
+Vary: Cookie
+Connection: close
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cypher Stream — File Recovery</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>❄ Impossible. But here you are. ❄</h1>
+  <p class="lede">
+    Nobody wins the Yeti's game. Nobody. The prize vault opened for you
+    anyway — and the Yeti, showman that he is, keeps his word. The Cypher
+    Stream still holds every file it swallowed. Name a household and the relay
+    will pull their files back out of the stream and restore them.
+  </p>
+
+  <p class="flag">THM{never_trust_a_client_side_scoreboard}</p>
+
+  <div id="recover-panel">
+    <h2>File recovery</h2>
+    <p class="hint">Enter a household to recover its files from the Cypher Stream.</p>
+    <form id="recover-form">
+      <input type="text" id="household" name="household" placeholder="e.g. creekside_inn" autocomplete="off">
+      <button type="submit">Recover</button>
+    </form>
+    <pre id="recover-output"></pre>
+  </div>
+</div>
+<script src="/static/vault.js"></script>
+</body>
+</html>

@@ -1,7 +1,0 @@
-{
- "82": {
-  "flag": "BYPASS_CTF{YOu_GOt_FlaG}",
-  "status": "verified",
-  "note": "majority-vote assembly of 5 PNGs ordered i,am,a,good,boy via sky-edge continuity; LSB RGB row-major MSB-first yields flag"
- }
-}

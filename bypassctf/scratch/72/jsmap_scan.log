@@ -1,3 +1,0 @@
-paths 283
-HIT 200 /assets/app.js.map '{"file":"internal-app.js","sources":["internal-app.js"],"sourcesContent":["// internal-app.js  (renderer worker / invite service)\\n// Config values (SIGN_KEY_PART, INSTANCE_SEED) come from this service\'s /config.\\n// The release channel is NOT in con'
-DONE

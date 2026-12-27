@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.12.3
+Date: Sun, 06 Dec 2026 17:59:34 GMT
+Content-Type: application/json
+Content-Length: 69
+Vary: Cookie
+Set-Cookie: session=eyJ3b24iOnRydWV9.axWihg.4dnR3BBovfD4TUThCwK5Ux5wqOs; HttpOnly; Path=/
+Connection: close
+
+{"message":"That's... not supposed to happen.","ok":true,"won":true}

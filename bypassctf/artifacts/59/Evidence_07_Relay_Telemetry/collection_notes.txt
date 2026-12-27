@@ -1,1 +1,0 @@
-Passive capture of local UDP 48100 telemetry (Ethernet link type). Payloads are serialized event records. Recorder 192.0.2.30 sends ACK/NACK replies; REQUEST and RETRY originate at 192.0.2.10. Only ACK records the accepted write. Capture ID and scanner station identify a transfer. All addresses are synthetic documentation ranges.

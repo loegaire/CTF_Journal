@@ -1,5 +1,0 @@
-05:57:20 BYPASS_CTF{Byron_Smith_2016_USA} -> {'success': True, 'data': {'status': 'incorrect', 'message': 'Incorrect'}} status: incorrect
-05:58:06 BYPASS_CTF{Byron_Smith_2016_US} -> {'success': True, 'data': {'status': 'incorrect', 'message': 'Incorrect'}} status: incorrect
-05:58:54 BYPASS_CTF{Byron Smith_2016_USA} -> {'success': True, 'data': {'status': 'incorrect', 'message': 'Incorrect'}} status: incorrect
-05:59:39 BYPASS_CTF{Byron Smith_2016_US} -> {'success': True, 'data': {'status': 'incorrect', 'message': 'Incorrect'}} status: incorrect
-06:00:25 BYPASS_CTF{byron_smith_2016_usa} -> {'success': True, 'data': {'status': 'incorrect', 'message': 'Incorrect'}} status: incorrect
