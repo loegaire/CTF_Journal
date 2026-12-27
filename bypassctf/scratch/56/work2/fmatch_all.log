@@ -1,0 +1,27 @@
+fonts 4943
+0.588 bbh-bogle-v1-latin-regular.ttf {'B': np.float64(0.66), 'P': np.float64(0.49), 'A': np.float64(0.54), 'S': np.float64(0.64), 'E': np.float64(0.51), 'U': np.float64(0.7)}
+0.587 seymour-one-v25-latin-regular.ttf {'B': np.float64(0.65), 'P': np.float64(0.49), 'A': np.float64(0.53), 'S': np.float64(0.62), 'E': np.float64(0.51), 'U': np.float64(0.71)}
+0.587 joyful-turkey__0.ttf {'B': np.float64(0.67), 'P': np.float64(0.5), 'A': np.float64(0.56), 'S': np.float64(0.57), 'E': np.float64(0.51), 'U': np.float64(0.71)}
+0.586 jersey-20-v4-latin-regular.ttf {'B': np.float64(0.69), 'P': np.float64(0.46), 'A': np.float64(0.54), 'S': np.float64(0.62), 'E': np.float64(0.51), 'U': np.float64(0.69)}
+0.584 concert-one-v24-latin-regular.ttf {'B': np.float64(0.65), 'P': np.float64(0.46), 'A': np.float64(0.57), 'S': np.float64(0.6), 'E': np.float64(0.51), 'U': np.float64(0.72)}
+0.584 dangrek-v33-latin-regular.ttf {'B': np.float64(0.65), 'P': np.float64(0.46), 'A': np.float64(0.56), 'S': np.float64(0.6), 'E': np.float64(0.51), 'U': np.float64(0.72)}
+0.584 zany-route__0.ttf {'B': np.float64(0.66), 'P': np.float64(0.48), 'A': np.float64(0.53), 'S': np.float64(0.62), 'E': np.float64(0.5), 'U': np.float64(0.71)}
+0.582 pinky-show__0.ttf {'B': np.float64(0.65), 'P': np.float64(0.55), 'A': np.float64(0.56), 'S': np.float64(0.59), 'E': np.float64(0.52), 'U': np.float64(0.63)}
+0.582 londrina-solid-v19-latin-regular.ttf {'B': np.float64(0.66), 'P': np.float64(0.48), 'A': np.float64(0.53), 'S': np.float64(0.59), 'E': np.float64(0.52), 'U': np.float64(0.71)}
+0.581 showzee__0.ttf {'B': np.float64(0.65), 'P': np.float64(0.51), 'A': np.float64(0.54), 'S': np.float64(0.56), 'E': np.float64(0.55), 'U': np.float64(0.67)}
+0.581 golden-varsity__0.ttf {'B': np.float64(0.68), 'P': np.float64(0.47), 'A': np.float64(0.52), 'S': np.float64(0.61), 'E': np.float64(0.51), 'U': np.float64(0.7)}
+0.581 jersey-25-v4-latin-regular.ttf {'B': np.float64(0.7), 'P': np.float64(0.47), 'A': np.float64(0.51), 'S': np.float64(0.63), 'E': np.float64(0.5), 'U': np.float64(0.67)}
+0.581 jersey-15-v4-latin-regular.ttf {'B': np.float64(0.68), 'P': np.float64(0.47), 'A': np.float64(0.55), 'S': np.float64(0.62), 'E': np.float64(0.5), 'U': np.float64(0.66)}
+0.581 shablagoo__0.ttf {'B': np.float64(0.64), 'P': np.float64(0.56), 'A': np.float64(0.59), 'S': np.float64(0.57), 'E': np.float64(0.49), 'U': np.float64(0.63)}
+0.579 vicky-chow__0.ttf {'B': np.float64(0.56), 'P': np.float64(0.51), 'A': np.float64(0.58), 'S': np.float64(0.6), 'E': np.float64(0.54), 'U': np.float64(0.68)}
+0.579 coiny-v17-latin-regular.ttf {'B': np.float64(0.64), 'P': np.float64(0.49), 'A': np.float64(0.52), 'S': np.float64(0.61), 'E': np.float64(0.51), 'U': np.float64(0.7)}
+0.579 hany-trial__1.ttf {'B': np.float64(0.68), 'P': np.float64(0.48), 'A': np.float64(0.51), 'S': np.float64(0.6), 'E': np.float64(0.51), 'U': np.float64(0.69)}
+0.579 hany-trial__0.ttf {'B': np.float64(0.68), 'P': np.float64(0.48), 'A': np.float64(0.51), 'S': np.float64(0.61), 'E': np.float64(0.51), 'U': np.float64(0.69)}
+0.578 caacupe-one-v2-latin-regular.ttf {'B': np.float64(0.69), 'P': np.float64(0.47), 'A': np.float64(0.51), 'S': np.float64(0.59), 'E': np.float64(0.49), 'U': np.float64(0.71)}
+0.578 alfa-slab-one-v21-latin-regular.ttf {'B': np.float64(0.63), 'P': np.float64(0.53), 'A': np.float64(0.56), 'S': np.float64(0.62), 'E': np.float64(0.51), 'U': np.float64(0.62)}
+0.578 messe-muenchen__0.ttf {'B': np.float64(0.66), 'P': np.float64(0.47), 'A': np.float64(0.53), 'S': np.float64(0.62), 'E': np.float64(0.54), 'U': np.float64(0.65)}
+0.577 quarterback-2__1.ttf {'B': np.float64(0.63), 'P': np.float64(0.46), 'A': np.float64(0.53), 'S': np.float64(0.6), 'E': np.float64(0.56), 'U': np.float64(0.68)}
+0.577 peppy-pegasus__0.ttf {'B': np.float64(0.6), 'P': np.float64(0.47), 'A': np.float64(0.55), 'S': np.float64(0.62), 'E': np.float64(0.56), 'U': np.float64(0.66)}
+0.576 quarterback-2__0.ttf {'B': np.float64(0.64), 'P': np.float64(0.46), 'A': np.float64(0.53), 'S': np.float64(0.59), 'E': np.float64(0.56), 'U': np.float64(0.68)}
+0.576 rowdies-v19-latin-regular.ttf {'B': np.float64(0.64), 'P': np.float64(0.48), 'A': np.float64(0.51), 'S': np.float64(0.64), 'E': np.float64(0.52), 'U': np.float64(0.67)}
+DONE

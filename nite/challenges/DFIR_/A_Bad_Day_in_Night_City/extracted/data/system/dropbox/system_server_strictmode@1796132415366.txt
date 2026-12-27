@@ -1,0 +1,27 @@
+SystemUptimeMs: 5989576
+Process: unknown
+Build: google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.043/12960925:userdebug/dev-keys
+System-App: true
+Uptime-Millis: 5989482
+Loop-Violation-Number: 1
+Duration-Millis: 94
+
+android.os.strictmode.DiskReadViolation
+	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1683)
+	at java.io.UnixFileSystem.getBooleanAttributes(UnixFileSystem.java:301)
+	at java.io.File.isDirectory(File.java:859)
+	at com.android.server.wm.LaunchParamsPersister.loadLaunchParams(LaunchParamsPersister.java:130)
+	at com.android.server.wm.LaunchParamsPersister.onUnlockUser(LaunchParamsPersister.java:120)
+	at com.android.server.wm.ActivityTaskSupervisor.onUserUnlocked(ActivityTaskSupervisor.java:486)
+	at com.android.server.wm.ActivityTaskManagerService$Lifecycle.onUserUnlocked(ActivityTaskManagerService.java:1210)
+	at com.android.server.SystemServiceManager.onUser(SystemServiceManager.java:572)
+	at com.android.server.SystemServiceManager.onUser(SystemServiceManager.java:512)
+	at com.android.server.SystemServiceManager.onUser(SystemServiceManager.java:507)
+	at com.android.server.SystemServiceManager.onUserUnlocked(SystemServiceManager.java:425)
+	at com.android.server.am.UserController.handleMessage(UserController.java:3490)
+	at android.os.Handler.dispatchMessage(Handler.java:103)
+	at android.os.Looper.loopOnce(Looper.java:232)
+	at android.os.Looper.loop(Looper.java:317)
+	at android.os.HandlerThread.run(HandlerThread.java:85)
+	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+

@@ -1,0 +1,1 @@
+{"id":"A07","record":"Cyclic field witness","specification":"For each witness y, find the unique exponent x in [0,p-2] with g^x=y mod p. This is a small simulated prime-field experiment. Return four exponents in listed order.","observations":{"p":1000000007,"g":5,"witnesses":[480340278,901749981,386514407,726971823]}}

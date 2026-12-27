@@ -1,0 +1,1324 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-27T12:41:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 7047919868,
+  "lat": 18.6186748,
+  "lon": 73.8699487,
+  "tags": {
+    "addr:district": "Pune",
+    "addr:full": "Sai Park,Sr.No-84, Dighi Bhosari Road,Dighi P",
+    "addr:postcode": "411015",
+    "addr:state": "Maharashtra",
+    "amenity": "hospital",
+    "check_date": "2026-03-14",
+    "name": "Rode Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7079665725,
+  "lat": 18.6167297,
+  "lon": 73.8737755,
+  "tags": {
+    "addr:district": "Pune",
+    "addr:full": "No:201/5 Hutajma Chowk, Alandi Road Bhosari",
+    "addr:postcode": "411039",
+    "addr:state": "Maharashtra",
+    "amenity": "hospital",
+    "check_date": "2026-03-14",
+    "name": "Om Hospital, Pune",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7605292325,
+  "lat": 18.6330601,
+  "lon": 73.8750908,
+  "tags": {
+    "bus": "yes",
+    "name": "Magzine Chowk",
+    "network": "PMPML",
+    "operator": "PMPML",
+    "public_transport": "stop_position",
+    "ref": "2952",
+    "wikidata": "Q7260109",
+    "wikimedia_commons": "Category:Pune Mahanagar Parivahan Mahamandal Limited",
+    "wikipedia": "en:Pune Mahanagar Parivahan Mahamandal Limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7628764450,
+  "lat": 18.6339646,
+  "lon": 73.8747511,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "departures_board": "yes",
+    "highway": "bus_stop",
+    "name": "Magzine Chowk",
+    "network": "PMPML",
+    "operator": "PMPML",
+    "public_transport": "platform",
+    "ref": "5636",
+    "shelter": "yes",
+    "wikidata": "Q7260109",
+    "wikipedia": "en:Pune Mahanagar Parivahan Mahamandal Limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7628764451,
+  "lat": 18.6339611,
+  "lon": 73.8748030,
+  "tags": {
+    "bus": "yes",
+    "name": "Magzine Chowk",
+    "network": "PMPML",
+    "operator": "PMPML",
+    "public_transport": "stop_position",
+    "ref": "5636",
+    "wikidata": "Q7260109",
+    "wikimedia_commons": "Category:Pune Mahanagar Parivahan Mahamandal Limited",
+    "wikipedia": "en:Pune Mahanagar Parivahan Mahamandal Limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7628764452,
+  "lat": 18.6338373,
+  "lon": 73.8748982,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "name": "Magzine Chowk",
+    "network": "PMPML",
+    "operator": "PMPML",
+    "public_transport": "platform",
+    "ref": "2951",
+    "shelter": "no",
+    "wikidata": "Q7260109",
+    "wikipedia": "en:Pune Mahanagar Parivahan Mahamandal Limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7628764453,
+  "lat": 18.6338535,
+  "lon": 73.8749404,
+  "tags": {
+    "bus": "yes",
+    "name": "Magzine Chowk",
+    "network": "PMPML",
+    "operator": "PMPML",
+    "public_transport": "stop_position",
+    "ref": "2951",
+    "wikidata": "Q7260109",
+    "wikimedia_commons": "Category:Pune Mahanagar Parivahan Mahamandal Limited",
+    "wikipedia": "en:Pune Mahanagar Parivahan Mahamandal Limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7628764454,
+  "lat": 18.6330548,
+  "lon": 73.8751346,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "yes",
+    "highway": "bus_stop",
+    "name": "Magzine Chowk",
+    "network": "PMPML",
+    "operator": "PMPML",
+    "public_transport": "platform",
+    "ref": "2952",
+    "shelter": "no",
+    "wikidata": "Q7260109"
+  }
+},
+{
+  "type": "node",
+  "id": 7628764455,
+  "lat": 18.6330979,
+  "lon": 73.8743942,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "yes",
+    "highway": "bus_stop",
+    "name": "Magzine Chowk",
+    "network": "PMPML",
+    "operator": "PMPML",
+    "public_transport": "platform",
+    "ref": "5636",
+    "shelter": "no",
+    "wikidata": "Q7260109",
+    "wikipedia": "en:Pune Mahanagar Parivahan Mahamandal Limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7628764456,
+  "lat": 18.6331779,
+  "lon": 73.8743500,
+  "tags": {
+    "bus": "yes",
+    "name": "Magzine Chowk",
+    "network": "PMPML",
+    "operator": "PMPML",
+    "public_transport": "stop_position",
+    "ref": "5636",
+    "wikidata": "Q7260109",
+    "wikimedia_commons": "Category:Pune Mahanagar Parivahan Mahamandal Limited",
+    "wikipedia": "en:Pune Mahanagar Parivahan Mahamandal Limited"
+  }
+},
+{
+  "type": "node",
+  "id": 10603276031,
+  "lat": 18.6164408,
+  "lon": 73.8755910,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "411015",
+    "addr:street": "Sant Dyaneshwar Marg",
+    "name": "Ramchandra Gaikwad School and College"
+  }
+},
+{
+  "type": "node",
+  "id": 10603578220,
+  "lat": 18.6227121,
+  "lon": 73.8738776,
+  "tags": {
+    "addr:city": "PUNE",
+    "addr:housenumber": "Dighi",
+    "addr:postcode": "411015",
+    "addr:street": "Alandi Road",
+    "amenity": "place_of_worship",
+    "check_date": "2026-03-14",
+    "name": "Daata Temple",
+    "religion": "hindu"
+  }
+},
+{
+  "type": "node",
+  "id": 11898658698,
+  "lat": 18.6214926,
+  "lon": 73.8744157,
+  "tags": {
+    "amenity": "fast_food",
+    "check_date": "2026-03-14",
+    "name": "सुदामा भेळ",
+    "name:en": "Sudama Bhel",
+    "name:mr": "सुदामा भेळ",
+    "phone": "+91 90490 22220; +91 95277 76111"
+  }
+},
+{
+  "type": "node",
+  "id": 11898658699,
+  "lat": 18.6216578,
+  "lon": 73.8743867,
+  "tags": {
+    "check_date": "2026-03-14",
+    "name": "तापकीर भाजी",
+    "name:en": "Tapkir Bhaaji",
+    "name:mr": "तापकीर भाजी",
+    "shop": "greengrocer"
+  }
+},
+{
+  "type": "node",
+  "id": 13159065294,
+  "lat": 18.6210545,
+  "lon": 73.8734873,
+  "tags": {
+    "addr:city": "PUNE",
+    "addr:district": "Pune",
+    "addr:housenumber": "Sr No 82/7, Walke Nagar Kamalraj Haridwar Society,",
+    "addr:postcode": "411015",
+    "addr:street": "Sant Dyaneshwar Marg",
+    "check_date": "2026-03-14",
+    "name": "Ajit 360 Virtual Tours Photography",
+    "office": "advertising_agency",
+    "opening_hours": "24/7",
+    "phone": "+91 9762105756",
+    "website": "https://ajit360view.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13380465651,
+  "lat": 18.6131481,
+  "lon": 73.8729335,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Dighi Bus Stop",
+    "public_transport": "platform",
+    "ref": "S12"
+  }
+},
+{
+  "type": "node",
+  "id": 13380496883,
+  "lat": 18.6134271,
+  "lon": 73.8727986,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Dighi Bus Stop",
+    "public_transport": "platform",
+    "ref": "S29"
+  }
+},
+{
+  "type": "node",
+  "id": 13392333096,
+  "lat": 18.6369364,
+  "lon": 73.8747603,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mauli Nagar",
+    "operator": "PMPML",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13392357058,
+  "lat": 18.6327382,
+  "lon": 73.8749615,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Magzine Chowk",
+    "operator": "PMPML",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14493149769,
+  "lat": 18.6134600,
+  "lon": 73.8731700,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:country": "IN",
+    "addr:full": "SR NO 165/166/167/170 TO 171, STORE ROOM 04, WALKPUNE CITY, Pune M Corp, Pune, 411015",
+    "addr:postcode": "411015",
+    "addr:state": "Maharashtra",
+    "brand": "Delhivery",
+    "description": "Book courier and cargo services at Delhivery. Send parcels across India and internationally, with home pickup or drop-off at our center. We also offer logistics and packers and movers.",
+    "name": "Delhivery Courier and Cargo",
+    "note": "Operational on all 7 days of the week from 10 AM to 7 PM",
+    "office": "courier",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "operator": "Delhivery",
+    "website": "https://www.delhivery.com/locations"
+  }
+},
+{
+  "type": "way",
+  "id": 23026356,
+  "center": {
+    "lat": 18.6340734,
+    "lon": 73.8749168
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Jnaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 106620396,
+  "center": {
+    "lat": 18.5966642,
+    "lon": 73.8458605
+  },
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "landuse": "military",
+    "name": "College of Military Engineering"
+  }
+},
+{
+  "type": "way",
+  "id": 121993345,
+  "center": {
+    "lat": 18.5995311,
+    "lon": 73.8946870
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Ward 1"
+  }
+},
+{
+  "type": "way",
+  "id": 313866315,
+  "center": {
+    "lat": 18.6203388,
+    "lon": 73.8704336
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Banacha Odha-Dighi Road",
+    "oneway": "no",
+    "source": "Bing",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 313866316,
+  "center": {
+    "lat": 18.6061816,
+    "lon": 73.8730814
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "no",
+    "source": "Bing",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 313866319,
+  "center": {
+    "lat": 18.6223225,
+    "lon": 73.8696082
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Bhosari-Dighi Road",
+    "oneway": "no",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 359536535,
+  "center": {
+    "lat": 18.6308455,
+    "lon": 73.8728531
+  },
+  "tags": {
+    "addr:city": "Pimpri-Chinchwad",
+    "addr:district": "Pune",
+    "addr:housenumber": "Gajanan Maharaj Nagar",
+    "addr:postcode": "411015",
+    "addr:street": "Bhosari - Alandi Road",
+    "building": "apartments",
+    "building:flats": "13",
+    "building:levels": "3",
+    "name": "Shivdhara Apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 359536904,
+  "center": {
+    "lat": 18.6215098,
+    "lon": 73.8719913
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Tanish Samruddhi"
+  }
+},
+{
+  "type": "way",
+  "id": 369956910,
+  "center": {
+    "lat": 18.6256841,
+    "lon": 73.8666379
+  },
+  "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "Bharat Mata Nagar, Ganesh Colony No. 1",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 448130024,
+  "center": {
+    "lat": 18.6166055,
+    "lon": 73.8720707
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Shramik Nagar Road"
+  }
+},
+{
+  "type": "way",
+  "id": 477877743,
+  "center": {
+    "lat": 18.6277528,
+    "lon": 73.8745215
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 477896054,
+  "center": {
+    "lat": 18.6130888,
+    "lon": 73.8997687
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "D. N Parande Road",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 478285596,
+  "center": {
+    "lat": 18.6362036,
+    "lon": 73.8747724
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 814138937,
+  "center": {
+    "lat": 18.6348477,
+    "lon": 73.8749873
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 814138949,
+  "center": {
+    "lat": 18.6266142,
+    "lon": 73.8746443
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 814138951,
+  "center": {
+    "lat": 18.6328151,
+    "lon": 73.8748757
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Jnaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 814138952,
+  "center": {
+    "lat": 18.6322788,
+    "lon": 73.8748532
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Jnaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 814145149,
+  "center": {
+    "lat": 18.6250678,
+    "lon": 73.8743903
+  },
+  "tags": {
+    "highway": "construction",
+    "name": "BRTS",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 814145152,
+  "center": {
+    "lat": 18.6317054,
+    "lon": 73.8747327
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Alandi Road",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 814145153,
+  "center": {
+    "lat": 18.6444757,
+    "lon": 73.8792818
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Alandi Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 814145154,
+  "center": {
+    "lat": 18.6395152,
+    "lon": 73.8777287
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Alandi Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 814145155,
+  "center": {
+    "lat": 18.6201616,
+    "lon": 73.8742633
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 814145811,
+  "center": {
+    "lat": 18.6327637,
+    "lon": 73.8747849
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Alandi Road",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 815215715,
+  "center": {
+    "lat": 18.6144398,
+    "lon": 73.8733077
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 815215716,
+  "center": {
+    "lat": 18.6195559,
+    "lon": 73.8742610
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 815215718,
+  "center": {
+    "lat": 18.6202672,
+    "lon": 73.8741512
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 815215719,
+  "center": {
+    "lat": 18.6207773,
+    "lon": 73.8741530
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Jnaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 815215720,
+  "center": {
+    "lat": 18.6221880,
+    "lon": 73.8741713
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Jnaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 815215721,
+  "center": {
+    "lat": 18.6206522,
+    "lon": 73.8742726
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 815215723,
+  "center": {
+    "lat": 18.6188337,
+    "lon": 73.8742436
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 815215724,
+  "center": {
+    "lat": 18.6195616,
+    "lon": 73.8741345
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 815215726,
+  "center": {
+    "lat": 18.6187044,
+    "lon": 73.8741009
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 815215728,
+  "center": {
+    "lat": 18.6181627,
+    "lon": 73.8741925
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 815215729,
+  "center": {
+    "lat": 18.6170101,
+    "lon": 73.8740183
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 815215730,
+  "center": {
+    "lat": 18.6184214,
+    "lon": 73.8742182
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 815215731,
+  "center": {
+    "lat": 18.6144123,
+    "lon": 73.8733940
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 815215732,
+  "center": {
+    "lat": 18.6171634,
+    "lon": 73.8739400
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 823477648,
+  "center": {
+    "lat": 18.6294505,
+    "lon": 73.8686803
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Bhosari - Alandi Road",
+    "name:mr": "भोसरी - आळंदी रस्ता",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 859180191,
+  "center": {
+    "lat": 18.6243618,
+    "lon": 73.8742103
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Alandi Road",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 859195156,
+  "center": {
+    "lat": 18.6267101,
+    "lon": 73.8657278
+  },
+  "tags": {
+    "highway": "track",
+    "name": "Banacha Odha-Dighi Road",
+    "oneway": "no",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 1254835330,
+  "center": {
+    "lat": 18.6360476,
+    "lon": 73.8739635
+  },
+  "tags": {
+    "building": "school",
+    "name": "Shri Sayajinath Maharaj Highschool"
+  }
+},
+{
+  "type": "way",
+  "id": 1271885050,
+  "center": {
+    "lat": 18.6231587,
+    "lon": 73.9031939
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "D. N Parande Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1272046657,
+  "center": {
+    "lat": 18.6358461,
+    "lon": 73.8731349
+  },
+  "tags": {
+    "building": "school",
+    "name": "Shri Sayajinath Maharaj Highscool"
+  }
+},
+{
+  "type": "way",
+  "id": 1272048837,
+  "center": {
+    "lat": 18.6379521,
+    "lon": 73.8740329
+  },
+  "tags": {
+    "building": "school",
+    "name": "Gnyanaba Sopanrao Mojhe School"
+  }
+},
+{
+  "type": "way",
+  "id": 1302256711,
+  "center": {
+    "lat": 18.6311091,
+    "lon": 73.8746987
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Alandi Road",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1303040665,
+  "center": {
+    "lat": 18.6383373,
+    "lon": 73.8752154
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1303040666,
+  "center": {
+    "lat": 18.6375424,
+    "lon": 73.8747638
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1303040667,
+  "center": {
+    "lat": 18.6387574,
+    "lon": 73.8758344
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1303040668,
+  "center": {
+    "lat": 18.6375020,
+    "lon": 73.8749335
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Sant Dyaneshwar Marg",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1313450928,
+  "center": {
+    "lat": 18.6394210,
+    "lon": 73.8759875
+  },
+  "tags": {
+    "alt_name": "Alandi Road",
+    "alt_name:mr": "आळंदी रस्ता",
+    "highway": "primary",
+    "name": "Sant Dyaneshwar Marg Flyover",
+    "name:etymology:wikidata": "Q1033695",
+    "name:mr": "संत ज्ञानेश्वर मार्ग उड्डाणपूल",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1410329848,
+  "center": {
+    "lat": 18.6170472,
+    "lon": 73.8695977
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Purple Bloom Society",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1410341630,
+  "center": {
+    "lat": 18.6238283,
+    "lon": 73.8691779
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "B U Bhandari Skyline",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1411775296,
+  "center": {
+    "lat": 18.6217894,
+    "lon": 73.8687954
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Kamalraj Shivdarshan",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1412254392,
+  "center": {
+    "lat": 18.6210621,
+    "lon": 73.8755559
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Tanish Icon",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1412486714,
+  "center": {
+    "lat": 18.6208224,
+    "lon": 73.8779823
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Polite Panorama",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1413530127,
+  "center": {
+    "lat": 18.6274977,
+    "lon": 73.8711440
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Dynamic Logistic Trade Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1421946634,
+  "center": {
+    "lat": 18.6286801,
+    "lon": 73.8747834
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Alandi Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1432554045,
+  "center": {
+    "lat": 18.6163298,
+    "lon": 73.8729325
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Shramik Nagar Road"
+  }
+},
+{
+  "type": "way",
+  "id": 1490047117,
+  "center": {
+    "lat": 18.6260697,
+    "lon": 73.8671270
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Banacha Odha-Dighi Road",
+    "oneway": "no",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 1506714674,
+  "center": {
+    "lat": 18.6332623,
+    "lon": 73.8744471
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Bhosari - Alandi Road",
+    "name:mr": "भोसरी - आळंदी रस्ता",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1506714675,
+  "center": {
+    "lat": 18.6331649,
+    "lon": 73.8743379
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Bhosari - Alandi Road",
+    "name:mr": "भोसरी - आळंदी रस्ता",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1525048752,
+  "center": {
+    "lat": 18.6321786,
+    "lon": 73.8730594
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Bhosari - Alandi Road",
+    "name:mr": "भोसरी - आळंदी रस्ता",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1525048753,
+  "center": {
+    "lat": 18.6318924,
+    "lon": 73.8726708
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Bhosari - Alandi Road",
+    "name:mr": "भोसरी - आळंदी रस्ता",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1525048754,
+  "center": {
+    "lat": 18.6326934,
+    "lon": 73.8737377
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Bhosari - Alandi Road",
+    "name:mr": "भोसरी - आळंदी रस्ता",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1537942721,
+  "center": {
+    "lat": 18.6337924,
+    "lon": 73.8748388
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Alandi Road",
+    "oneway": "no"
+  }
+}
+
+  ]
+}

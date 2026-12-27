@@ -1,0 +1,121 @@
+{
+ "text": "Enter game text | Rule 10 | Rule 5 | Rule 9 | Rule 8 | Rule 7 | Rule 6 | Rule 4 | Rule 3 | Rule 2 | Rule 1",
+ "value": "goSanity-VII-Vheck2026\u20b8\u20be9999993JunePreacherZ8BWHOZ8BWHW28donereasonstop2884HWZABWHWZABUHW8TEN3exWEWaexwP2kh8bOSHSKE05HSKE05H3ISKEWH",
+ "rules": [
+  {
+   "id": "Rule 10",
+   "passed": false,
+   "body": "Rule 10",
+   "imgs": [
+    "rule-prompt-img",
+    "captcha-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 5",
+   "passed": false,
+   "body": "Rule 5",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 9",
+   "passed": true,
+   "body": "Rule 9",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 8",
+   "passed": true,
+   "body": "Rule 8",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 7",
+   "passed": true,
+   "body": "Rule 7",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 6",
+   "passed": true,
+   "body": "Rule 6",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 4",
+   "passed": true,
+   "body": "Rule 4",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 3",
+   "passed": true,
+   "body": "Rule 3",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 2",
+   "passed": true,
+   "body": "Rule 2",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 1",
+   "passed": true,
+   "body": "Rule 1",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  }
+ ],
+ "buttons": [
+  {
+   "t": "",
+   "cls": "icon-btn",
+   "disabled": false
+  }
+ ],
+ "inputs": [
+  {
+   "id": "entry",
+   "cls": "password-input",
+   "value": "goSanity-VII-Vheck2026\u20b8\u20be9999993JunePreacherZ8BWHOZ8BWHW28donereasonstop2884HWZAB"
+  }
+ ],
+ "svgs": 0,
+ "signTexts": []
+}
+SAVED: [{"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_02_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_04_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_05_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_06_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_07_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_08_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_09_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_10_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_11_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_12_rule-prompt-img.png", "cls": "rule-prompt-img"}]
+[00:54:33] Rule 10: 'Your password must include this CAPTCHA:'
+[00:54:42] captcha: ocr= CEW25e vlm= 9Ew352
+[00:54:42] captcha variants: 20
+[00:56:01] rule attempt failed
+[00:56:02] Rule 10: 'Your password must include this CAPTCHA:'
+[00:56:10] captcha: ocr= cEwz5e vlm= cEWz5a
+[00:56:10] captcha variants: 64

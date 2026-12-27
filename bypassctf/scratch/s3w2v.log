@@ -1,0 +1,239 @@
+{
+ "text": "Enter game text | Rule 10 | Rule 5 | Rule 9 | Rule 8 | Rule 7 | Rule 6 | Rule 4 | Rule 3 | Rule 2 | Rule 1",
+ "value": "goSanity-VII-Vheck2026\u20b8\u20be9999993JunePreacherZ8BWHOZ8BWHW28donereasonstop2884HWZABWHWZABUHW8TEN3exWEWaexwP2kh8bOSHSKE05HSKE05H3ISKEWH",
+ "rules": [
+  {
+   "id": "Rule 10",
+   "passed": false,
+   "body": "Rule 10",
+   "imgs": [
+    "rule-prompt-img",
+    "captcha-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 5",
+   "passed": false,
+   "body": "Rule 5",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 9",
+   "passed": true,
+   "body": "Rule 9",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 8",
+   "passed": true,
+   "body": "Rule 8",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 7",
+   "passed": true,
+   "body": "Rule 7",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 6",
+   "passed": true,
+   "body": "Rule 6",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 4",
+   "passed": true,
+   "body": "Rule 4",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 3",
+   "passed": true,
+   "body": "Rule 3",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 2",
+   "passed": true,
+   "body": "Rule 2",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 1",
+   "passed": true,
+   "body": "Rule 1",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  }
+ ],
+ "buttons": [
+  {
+   "t": "",
+   "cls": "icon-btn",
+   "disabled": false
+  }
+ ],
+ "inputs": [
+  {
+   "id": "entry",
+   "cls": "password-input",
+   "value": "goSanity-VII-Vheck2026\u20b8\u20be9999993JunePreacherZ8BWHOZ8BWHW28donereasonstop2884HWZAB"
+  }
+ ],
+ "svgs": 0,
+ "signTexts": []
+}
+SAVED: [{"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_02_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_04_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_05_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_06_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_07_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_08_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_09_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_10_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_11_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_60_12_rule-prompt-img.png", "cls": "rule-prompt-img"}]
+[00:40:21] Rule 10: 'Your password must include this CAPTCHA:'
+[00:40:29] captcha: ocr=  vlm= 6Ew25p
+[00:40:38] rule attempt failed
+[00:40:39] Rule 10: 'Your password must include this CAPTCHA:'
+[00:40:47] captcha: ocr= cEwz5e vlm= cEw25e
+[00:40:57] rule attempt failed
+[00:40:59] Rule 10: 'Your password must include this CAPTCHA:'
+[00:41:08] captcha: ocr= cEw25e vlm= cEwZ5e
+[00:41:17] rule attempt failed
+[00:41:19] Rule 10: 'Your password must include this CAPTCHA:'
+[00:41:27] captcha: ocr= CEwz5e vlm= cEw25e
+[00:41:36] rule attempt failed
+[00:41:38] Rule 10: 'Your password must include this CAPTCHA:'
+[00:41:47] captcha: ocr= CEw25e vlm= 65w25e
+[00:41:56] rule attempt failed
+[00:41:58] Rule 10: 'Your password must include this CAPTCHA:'
+[00:42:06] captcha: ocr= CEwz5e vlm= 525e
+[00:42:15] rule attempt failed
+[00:42:17] Rule 10: 'Your password must include this CAPTCHA:'
+[00:42:26] captcha: ocr= cEu25e vlm= 2511759
+[00:42:38] rule attempt failed
+[00:42:40] Rule 10: 'Your password must include this CAPTCHA:'
+[00:42:48] captcha: ocr= CEW25e vlm= cEw25e
+[00:42:57] rule attempt failed
+[00:42:59] Rule 10: 'Your password must include this CAPTCHA:'
+[00:43:08] captcha: ocr= CEUZ vlm= C5W25e
+[00:43:17] rule attempt failed
+[00:43:19] Rule 10: 'Your password must include this CAPTCHA:'
+[00:43:27] captcha: ocr= CEw25e vlm= cEwZ56
+[00:43:36] rule attempt failed
+[00:43:38] Rule 10: 'Your password must include this CAPTCHA:'
+[00:43:47] captcha: ocr= CEWZ5 vlm= 654321
+[00:43:55] rule attempt failed
+[00:43:57] Rule 10: 'Your password must include this CAPTCHA:'
+[00:44:06] captcha: ocr= CE025e vlm= 061216
+[00:44:15] rule attempt failed
+[00:44:17] Rule 10: 'Your password must include this CAPTCHA:'
+[00:44:26] captcha: ocr= CEW25e vlm= 0Ew35e
+[00:44:35] rule attempt failed
+[00:44:37] Rule 10: 'Your password must include this CAPTCHA:'
+[00:44:46] captcha: ocr= 2430 vlm= cEw35e
+[00:44:54] rule attempt failed
+[00:44:56] Rule 10: 'Your password must include this CAPTCHA:'
+[00:45:05] captcha: ocr= cEw25e vlm= cEw25e
+[00:45:14] rule attempt failed
+[00:45:16] Rule 10: 'Your password must include this CAPTCHA:'
+[00:45:24] captcha: ocr=  vlm= cEw252
+[00:45:33] rule attempt failed
+[00:45:35] Rule 10: 'Your password must include this CAPTCHA:'
+[00:45:44] captcha: ocr= cEW25e vlm= 6Ew35e
+[00:45:53] rule attempt failed
+[00:45:55] Rule 10: 'Your password must include this CAPTCHA:'
+[00:46:03] captcha: ocr= 252 vlm= 9Fw352
+[00:46:13] rule attempt failed
+[00:46:15] Rule 10: 'Your password must include this CAPTCHA:'
+[00:46:23] captcha: ocr= CEwz5e vlm= GWZ5p
+[00:46:31] rule attempt failed
+[00:46:33] Rule 10: 'Your password must include this CAPTCHA:'
+[00:46:43] captcha: ocr=  vlm= cEwz5s
+[00:46:52] rule attempt failed
+[00:46:54] Rule 10: 'Your password must include this CAPTCHA:'
+[00:47:05] captcha: ocr= CEWZ vlm= cEwZSe
+[00:47:13] rule attempt failed
+[00:47:15] Rule 10: 'Your password must include this CAPTCHA:'
+[00:47:24] captcha: ocr= CEW25 vlm= 65w25e
+[00:47:32] rule attempt failed
+[00:47:34] Rule 10: 'Your password must include this CAPTCHA:'
+[00:47:43] captcha: ocr= CEw25e vlm= Gewitz
+[00:47:52] rule attempt failed
+[00:47:54] Rule 10: 'Your password must include this CAPTCHA:'
+[00:48:02] captcha: ocr=  vlm= 3Ew35e
+[00:48:11] rule attempt failed
+[00:48:13] Rule 10: 'Your password must include this CAPTCHA:'
+[00:48:22] captcha: ocr= CEw25e vlm= 6Ewz59
+[00:48:31] rule attempt failed
+[00:48:33] Rule 10: 'Your password must include this CAPTCHA:'
+[00:48:41] captcha: ocr= CEW2 vlm= cEwZS9
+[00:48:51] rule attempt failed
+[00:48:53] Rule 10: 'Your password must include this CAPTCHA:'
+[00:49:02] captcha: ocr= cEW25e vlm= cEW25a
+[00:49:11] rule attempt failed
+[00:49:13] Rule 10: 'Your password must include this CAPTCHA:'
+[00:49:22] captcha: ocr= 252030 vlm= 0Ew35e
+[00:49:31] rule attempt failed
+[00:49:33] Rule 10: 'Your password must include this CAPTCHA:'
+[00:49:42] captcha: ocr= cEwz5e vlm= 0EWZ52
+[00:49:51] rule attempt failed
+[00:49:53] Rule 10: 'Your password must include this CAPTCHA:'
+[00:50:01] captcha: ocr= 06025e vlm= aEw5e
+[00:50:10] rule attempt failed
+[00:50:12] Rule 10: 'Your password must include this CAPTCHA:'
+[00:50:21] captcha: ocr= CEw25e vlm= 6618259
+[00:50:32] rule attempt failed
+[00:50:33] Rule 10: 'Your password must include this CAPTCHA:'
+[00:50:42] captcha: ocr= CEw25e vlm= cEwT5a
+[00:50:51] rule attempt failed
+[00:50:52] Rule 10: 'Your password must include this CAPTCHA:'
+[00:51:01] captcha: ocr= 252430 vlm= 66W359
+[00:51:11] rule attempt failed
+[00:51:13] Rule 10: 'Your password must include this CAPTCHA:'
+[00:51:22] captcha: ocr= CEW25e vlm= gEwZ5o
+[00:51:31] rule attempt failed
+[00:51:33] Rule 10: 'Your password must include this CAPTCHA:'
+[00:51:42] captcha: ocr= cEw25e vlm= cEw25e
+[00:51:51] rule attempt failed
+[00:51:53] Rule 10: 'Your password must include this CAPTCHA:'
+[00:52:02] captcha: ocr= CEW25e vlm= 6EWZ5e
+[00:52:12] rule attempt failed
+[00:52:14] Rule 10: 'Your password must include this CAPTCHA:'
+[00:52:23] captcha: ocr= cEW25e vlm= cEwZa
+[00:52:32] rule attempt failed
+[00:52:34] Rule 10: 'Your password must include this CAPTCHA:'
+[00:52:42] captcha: ocr= cEwz5e vlm= 551jz5e
+[00:52:53] rule attempt failed
+[00:52:56] Rule 10: 'Your password must include this CAPTCHA:'
+[00:53:05] captcha: ocr= CEWz5e vlm= cEwZ5e
+[00:53:13] rule attempt failed
+[00:53:15] Rule 10: 'Your password must include this CAPTCHA:'
+[00:53:23] captcha: ocr= cEwz5e vlm= 661250
+[00:53:33] rule attempt failed
+[00:53:35] Rule 10: 'Your password must include this CAPTCHA:'
+[00:53:44] captcha: ocr= CE0z5e vlm= 66w25a
+[00:53:54] rule attempt failed
+[00:53:55] Rule 10: 'Your password must include this CAPTCHA:'
+[00:54:04] captcha: ocr= CEW25e vlm= CWE256

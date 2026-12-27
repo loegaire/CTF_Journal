@@ -1,0 +1,72 @@
+--- iter 0 phase ready round 1 lives 2 ms 0 | {"phase": "ready", "id": null, "round": 1, "lives": 2, "ms": 0}
+   -> 200 {"phase": "study", "id": "9a24d4dc-6582-4723-8159-fd2939280978", "round": 1, "lives": 2, "ms": 5500, "path": [2, 5, 0, 4, 8]} (0.58s)
+--- iter 1 phase study round 1 lives 2 ms 5500 | {"phase": "study", "id": "9a24d4dc-6582-4723-8159-fd2939280978", "round": 1, "lives": 2, "ms": 5500, "path": [2, 5, 0, 4, 8]}
+   -> 200 {"phase": "cue", "id": "89a874d1-a102-4610-b241-27817653e042", "round": 1, "lives": 2, "ms": 1550, "arrow": 2, "turn": 2, "step": 1, "total": 6} (0.14s)
+--- iter 2 phase cue round 1 lives 2 ms 1550 | {"phase": "cue", "id": "89a874d1-a102-4610-b241-27817653e042", "round": 1, "lives": 2, "ms": 1550, "arrow": 2, "turn": 2, "step": 1, "total": 6}
+   -> 200 {"phase": "cue", "id": "fa751d08-6e8f-4f80-baff-d659f5a251f4", "round": 1, "lives": 2, "ms": 1550, "arrow": 1, "turn": 2, "step": 2, "total": 6} (0.14s)
+--- iter 3 phase cue round 1 lives 2 ms 1550 | {"phase": "cue", "id": "fa751d08-6e8f-4f80-baff-d659f5a251f4", "round": 1, "lives": 2, "ms": 1550, "arrow": 1, "turn": 2, "step": 2, "total": 6}
+   -> 200 {"phase": "cue", "id": "c2571886-f0e2-4559-9536-9bbf53f6444e", "round": 1, "lives": 2, "ms": 1550, "arrow": 1, "turn": 0, "step": 3, "total": 6} (0.14s)
+--- iter 4 phase cue round 1 lives 2 ms 1550 | {"phase": "cue", "id": "c2571886-f0e2-4559-9536-9bbf53f6444e", "round": 1, "lives": 2, "ms": 1550, "arrow": 1, "turn": 0, "step": 3, "total": 6}
+   -> 200 {"phase": "cue", "id": "3a3ea474-888d-46aa-b33b-d8412d5a60d0", "round": 1, "lives": 2, "ms": 1550, "arrow": 1, "turn": 2, "step": 4, "total": 6} (0.14s)
+--- iter 5 phase cue round 1 lives 2 ms 1550 | {"phase": "cue", "id": "3a3ea474-888d-46aa-b33b-d8412d5a60d0", "round": 1, "lives": 2, "ms": 1550, "arrow": 1, "turn": 2, "step": 4, "total": 6}
+   -> 200 {"phase": "cue", "id": "705e5b66-9a24-4ad8-be0f-dca77b9e8137", "round": 1, "lives": 2, "ms": 1550, "arrow": 2, "turn": 2, "step": 5, "total": 6} (0.14s)
+--- iter 6 phase cue round 1 lives 2 ms 1550 | {"phase": "cue", "id": "705e5b66-9a24-4ad8-be0f-dca77b9e8137", "round": 1, "lives": 2, "ms": 1550, "arrow": 2, "turn": 2, "step": 5, "total": 6}
+   -> 200 {"phase": "cue", "id": "f926ef44-4957-475a-bb8c-633662f2e302", "round": 1, "lives": 2, "ms": 1550, "arrow": 2, "turn": 2, "step": 6, "total": 6} (0.14s)
+--- iter 7 phase cue round 1 lives 2 ms 1550 | {"phase": "cue", "id": "f926ef44-4957-475a-bb8c-633662f2e302", "round": 1, "lives": 2, "ms": 1550, "arrow": 2, "turn": 2, "step": 6, "total": 6}
+   -> 200 {"phase": "recall", "id": "f1ed7b45-ed6c-4f2b-9386-3d4e18b6282f", "round": 1, "lives": 2, "ms": 8500, "turns": 0, "reverse": false, "count": 5} (0.14s)
+--- iter 8 phase recall round 1 lives 2 ms 8500 | {"phase": "recall", "id": "f1ed7b45-ed6c-4f2b-9386-3d4e18b6282f", "round": 1, "lives": 2, "ms": 8500, "turns": 0, "reverse": false, "count": 5}
+recall: path [2, 5, 0, 4, 8] turns 0 rev False cnt 5 -> seq [2, 5, 0, 4, 8]
+   -> 200 {"phase": "ready", "id": "8733cd86-17e6-4713-9b69-46cdcf7b7fdd", "round": 2, "lives": 2, "ms": 0} (0.14s)
+--- iter 9 phase ready round 2 lives 2 ms 0 | {"phase": "ready", "id": "8733cd86-17e6-4713-9b69-46cdcf7b7fdd", "round": 2, "lives": 2, "ms": 0}
+   -> 200 {"phase": "study", "id": "891dd9bf-9276-4941-a131-e6940533b55e", "round": 2, "lives": 2, "ms": 5000, "path": [4, 2, 5, 3, 1, 6]} (0.14s)
+--- iter 10 phase study round 2 lives 2 ms 5000 | {"phase": "study", "id": "891dd9bf-9276-4941-a131-e6940533b55e", "round": 2, "lives": 2, "ms": 5000, "path": [4, 2, 5, 3, 1, 6]}
+   -> 200 {"phase": "cue", "id": "8e42655a-5ee0-4a74-929a-82bd230a5182", "round": 2, "lives": 2, "ms": 1250, "arrow": 2, "turn": 2, "step": 1, "total": 8} (0.14s)
+--- iter 11 phase cue round 2 lives 2 ms 1250 | {"phase": "cue", "id": "8e42655a-5ee0-4a74-929a-82bd230a5182", "round": 2, "lives": 2, "ms": 1250, "arrow": 2, "turn": 2, "step": 1, "total": 8}
+   -> 200 {"phase": "cue", "id": "0dc462a0-bdb2-41b9-8c84-f3c6e1439939", "round": 2, "lives": 2, "ms": 1250, "arrow": 0, "turn": 1, "step": 2, "total": 8} (0.14s)
+--- iter 12 phase cue round 2 lives 2 ms 1250 | {"phase": "cue", "id": "0dc462a0-bdb2-41b9-8c84-f3c6e1439939", "round": 2, "lives": 2, "ms": 1250, "arrow": 0, "turn": 1, "step": 2, "total": 8}
+   -> 200 {"phase": "cue", "id": "04181f90-3740-4e72-aa95-572695ca445c", "round": 2, "lives": 2, "ms": 1250, "arrow": 2, "turn": 1, "step": 3, "total": 8} (0.14s)
+--- iter 13 phase cue round 2 lives 2 ms 1250 | {"phase": "cue", "id": "04181f90-3740-4e72-aa95-572695ca445c", "round": 2, "lives": 2, "ms": 1250, "arrow": 2, "turn": 1, "step": 3, "total": 8}
+   -> 200 {"phase": "cue", "id": "5065a539-75b1-4d3b-b1a2-e93dead989bf", "round": 2, "lives": 2, "ms": 1250, "arrow": 1, "turn": 2, "step": 4, "total": 8} (0.14s)
+--- iter 14 phase cue round 2 lives 2 ms 1250 | {"phase": "cue", "id": "5065a539-75b1-4d3b-b1a2-e93dead989bf", "round": 2, "lives": 2, "ms": 1250, "arrow": 1, "turn": 2, "step": 4, "total": 8}
+   -> 200 {"phase": "cue", "id": "ede71a6a-d598-4512-8a21-8cc350b724c3", "round": 2, "lives": 2, "ms": 1250, "arrow": 1, "turn": 3, "step": 5, "total": 8} (0.14s)
+--- iter 15 phase cue round 2 lives 2 ms 1250 | {"phase": "cue", "id": "ede71a6a-d598-4512-8a21-8cc350b724c3", "round": 2, "lives": 2, "ms": 1250, "arrow": 1, "turn": 3, "step": 5, "total": 8}
+   -> 200 {"phase": "cue", "id": "f24d1775-4827-4c1b-9254-af0b8685c523", "round": 2, "lives": 2, "ms": 1250, "arrow": 3, "turn": 3, "step": 6, "total": 8} (0.15s)
+--- iter 16 phase cue round 2 lives 2 ms 1250 | {"phase": "cue", "id": "f24d1775-4827-4c1b-9254-af0b8685c523", "round": 2, "lives": 2, "ms": 1250, "arrow": 3, "turn": 3, "step": 6, "total": 8}
+   -> 200 {"phase": "cue", "id": "e8fcfc2f-17ff-4a48-87d4-dbef8a4d41ef", "round": 2, "lives": 2, "ms": 1250, "arrow": 3, "turn": 1, "step": 7, "total": 8} (0.14s)
+--- iter 17 phase cue round 2 lives 2 ms 1250 | {"phase": "cue", "id": "e8fcfc2f-17ff-4a48-87d4-dbef8a4d41ef", "round": 2, "lives": 2, "ms": 1250, "arrow": 3, "turn": 1, "step": 7, "total": 8}
+   -> 200 {"phase": "cue", "id": "f949d710-3a87-4aaa-bd4d-f4dd14f3a316", "round": 2, "lives": 2, "ms": 1250, "arrow": 0, "turn": 3, "step": 8, "total": 8} (0.14s)
+--- iter 18 phase cue round 2 lives 2 ms 1250 | {"phase": "cue", "id": "f949d710-3a87-4aaa-bd4d-f4dd14f3a316", "round": 2, "lives": 2, "ms": 1250, "arrow": 0, "turn": 3, "step": 8, "total": 8}
+   -> 200 {"phase": "recall", "id": "7d9b2887-6593-4f08-8745-5b3165739207", "round": 2, "lives": 2, "ms": 8000, "turns": 3, "reverse": false, "count": 6} (0.14s)
+--- iter 19 phase recall round 2 lives 2 ms 8000 | {"phase": "recall", "id": "7d9b2887-6593-4f08-8745-5b3165739207", "round": 2, "lives": 2, "ms": 8000, "turns": 3, "reverse": false, "count": 6}
+recall: path [4, 2, 5, 3, 1, 6] turns 3 rev False cnt 6 -> seq [4, 0, 1, 7, 3, 8]
+   -> 200 {"phase": "ready", "id": "853c6bc5-8e1e-4b5a-9122-b530e3258d57", "round": 3, "lives": 2, "ms": 0} (0.14s)
+--- iter 20 phase ready round 3 lives 2 ms 0 | {"phase": "ready", "id": "853c6bc5-8e1e-4b5a-9122-b530e3258d57", "round": 3, "lives": 2, "ms": 0}
+   -> 200 {"phase": "study", "id": "1a214035-d1eb-4e09-9c18-96d9392e0257", "round": 3, "lives": 2, "ms": 4500, "path": [8, 3, 0, 2, 5, 1, 6]} (0.15s)
+--- iter 21 phase study round 3 lives 2 ms 4500 | {"phase": "study", "id": "1a214035-d1eb-4e09-9c18-96d9392e0257", "round": 3, "lives": 2, "ms": 4500, "path": [8, 3, 0, 2, 5, 1, 6]}
+   -> 200 {"phase": "cue", "id": "87c53ba1-6ca5-4452-9234-219542810401", "round": 3, "lives": 2, "ms": 1050, "arrow": 0, "turn": 2, "step": 1, "total": 10} (0.17s)
+--- iter 22 phase cue round 3 lives 2 ms 1050 | {"phase": "cue", "id": "87c53ba1-6ca5-4452-9234-219542810401", "round": 3, "lives": 2, "ms": 1050, "arrow": 0, "turn": 2, "step": 1, "total": 10}
+   -> 200 {"phase": "cue", "id": "b008bc61-faea-4d6a-986c-4906e3ec310a", "round": 3, "lives": 2, "ms": 1050, "arrow": 3, "turn": 1, "step": 2, "total": 10} (0.14s)
+--- iter 23 phase cue round 3 lives 2 ms 1050 | {"phase": "cue", "id": "b008bc61-faea-4d6a-986c-4906e3ec310a", "round": 3, "lives": 2, "ms": 1050, "arrow": 3, "turn": 1, "step": 2, "total": 10}
+   -> 200 {"phase": "cue", "id": "83de6844-11e2-40b8-950a-9f9802b9d58b", "round": 3, "lives": 2, "ms": 1050, "arrow": 0, "turn": 1, "step": 3, "total": 10} (0.14s)
+--- iter 24 phase cue round 3 lives 2 ms 1050 | {"phase": "cue", "id": "83de6844-11e2-40b8-950a-9f9802b9d58b", "round": 3, "lives": 2, "ms": 1050, "arrow": 0, "turn": 1, "step": 3, "total": 10}
+   -> 200 {"phase": "cue", "id": "e3841150-aab6-4ef4-b5fe-4cc083975bde", "round": 3, "lives": 2, "ms": 1050, "arrow": 2, "turn": 0, "step": 4, "total": 10} (0.14s)
+--- iter 25 phase cue round 3 lives 2 ms 1050 | {"phase": "cue", "id": "e3841150-aab6-4ef4-b5fe-4cc083975bde", "round": 3, "lives": 2, "ms": 1050, "arrow": 2, "turn": 0, "step": 4, "total": 10}
+   -> 200 {"phase": "cue", "id": "52ec7426-7905-42b9-a370-2f29c2505315", "round": 3, "lives": 2, "ms": 1050, "arrow": 3, "turn": 1, "step": 5, "total": 10} (0.14s)
+--- iter 26 phase cue round 3 lives 2 ms 1050 | {"phase": "cue", "id": "52ec7426-7905-42b9-a370-2f29c2505315", "round": 3, "lives": 2, "ms": 1050, "arrow": 3, "turn": 1, "step": 5, "total": 10}
+   -> 200 {"phase": "cue", "id": "cd3cfdc7-173c-4d43-a7b8-922c64ed80dd", "round": 3, "lives": 2, "ms": 1050, "arrow": 1, "turn": 2, "step": 6, "total": 10} (0.14s)
+--- iter 27 phase cue round 3 lives 2 ms 1050 | {"phase": "cue", "id": "cd3cfdc7-173c-4d43-a7b8-922c64ed80dd", "round": 3, "lives": 2, "ms": 1050, "arrow": 1, "turn": 2, "step": 6, "total": 10}
+   -> 200 {"phase": "cue", "id": "97c42f83-2e77-4f70-b42b-f9946a302f56", "round": 3, "lives": 2, "ms": 1050, "arrow": 0, "turn": 3, "step": 7, "total": 10} (0.14s)
+--- iter 28 phase cue round 3 lives 2 ms 1050 | {"phase": "cue", "id": "97c42f83-2e77-4f70-b42b-f9946a302f56", "round": 3, "lives": 2, "ms": 1050, "arrow": 0, "turn": 3, "step": 7, "total": 10}
+   -> 200 {"phase": "cue", "id": "163b90cc-5aa3-4c76-afa1-1006d073020d", "round": 3, "lives": 2, "ms": 1050, "arrow": 0, "turn": 2, "step": 8, "total": 10} (0.14s)
+--- iter 29 phase cue round 3 lives 2 ms 1050 | {"phase": "cue", "id": "163b90cc-5aa3-4c76-afa1-1006d073020d", "round": 3, "lives": 2, "ms": 1050, "arrow": 0, "turn": 2, "step": 8, "total": 10}
+   -> 200 {"phase": "cue", "id": "5c83db8d-be18-42f0-b6e0-084c7dce2392", "round": 3, "lives": 2, "ms": 1050, "arrow": 0, "turn": 2, "step": 9, "total": 10} (0.14s)
+--- iter 30 phase cue round 3 lives 2 ms 1050 | {"phase": "cue", "id": "5c83db8d-be18-42f0-b6e0-084c7dce2392", "round": 3, "lives": 2, "ms": 1050, "arrow": 0, "turn": 2, "step": 9, "total": 10}
+   -> 200 {"phase": "cue", "id": "53a308dc-d1cd-4e5b-860a-2327b3e535c0", "round": 3, "lives": 2, "ms": 1050, "arrow": 2, "turn": 2, "step": 10, "total": 10} (0.14s)
+--- iter 31 phase cue round 3 lives 2 ms 1050 | {"phase": "cue", "id": "53a308dc-d1cd-4e5b-860a-2327b3e535c0", "round": 3, "lives": 2, "ms": 1050, "arrow": 2, "turn": 2, "step": 10, "total": 10}
+   -> 200 {"phase": "recall", "id": "f0a89e51-e592-45ff-abbf-90a3c70e7fc4", "round": 3, "lives": 2, "ms": 7500, "turns": 3, "reverse": true, "count": 7} (0.14s)
+--- iter 32 phase recall round 3 lives 2 ms 7500 | {"phase": "recall", "id": "f0a89e51-e592-45ff-abbf-90a3c70e7fc4", "round": 3, "lives": 2, "ms": 7500, "turns": 3, "reverse": true, "count": 7}
+recall: path [8, 3, 0, 2, 5, 1, 6] turns 3 rev True cnt 7 -> seq [8, 3, 1, 0, 6, 7, 2]
+   -> 200 {"phase": "won", "id": "9994f3d4-67ba-47bd-944f-ee34c251218d", "round": 3, "lives": 2, "ms": 0, "verification": {"ready": true}} (0.14s)
+--- iter 33 phase won round 3 lives 2 ms 0 | {"phase": "won", "id": "9994f3d4-67ba-47bd-944f-ee34c251218d", "round": 3, "lives": 2, "ms": 0, "verification": {"ready": true}}
+FINAL STATE: {"phase": "won", "id": "9994f3d4-67ba-47bd-944f-ee34c251218d", "round": 3, "lives": 2, "ms": 0, "verification": {"ready": true}}
+CLAIM 200 {"flag": "BYPASS_CTF{sanity_a6ef1f3fd95e5aab695b0ad5cada8fe5489b323c28fa9ad2}"}

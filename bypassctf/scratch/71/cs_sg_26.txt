@@ -1,0 +1,57 @@
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":297,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: filters
+data: [{"value":"archived:yes","label":"Include archived repos","count":31689,"exhaustive":false,"kind":"utility"},{"value":"fork:yes","label":"Include forked repos","count":283,"exhaustive":false,"kind":"utility"}]
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":884,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":5017,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":10096,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":15096,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":20097,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":25098,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":30099,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":35100,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":40101,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":45101,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":50101,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":55102,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":60103,"skipped":[{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: filters
+data: [{"value":"archived:yes","label":"Include archived repos","count":31689,"exhaustive":false,"kind":"utility"},{"value":"fork:yes","label":"Include forked repos","count":283,"exhaustive":false,"kind":"utility"}]
+
+event: progress
+data: {"done":true,"matchCount":0,"durationMs":64805,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}},{"reason":"backend-missing","title":"1 backend unavailable","message":"Some results may be missing because some search backends were down or overloaded. This is likely transient, so retry your search.","severity":"warn"},{"reason":"repository-fork","title":"283 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=5b4cbe90240e6652f74e47f3d71f34c9\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: alert
+data: {"title":"Timed out while searching","description":"We weren't able to find any results in 1m5s.","proposedQueries":[{"description":"query with longer timeout","query":"timeout:3m0s context:global count:20 wowww.png patternType:standard"}]}
+
+event: done
+data: {}
+

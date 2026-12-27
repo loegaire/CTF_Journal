@@ -1,0 +1,1 @@
+Archive journal is append-only; staged and rolled-back transactions can remain in the audit after a crash. COMMITTED is the durable state. document_sha256 is taken over the exact original byte stream, including trailing newline.

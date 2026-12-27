@@ -1,0 +1,3205 @@
+
+window.onload = function() {
+  // Build a system
+  var url = window.location.search.match(/url=([^&]+)/);
+  if (url && url.length > 1) {
+    url = decodeURIComponent(url[1]);
+  } else {
+    url = window.location.origin;
+  }
+  var options = {
+  "swaggerDoc": {
+    "openapi": "3.0.3",
+    "info": {
+      "title": "AnsibleForms API v2",
+      "version": "2.0.0",
+      "description": "API documentation for AnsibleForms v2 endpoints: Authentication, Query, Expression, AWX, Job, Backup, Credential, and Known Hosts management."
+    },
+    "tags": [
+      {
+        "name": "authentication",
+        "description": "Authentication and refresh tokens"
+      },
+      {
+        "name": "system",
+        "description": "System information and status"
+      },
+      {
+        "name": "user",
+        "description": "User management and profile"
+      },
+      {
+        "name": "group",
+        "description": "Group management"
+      },
+      {
+        "name": "settings",
+        "description": "Application settings and configuration"
+      },
+      {
+        "name": "ssh",
+        "description": "SSH key management"
+      },
+      {
+        "name": "log",
+        "description": "Application log access and download"
+      },
+      {
+        "name": "repository",
+        "description": "Git repository management"
+      },
+      {
+        "name": "query",
+        "description": "Database query execution"
+      },
+      {
+        "name": "expression",
+        "description": "JavaScript expression evaluation"
+      },
+      {
+        "name": "awx",
+        "description": "AWX configuration and management"
+      },
+      {
+        "name": "job",
+        "description": "Job management and operations"
+      },
+      {
+        "name": "backup",
+        "description": "Backup and restore operations"
+      },
+      {
+        "name": "credential",
+        "description": "Credential management and database connection testing"
+      },
+      {
+        "name": "oauth2",
+        "description": "OAuth2 provider management (Azure AD, OIDC, etc.)"
+      },
+      {
+        "name": "knownhosts",
+        "description": "Manage SSH known_hosts entries (flat list)"
+      }
+    ],
+    "servers": [
+      {
+        "url": "/api/v2"
+      }
+    ],
+    "paths": {
+      "/version": {
+        "get": {
+          "tags": [
+            "system"
+          ],
+          "summary": "Get application version",
+          "description": "Returns the current version of the AnsibleForms application. No authentication required.",
+          "responses": {
+            "200": {
+              "description": "Version retrieved successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "string",
+                    "example": "6.1.5"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/help": {
+        "get": {
+          "tags": [
+            "system"
+          ],
+          "summary": "Get help data",
+          "description": "Returns help content from help.yaml configuration file.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Help data retrieved successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "description": "Help data parsed from YAML file"
+                  }
+                }
+              }
+            },
+            "500": {
+              "description": "Failed to load help data",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "error": {
+                        "type": "string",
+                        "description": "Error message"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/profile": {
+        "get": {
+          "tags": [
+            "user"
+          ],
+          "summary": "Get current user profile",
+          "description": "Returns the authenticated user's profile information.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Profile retrieved successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "integer",
+                        "description": "User ID"
+                      },
+                      "username": {
+                        "type": "string",
+                        "description": "Username"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "User type (local, ldap, azure, oidc)",
+                        "example": "local"
+                      },
+                      "group_id": {
+                        "type": "integer",
+                        "description": "Group ID"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "401": {
+              "description": "Unauthorized - invalid or missing token"
+            }
+          }
+        },
+        "put": {
+          "tags": [
+            "user"
+          ],
+          "summary": "Change user password",
+          "description": "Updates the password for the authenticated user. Only works for local users (not LDAP/Azure/OIDC).",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "password"
+                  ],
+                  "properties": {
+                    "password": {
+                      "type": "string",
+                      "description": "New password",
+                      "example": "newSecurePassword123"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Password changed successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "null"
+                  }
+                }
+              }
+            },
+            "400": {
+              "description": "Bad request - missing password or LDAP user",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "error": {
+                        "type": "string",
+                        "description": "Error message"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "401": {
+              "description": "Unauthorized - invalid or missing token"
+            },
+            "500": {
+              "description": "Password update failed",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "error": {
+                        "type": "string",
+                        "description": "Error message"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/group": {
+        "get": {
+          "tags": [
+            "group"
+          ],
+          "summary": "List all groups",
+          "description": "Returns all groups or find a specific group by name (query parameter).",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "name",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "description": "Group name to search"
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Groups retrieved successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "oneOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "count": {
+                            "type": "integer"
+                          },
+                          "records": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "id": {
+                                  "type": "integer"
+                                },
+                                "name": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "name": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            "404": {
+              "description": "Group not found"
+            },
+            "500": {
+              "description": "Failed to find group"
+            }
+          }
+        },
+        "post": {
+          "tags": [
+            "group"
+          ],
+          "summary": "Create a new group",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "name"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Group created"
+            },
+            "400": {
+              "description": "Missing required fields"
+            },
+            "500": {
+              "description": "Failed to create group"
+            }
+          }
+        }
+      },
+      "/group/{id}": {
+        "get": {
+          "tags": [
+            "group"
+          ],
+          "summary": "Get group by ID",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Group found"
+            },
+            "404": {
+              "description": "Group not found"
+            },
+            "500": {
+              "description": "Failed to find group"
+            }
+          }
+        },
+        "put": {
+          "tags": [
+            "group"
+          ],
+          "summary": "Update group",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Group updated"
+            },
+            "400": {
+              "description": "Missing required fields"
+            },
+            "500": {
+              "description": "Failed to update group"
+            }
+          }
+        },
+        "delete": {
+          "tags": [
+            "group"
+          ],
+          "summary": "Delete group",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Group deleted"
+            },
+            "400": {
+              "description": "Group has users or unknown group"
+            },
+            "500": {
+              "description": "Failed to delete group"
+            }
+          }
+        }
+      },
+      "/settings": {
+        "get": {
+          "tags": [
+            "settings"
+          ],
+          "summary": "Get application settings",
+          "description": "Returns application settings (mail server, URL, etc.). Mail password is masked.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Settings retrieved successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "mail_server": {
+                        "type": "string"
+                      },
+                      "mail_port": {
+                        "type": "integer"
+                      },
+                      "mail_secure": {
+                        "type": "integer",
+                        "description": "1 for TLS, 0 for plain"
+                      },
+                      "mail_username": {
+                        "type": "string"
+                      },
+                      "mail_password": {
+                        "type": "string",
+                        "example": "**********",
+                        "description": "Always masked"
+                      },
+                      "mail_from": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": "string",
+                        "description": "Application base URL"
+                      },
+                      "forms_yaml": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "500": {
+              "description": "Failed to find settings"
+            }
+          }
+        },
+        "put": {
+          "tags": [
+            "settings"
+          ],
+          "summary": "Update application settings",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "mail_server": {
+                      "type": "string"
+                    },
+                    "mail_port": {
+                      "type": "integer"
+                    },
+                    "mail_secure": {
+                      "type": "integer"
+                    },
+                    "mail_username": {
+                      "type": "string"
+                    },
+                    "mail_password": {
+                      "type": "string",
+                      "description": "Use '**********' to preserve existing password, empty string to clear, or new password"
+                    },
+                    "mail_from": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "forms_yaml": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Settings updated"
+            },
+            "400": {
+              "description": "Missing required fields"
+            },
+            "500": {
+              "description": "Failed to update settings"
+            }
+          }
+        }
+      },
+      "/settings/importConfig": {
+        "put": {
+          "tags": [
+            "settings"
+          ],
+          "summary": "Import configuration from config.yaml",
+          "description": "Imports settings from config.yaml or forms.yaml file.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Config imported successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "message": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "500": {
+              "description": "Failed to import config"
+            }
+          }
+        }
+      },
+      "/settings/mailcheck": {
+        "post": {
+          "tags": [
+            "settings"
+          ],
+          "summary": "Test mail settings",
+          "description": "Sends a test email to verify mail configuration.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "to"
+                  ],
+                  "properties": {
+                    "to": {
+                      "type": "string",
+                      "description": "Email address to send test to"
+                    },
+                    "mail_server": {
+                      "type": "string"
+                    },
+                    "mail_port": {
+                      "type": "integer"
+                    },
+                    "mail_secure": {
+                      "type": "integer"
+                    },
+                    "mail_username": {
+                      "type": "string"
+                    },
+                    "mail_password": {
+                      "type": "string"
+                    },
+                    "mail_from": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Mail sent successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "message": {
+                        "type": "string",
+                        "example": "Mail sent with id <message-id>"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "500": {
+              "description": "Mail check failed"
+            }
+          }
+        }
+      },
+      "/sshkey": {
+        "get": {
+          "tags": [
+            "ssh"
+          ],
+          "summary": "Get SSH key",
+          "description": "Returns the SSH private key information and public key fingerprint.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "SSH key retrieved successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "key": {
+                        "type": "string",
+                        "description": "Private SSH key"
+                      },
+                      "publicKey": {
+                        "type": "string",
+                        "description": "Public key"
+                      },
+                      "art": {
+                        "type": "string",
+                        "description": "ASCII art representation of key"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "500": {
+              "description": "Failed to find ssh key"
+            }
+          }
+        },
+        "put": {
+          "tags": [
+            "ssh"
+          ],
+          "summary": "Update SSH key",
+          "description": "Updates the SSH private key. Use with caution.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "key"
+                  ],
+                  "properties": {
+                    "key": {
+                      "type": "string",
+                      "description": "New private SSH key"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "SSH key updated"
+            },
+            "400": {
+              "description": "Missing required fields"
+            },
+            "500": {
+              "description": "Failed to update ssh key"
+            }
+          }
+        }
+      },
+      "/log": {
+        "get": {
+          "tags": [
+            "log"
+          ],
+          "summary": "Get application log",
+          "description": "Returns the last N lines of the current application log file.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "lines",
+              "in": "query",
+              "description": "Number of lines to return (default: 100)",
+              "schema": {
+                "type": "integer",
+                "default": 100
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Log content retrieved successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "string",
+                    "description": "Last N lines of log file"
+                  }
+                }
+              }
+            },
+            "500": {
+              "description": "Failed to get log"
+            }
+          }
+        }
+      },
+      "/log/download": {
+        "get": {
+          "tags": [
+            "log"
+          ],
+          "summary": "Download current log file",
+          "description": "Downloads the current day's log file.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Log file download",
+              "content": {
+                "application/octet-stream": {
+                  "schema": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            },
+            "404": {
+              "description": "Log file not found"
+            }
+          }
+        }
+      },
+      "/repository": {
+        "get": {
+          "tags": [
+            "repository"
+          ],
+          "summary": "List all repositories",
+          "description": "Returns a list of all configured git repositories with masked passwords.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Repositories retrieved successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "count": {
+                        "type": "integer"
+                      },
+                      "records": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "integer"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "uri": {
+                              "type": "string"
+                            },
+                            "branch": {
+                              "type": "string"
+                            },
+                            "user": {
+                              "type": "string"
+                            },
+                            "password": {
+                              "type": "string",
+                              "example": "**********"
+                            },
+                            "description": {
+                              "type": "string"
+                            },
+                            "use_for_config": {
+                              "type": "boolean"
+                            },
+                            "use_for_forms": {
+                              "type": "boolean"
+                            },
+                            "use_for_playbooks": {
+                              "type": "boolean"
+                            },
+                            "use_for_vars_files": {
+                              "type": "boolean"
+                            },
+                            "rebase_on_start": {
+                              "type": "boolean"
+                            },
+                            "cron": {
+                              "type": "string"
+                            },
+                            "status": {
+                              "type": "string"
+                            },
+                            "output": {
+                              "type": "string"
+                            },
+                            "head": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "500": {
+              "description": "Failed to find repositories"
+            }
+          }
+        },
+        "post": {
+          "tags": [
+            "repository"
+          ],
+          "summary": "Create new repository",
+          "description": "Creates a new git repository configuration and triggers clone in background.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "name",
+                    "uri"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "uri": {
+                      "type": "string"
+                    },
+                    "branch": {
+                      "type": "string"
+                    },
+                    "user": {
+                      "type": "string"
+                    },
+                    "password": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "use_for_config": {
+                      "type": "boolean"
+                    },
+                    "use_for_forms": {
+                      "type": "boolean"
+                    },
+                    "use_for_playbooks": {
+                      "type": "boolean"
+                    },
+                    "use_for_vars_files": {
+                      "type": "boolean"
+                    },
+                    "rebase_on_start": {
+                      "type": "boolean"
+                    },
+                    "cron": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Repository created successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "400": {
+              "description": "Missing required fields"
+            },
+            "500": {
+              "description": "Failed to create repository"
+            }
+          }
+        }
+      },
+      "/repository/{name}": {
+        "get": {
+          "tags": [
+            "repository"
+          ],
+          "summary": "Get repository by name",
+          "description": "Returns a single repository configuration with masked password.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "name",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Repository found",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "integer"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "uri": {
+                        "type": "string"
+                      },
+                      "branch": {
+                        "type": "string"
+                      },
+                      "user": {
+                        "type": "string"
+                      },
+                      "password": {
+                        "type": "string",
+                        "example": "**********"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "use_for_config": {
+                        "type": "boolean"
+                      },
+                      "use_for_forms": {
+                        "type": "boolean"
+                      },
+                      "use_for_playbooks": {
+                        "type": "boolean"
+                      },
+                      "use_for_vars_files": {
+                        "type": "boolean"
+                      },
+                      "rebase_on_start": {
+                        "type": "boolean"
+                      },
+                      "cron": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      },
+                      "output": {
+                        "type": "string"
+                      },
+                      "head": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "500": {
+              "description": "Failed to find repository"
+            }
+          }
+        },
+        "put": {
+          "tags": [
+            "repository"
+          ],
+          "summary": "Update repository",
+          "description": "Updates an existing repository configuration.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "name",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "uri": {
+                      "type": "string"
+                    },
+                    "branch": {
+                      "type": "string"
+                    },
+                    "user": {
+                      "type": "string"
+                    },
+                    "password": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "use_for_config": {
+                      "type": "boolean"
+                    },
+                    "use_for_forms": {
+                      "type": "boolean"
+                    },
+                    "use_for_playbooks": {
+                      "type": "boolean"
+                    },
+                    "use_for_vars_files": {
+                      "type": "boolean"
+                    },
+                    "rebase_on_start": {
+                      "type": "boolean"
+                    },
+                    "cron": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Repository updated"
+            },
+            "400": {
+              "description": "Missing required fields"
+            },
+            "500": {
+              "description": "Failed to update repository"
+            }
+          }
+        },
+        "delete": {
+          "tags": [
+            "repository"
+          ],
+          "summary": "Delete repository",
+          "description": "Deletes a repository configuration and removes it from disk.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "name",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Repository deleted"
+            },
+            "500": {
+              "description": "Failed to delete repository"
+            }
+          }
+        }
+      },
+      "/repository/{name}/clone": {
+        "post": {
+          "tags": [
+            "repository"
+          ],
+          "summary": "Clone repository",
+          "description": "Clones or re-clones the git repository from its configured URI.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "name",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Repository clone started"
+            },
+            "500": {
+              "description": "Failed to clone repository"
+            }
+          }
+        }
+      },
+      "/repository/{name}/reset": {
+        "post": {
+          "tags": [
+            "repository"
+          ],
+          "summary": "Reset repository",
+          "description": "Deletes the local copy and re-clones the repository from scratch.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "name",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Repository reset started"
+            },
+            "500": {
+              "description": "Failed to reset repository"
+            }
+          }
+        }
+      },
+      "/repository/{name}/pull": {
+        "post": {
+          "tags": [
+            "repository"
+          ],
+          "summary": "Pull repository",
+          "description": "Pulls the latest changes from the remote repository.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "name",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Repository pull started"
+            },
+            "500": {
+              "description": "Failed to pull repository"
+            }
+          }
+        }
+      },
+      "/knownhosts": {
+        "get": {
+          "tags": [
+            "knownhosts"
+          ],
+          "summary": "List all known host entries",
+          "description": "Returns a flat array of known_hosts file lines.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "List of known host lines",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "count": {
+                        "type": "integer"
+                      },
+                      "records": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "description": "Single known_hosts line"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "tags": [
+            "knownhosts"
+          ],
+          "summary": "Add host key(s) for a host",
+          "description": "Runs ssh-keyscan for the provided host and appends keys to known_hosts.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "host": {
+                      "type": "string",
+                      "description": "Hostname or IP (optionally with :port)"
+                    }
+                  },
+                  "required": [
+                    "host"
+                  ]
+                }
+              }
+            }
+          },
+          "responses": {
+            "201": {
+              "description": "Host added"
+            },
+            "400": {
+              "description": "Invalid input"
+            },
+            "500": {
+              "description": "Server error"
+            }
+          }
+        },
+        "delete": {
+          "tags": [
+            "knownhosts"
+          ],
+          "summary": "Remove a host entry",
+          "description": "Removes lines whose first token matches the provided host name.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "name",
+              "in": "query",
+              "required": true,
+              "schema": {
+                "type": "string"
+              },
+              "description": "Host to remove"
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Host removed or not present"
+            },
+            "400": {
+              "description": "Missing host name"
+            },
+            "500": {
+              "description": "Server error"
+            }
+          }
+        }
+      },
+      "/query": {
+        "post": {
+          "tags": [
+            "query"
+          ],
+          "summary": "Execute a database query",
+          "description": "Executes a SQL query against one or more configured database credentials. Supports multiple database types (MySQL, PostgreSQL, MSSQL, Oracle, MongoDB) and optional jq filtering.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "noLog",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "boolean"
+              },
+              "description": "Suppress query logging"
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "query",
+                    "config"
+                  ],
+                  "properties": {
+                    "query": {
+                      "type": "string",
+                      "description": "SQL query to execute",
+                      "example": "SELECT * FROM users WHERE active = 1"
+                    },
+                    "config": {
+                      "oneOf": [
+                        {
+                          "type": "string",
+                          "description": "Name of a single credential",
+                          "example": "mydb"
+                        },
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "description": "Array of credential names to query (results merged)",
+                          "example": [
+                            "db1",
+                            "db2"
+                          ]
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "name": {
+                              "type": "string"
+                            },
+                            "type": {
+                              "type": "string"
+                            }
+                          },
+                          "description": "Credential object with name and optional type"
+                        }
+                      ],
+                      "description": "Database credential configuration (name, array of names, or object)"
+                    },
+                    "jq": {
+                      "type": "string",
+                      "description": "Optional jq expression to filter/transform results",
+                      "example": ".[] | select(.age > 18)"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Query executed successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "array",
+                    "items": {
+                      "type": "object"
+                    },
+                    "description": "Query results as array of objects"
+                  }
+                }
+              }
+            },
+            "400": {
+              "description": "Bad request - missing required parameters"
+            },
+            "500": {
+              "description": "Query execution error",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "error": {
+                        "type": "string",
+                        "description": "Error message"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/expression": {
+        "post": {
+          "tags": [
+            "expression"
+          ],
+          "summary": "Execute a JavaScript expression",
+          "description": "Evaluates a JavaScript expression in a sandboxed environment. Supports custom functions and transformations.",
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "noLog",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "boolean"
+              },
+              "description": "Suppress expression logging"
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "expression"
+                  ],
+                  "properties": {
+                    "expression": {
+                      "type": "string",
+                      "description": "JavaScript expression to evaluate. Can include jq filtering as part of the expression.",
+                      "example": "fn.fnReadYamlFile('/path/to/file.yml')"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Expression evaluated successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "description": "Expression result (type varies: string, number, boolean, array, object)"
+                  }
+                }
+              }
+            },
+            "400": {
+              "description": "Bad request - no expression provided"
+            },
+            "500": {
+              "description": "Expression evaluation error",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "error": {
+                        "type": "string",
+                        "description": "Error message"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/auth/login": {
+        "post": {
+          "tags": [
+            "authentication"
+          ],
+          "summary": "Get authorization bearer token",
+          "description": "Use basic authentication to obtain a JWT token. Then use the access token, prefixed with 'Bearer', to use all other APIs. The access token is limited in time. You can login again to get a new set of tokens or use the /token API and the refresh token to obtain a new set (preferred).",
+          "requestBody": {
+            "required": false,
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "expiryDays": {
+                      "type": "integer",
+                      "description": "Expiry days, requires extendedTokenExpiration option to be set to true in role-options"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "successful operation",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "accessToken": {
+                        "type": "string"
+                      },
+                      "refreshToken": {
+                        "type": "string"
+                      },
+                      "expiresIn": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "401": {
+              "description": "Unauthorized"
+            }
+          },
+          "security": [
+            {
+              "basicAuth": []
+            }
+          ]
+        }
+      },
+      "/token": {
+        "post": {
+          "tags": [
+            "authentication"
+          ],
+          "summary": "Refresh tokens",
+          "description": "Use the refresh token to obtain a new access token.",
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "refreshToken": {
+                      "type": "string",
+                      "description": "Refresh token"
+                    }
+                  },
+                  "required": [
+                    "refreshToken"
+                  ]
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "successful operation",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "accessToken": {
+                        "type": "string"
+                      },
+                      "refreshToken": {
+                        "type": "string"
+                      },
+                      "expiresIn": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "401": {
+              "description": "Unauthorized"
+            }
+          }
+        }
+      },
+      "/awx": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "awx"
+          ],
+          "summary": "List all AWX or filter by name",
+          "parameters": [
+            {
+              "name": "name",
+              "in": "query",
+              "schema": {
+                "type": "string"
+              },
+              "required": false
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "AWX list or single AWX"
+            }
+          }
+        },
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "awx"
+          ],
+          "summary": "Create a new AWX",
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Awx"
+                }
+              }
+            }
+          },
+          "responses": {
+            "201": {
+              "description": "AWX created"
+            }
+          }
+        }
+      },
+      "/awx/{id}": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "awx"
+          ],
+          "summary": "Get AWX by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "AWX object"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        },
+        "put": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "awx"
+          ],
+          "summary": "Update AWX by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Awx"
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "AWX updated"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        },
+        "delete": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "awx"
+          ],
+          "summary": "Delete AWX by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "AWX deleted"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/awx/check/{id}": {},
+      "/awx/{id}/check": {
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "awx"
+          ],
+          "summary": "Check AWX connection by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Check result"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/job": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "List all jobs",
+          "parameters": [
+            {
+              "name": "records",
+              "in": "query",
+              "schema": {
+                "type": "integer"
+              },
+              "required": false
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Job list"
+            }
+          }
+        },
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "Launch a new job",
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JobLaunch"
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Job launched"
+            }
+          }
+        }
+      },
+      "/job/approvals": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "Get approvals count",
+          "responses": {
+            "200": {
+              "description": "Approvals count"
+            }
+          }
+        }
+      },
+      "/job/upload": {
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "Upload a file for a job",
+          "requestBody": {
+            "required": true,
+            "content": {
+              "multipart/form-data": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "file": {
+                      "type": "string",
+                      "format": "binary"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "File uploaded"
+            }
+          }
+        }
+      },
+      "/job/{id}": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "Get job by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Job object"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        },
+        "delete": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "Delete job by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Job deleted"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/job/{id}/download": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "Download job output by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Job output file"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/job/{id}/abort": {
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "Abort job by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Job aborted"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/job/{id}/relaunch": {
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "Relaunch job by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Job relaunched"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/job/{id}/approve": {
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "Approve job by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Job approved"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/job/{id}/reject": {
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "job"
+          ],
+          "summary": "Reject job by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Job rejected"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/backup": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "backup"
+          ],
+          "summary": "List all backups (sorted by folder desc)",
+          "responses": {
+            "200": {
+              "description": "List of backups",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/BackupMeta"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "backup"
+          ],
+          "summary": "Create a new backup",
+          "requestBody": {
+            "required": false,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "description": "Optional description for the backup"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Backup created",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/BackupMeta"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/backup/{folder}": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "backup"
+          ],
+          "summary": "Get a single backup by folder name",
+          "parameters": [
+            {
+              "name": "folder",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Backup metadata",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/BackupMeta"
+                  }
+                }
+              }
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        },
+        "delete": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "backup"
+          ],
+          "summary": "Delete a backup by folder name",
+          "parameters": [
+            {
+              "name": "folder",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Backup deleted"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/credential": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "credential"
+          ],
+          "summary": "List all credentials or filter by name",
+          "parameters": [
+            {
+              "name": "name",
+              "in": "query",
+              "schema": {
+                "type": "string"
+              },
+              "required": false
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Credential list or single credential"
+            }
+          }
+        },
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "credential"
+          ],
+          "summary": "Create a new credential",
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Credential"
+                }
+              }
+            }
+          },
+          "responses": {
+            "201": {
+              "description": "Credential created"
+            }
+          }
+        }
+      },
+      "/credential/{id}": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "credential"
+          ],
+          "summary": "Get credential by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Credential object"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        },
+        "put": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "credential"
+          ],
+          "summary": "Update credential by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Credential"
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Credential updated"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        },
+        "delete": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "credential"
+          ],
+          "summary": "Delete credential by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Credential deleted"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/credential/testdb/{id}": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "credential"
+          ],
+          "summary": "Test database connection for credential by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Database connection ok"
+            },
+            "404": {
+              "description": "Not found"
+            }
+          }
+        }
+      },
+      "/oauth2": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "oauth2"
+          ],
+          "summary": "List all OAuth2 providers or filter by name",
+          "parameters": [
+            {
+              "name": "name",
+              "in": "query",
+              "schema": {
+                "type": "string"
+              },
+              "required": false,
+              "description": "Provider name to search"
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "OAuth2 provider list or single provider"
+            },
+            "500": {
+              "description": "Failed to find OAuth2 providers"
+            }
+          }
+        },
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "oauth2"
+          ],
+          "summary": "Create a new OAuth2 provider",
+          "description": "Creates a new OAuth2 provider (Azure AD, OIDC, etc.) and initializes authentication strategies.",
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OAuth2Provider"
+                }
+              }
+            }
+          },
+          "responses": {
+            "201": {
+              "description": "OAuth2 provider created"
+            },
+            "400": {
+              "description": "Missing required fields"
+            },
+            "500": {
+              "description": "Failed to create OAuth2 provider"
+            }
+          }
+        }
+      },
+      "/oauth2/{id}": {
+        "get": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "oauth2"
+          ],
+          "summary": "Get OAuth2 provider by ID",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "OAuth2 provider object"
+            },
+            "404": {
+              "description": "Not found"
+            },
+            "500": {
+              "description": "Failed to find OAuth2 provider"
+            }
+          }
+        },
+        "put": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "oauth2"
+          ],
+          "summary": "Update OAuth2 provider by ID",
+          "description": "Updates an OAuth2 provider and re-initializes authentication strategies.",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OAuth2Provider"
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "OAuth2 provider updated"
+            },
+            "404": {
+              "description": "Not found"
+            },
+            "500": {
+              "description": "Failed to update OAuth2 provider"
+            }
+          }
+        },
+        "delete": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "oauth2"
+          ],
+          "summary": "Delete OAuth2 provider by ID",
+          "description": "Deletes an OAuth2 provider and removes authentication strategies from passport.",
+          "parameters": [
+            {
+              "name": "id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "OAuth2 provider deleted"
+            },
+            "404": {
+              "description": "Not found"
+            },
+            "500": {
+              "description": "Failed to delete OAuth2 provider"
+            }
+          }
+        }
+      },
+      "/backup/restore": {
+        "post": {
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "tags": [
+            "backup"
+          ],
+          "summary": "Restore from a backup",
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "folder": {
+                      "type": "string",
+                      "description": "Backup folder name to restore from"
+                    },
+                    "backupFirst": {
+                      "type": "boolean",
+                      "description": "If true, create a backup before restoring"
+                    },
+                    "backupDescription": {
+                      "type": "string",
+                      "description": "Optional description for the pre-restore backup"
+                    }
+                  },
+                  "required": [
+                    "folder"
+                  ]
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "description": "Restore completed"
+            },
+            "404": {
+              "description": "Backup not found"
+            }
+          }
+        }
+      }
+    },
+    "components": {
+      "securitySchemes": {
+        "basicAuth": {
+          "type": "http",
+          "scheme": "basic",
+          "description": "Basic authentication for login."
+        },
+        "bearerAuth": {
+          "type": "http",
+          "scheme": "bearer",
+          "bearerFormat": "JWT",
+          "description": "JWT Bearer token. Authenticate via /auth/login, then use 'Authorize' here."
+        }
+      },
+      "schemas": {
+        "Awx": {
+          "type": "object",
+          "description": "AWX configuration object.",
+          "properties": {
+            "id": {
+              "type": "integer",
+              "description": "Unique identifier for the AWX config.",
+              "example": 1
+            },
+            "name": {
+              "type": "string",
+              "description": "Name of the AWX instance.",
+              "example": "awx-main"
+            },
+            "description": {
+              "type": "string",
+              "description": "Description of the AWX instance.",
+              "example": "Main AWX server for production"
+            },
+            "is_default": {
+              "type": "boolean",
+              "description": "Whether this AWX is the default.",
+              "example": true
+            },
+            "uri": {
+              "type": "string",
+              "description": "Base URL of the AWX instance.",
+              "example": "https://awx.example.com"
+            },
+            "use_credentials": {
+              "type": "boolean",
+              "description": "Use username/password instead of token.",
+              "example": false
+            },
+            "username": {
+              "type": "string",
+              "description": "Username for AWX (if use_credentials is true).",
+              "example": "admin"
+            },
+            "password": {
+              "type": "string",
+              "description": "Password for AWX (if use_credentials is true).",
+              "example": "secret"
+            },
+            "token": {
+              "type": "string",
+              "description": "API token for AWX (if use_credentials is false).",
+              "example": "awxapitoken123"
+            },
+            "ignore_certs": {
+              "type": "boolean",
+              "description": "Ignore SSL certificate errors.",
+              "example": false
+            },
+            "ca_bundle": {
+              "type": "string",
+              "description": "CA bundle for SSL verification.",
+              "example": "-----BEGIN CERTIFICATE-----..."
+            }
+          },
+          "security": [
+            {
+              "bearerAuth": []
+            }
+          ],
+          "required": [
+            "name",
+            "uri"
+          ]
+        },
+        "Credential": {
+          "type": "object",
+          "description": "Credential object.",
+          "properties": {
+            "id": {
+              "type": "integer",
+              "description": "Unique identifier for the credential.",
+              "example": 1
+            },
+            "name": {
+              "type": "string",
+              "description": "Credential name.",
+              "example": "db-main"
+            },
+            "user": {
+              "type": "string",
+              "description": "Database user.",
+              "example": "dbuser"
+            },
+            "password": {
+              "type": "string",
+              "description": "Database password.",
+              "example": "secret"
+            },
+            "host": {
+              "type": "string",
+              "description": "Database host.",
+              "example": "localhost"
+            },
+            "port": {
+              "type": "integer",
+              "description": "Database port.",
+              "example": 3306
+            },
+            "db_name": {
+              "type": "string",
+              "description": "Database name.",
+              "example": "mydb"
+            },
+            "secure": {
+              "type": "boolean",
+              "description": "Use secure connection.",
+              "example": false
+            },
+            "is_database": {
+              "type": "boolean",
+              "description": "Is this a database credential?",
+              "example": true
+            },
+            "description": {
+              "type": "string",
+              "description": "Description of the credential.",
+              "example": "Main DB credential"
+            },
+            "db_type": {
+              "type": "string",
+              "description": "Type of database (mysql, postgres, etc).",
+              "example": "mysql"
+            }
+          },
+          "required": [
+            "name",
+            "user",
+            "password",
+            "host",
+            "port",
+            "db_type"
+          ]
+        },
+        "BackupMeta": {
+          "type": "object",
+          "description": "Backup metadata object.",
+          "properties": {
+            "folder": {
+              "type": "string",
+              "description": "Backup folder name",
+              "example": "2024-06-01T12-00-00Z"
+            },
+            "description": {
+              "type": "string",
+              "description": "Description of the backup",
+              "example": "Nightly backup"
+            },
+            "createdAt": {
+              "type": "string",
+              "format": "date-time",
+              "description": "Backup creation datetime (ISO 8601)",
+              "example": "2024-06-01T12:00:00Z"
+            },
+            "size": {
+              "type": "integer",
+              "description": "Backup size in bytes",
+              "example": 1234567
+            }
+          },
+          "required": [
+            "folder",
+            "createdAt"
+          ]
+        },
+        "JobLaunch": {
+          "type": "object",
+          "description": "Job launch request object.",
+          "properties": {
+            "formName": {
+              "type": "string",
+              "description": "Name of the form to launch.",
+              "example": "Create Virtual Machine"
+            },
+            "extravars": {
+              "type": "object",
+              "description": "Extra variables for the job.",
+              "example": {
+                "vm_name": "test-vm",
+                "datacenter": "dc1"
+              }
+            },
+            "credentials": {
+              "type": "object",
+              "description": "Credentials for the job.",
+              "example": {
+                "vcenter": "VCENTER_CRED"
+              }
+            },
+            "notifications": {
+              "type": "object",
+              "description": "Notification settings for the job.",
+              "example": {
+                "email": "user@example.com"
+              }
+            },
+            "job_type": {
+              "type": "string",
+              "description": "Type of job (e.g., ansible, awx, multistep).",
+              "example": "ansible"
+            },
+            "target": {
+              "type": "string",
+              "description": "Target resource for the job.",
+              "example": "vm1"
+            }
+          },
+          "required": [
+            "formName"
+          ]
+        },
+        "OAuth2Provider": {
+          "type": "object",
+          "description": "OAuth2 provider configuration object (Azure AD, OIDC, etc.).",
+          "properties": {
+            "id": {
+              "type": "integer",
+              "description": "Unique identifier for the OAuth2 provider.",
+              "example": 1
+            },
+            "provider": {
+              "type": "string",
+              "description": "Provider type (e.g., 'azuread', 'oidc', 'google', 'github').",
+              "example": "oidc"
+            },
+            "name": {
+              "type": "string",
+              "description": "Unique name for the provider.",
+              "example": "my-oidc-provider"
+            },
+            "description": {
+              "type": "string",
+              "description": "Optional description for the provider.",
+              "example": "Production OIDC authentication"
+            },
+            "issuer": {
+              "type": "string",
+              "description": "OIDC issuer URL (for OIDC providers).",
+              "example": "https://accounts.google.com"
+            },
+            "tenant_id": {
+              "type": "string",
+              "description": "Azure AD tenant ID (for Azure AD providers).",
+              "example": "12345678-1234-1234-1234-123456789abc"
+            },
+            "client_id": {
+              "type": "string",
+              "description": "OAuth2 client ID.",
+              "example": "my-client-id"
+            },
+            "client_secret": {
+              "type": "string",
+              "description": "OAuth2 client secret. Use '**********' to preserve existing secret when updating.",
+              "example": "my-client-secret"
+            },
+            "enable": {
+              "type": "integer",
+              "description": "Enable this provider (1 = enabled, 0 = disabled). Only one provider of each type can be enabled.",
+              "example": 1
+            },
+            "groupfilter": {
+              "type": "string",
+              "description": "Optional group filter.",
+              "example": ""
+            },
+            "redirect_uri": {
+              "type": "string",
+              "description": "OAuth2 redirect URI.",
+              "example": "https://ansibleforms.example.com/api/v2/auth/oidc/callback"
+            },
+            "scope": {
+              "type": "string",
+              "description": "OAuth2 scopes (space-separated).",
+              "example": "openid profile email"
+            },
+            "auth_url": {
+              "type": "string",
+              "description": "Authorization URL (optional, auto-discovered for OIDC).",
+              "example": "https://accounts.google.com/o/oauth2/v2/auth"
+            },
+            "token_url": {
+              "type": "string",
+              "description": "Token URL (optional, auto-discovered for OIDC).",
+              "example": "https://oauth2.googleapis.com/token"
+            },
+            "userinfo_url": {
+              "type": "string",
+              "description": "User info URL (optional, auto-discovered for OIDC).",
+              "example": "https://openidconnect.googleapis.com/v1/userinfo"
+            },
+            "extra": {
+              "type": "object",
+              "description": "Additional provider-specific configuration (JSON).",
+              "example": {}
+            }
+          },
+          "required": [
+            "provider",
+            "name",
+            "client_id"
+          ]
+        }
+      }
+    },
+    "basePath": "/api/v2"
+  },
+  "customOptions": {},
+  "swaggerUrl": {}
+};
+  url = options.swaggerUrl || url
+  var urls = options.swaggerUrls
+  var customOptions = options.customOptions
+  var spec1 = options.swaggerDoc
+  var swaggerOptions = {
+    spec: spec1,
+    url: url,
+    urls: urls,
+    dom_id: '#swagger-ui',
+    deepLinking: true,
+    presets: [
+      SwaggerUIBundle.presets.apis,
+      SwaggerUIStandalonePreset
+    ],
+    plugins: [
+      SwaggerUIBundle.plugins.DownloadUrl
+    ],
+    layout: "StandaloneLayout"
+  }
+  for (var attrname in customOptions) {
+    swaggerOptions[attrname] = customOptions[attrname];
+  }
+  var ui = SwaggerUIBundle(swaggerOptions)
+
+  if (customOptions.oauth) {
+    ui.initOAuth(customOptions.oauth)
+  }
+
+  if (customOptions.preauthorizeApiKey) {
+    const key = customOptions.preauthorizeApiKey.authDefinitionKey;
+    const value = customOptions.preauthorizeApiKey.apiKeyValue;
+    if (!!key && !!value) {
+      const pid = setInterval(() => {
+        const authorized = ui.preauthorizeApiKey(key, value);
+        if(!!authorized) clearInterval(pid);
+      }, 500)
+
+    }
+  }
+
+  if (customOptions.authAction) {
+    ui.authActions.authorize(customOptions.authAction)
+  }
+
+  window.ui = ui
+}

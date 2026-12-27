@@ -1,0 +1,1 @@
+{"id":"A39","record":"Interpolation functional","specification":"A polynomial of degree at most seven takes supplied values at x=0..7. Return [value at t,formal derivative at t,sum_i weight[i]*coefficient[i] mod p].","observations":{"p":257,"values":[223,126,228,118,117,88,216,142],"t":163,"weights":[222,113,178,159,166,84,227,241]}}

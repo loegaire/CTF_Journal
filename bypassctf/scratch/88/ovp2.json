@@ -1,0 +1,691 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-27T11:33:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3863626755,
+  "lat": 52.2167255,
+  "lon": 21.0178984,
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:housenumber": "8",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "amenity": "restaurant",
+    "check_date": "2026-10-05",
+    "indoor_seating": "yes",
+    "name": "MOD",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "outdoor_seating": "sidewalk",
+    "phone": "+48 570 205 746",
+    "website": "https://modoleandrow8.pl/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 3863718484,
+  "lat": 52.2167721,
+  "lon": 21.0188811,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Oleandrów",
+    "amenity": "pub",
+    "check_date": "2026-10-05",
+    "indoor_seating": "yes",
+    "name": "Małe Piwo",
+    "opening_hours": "Mo-Sa 17:00-24:00; Su 16:00-22:00",
+    "outdoor_seating": "street",
+    "website": "http://malepiwo.waw.pl/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 10969786356,
+  "lat": 52.2168561,
+  "lon": 21.0184666,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Oleandrów",
+    "amenity": "cafe",
+    "check_date": "2026-10-05",
+    "cuisine": "japanese",
+    "indoor_seating": "yes",
+    "internet_access": "yes",
+    "name": "Moya Matcha",
+    "outdoor_seating": "street",
+    "takeaway": "yes",
+    "website": "https://moyamatcha.com/moya-matcha-oleandrow/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512109,
+  "lat": 52.2166504,
+  "lon": 21.0183330,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "disused:shop": "perfumery",
+    "name": "Sen Nocy Letniej",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512111,
+  "lat": 52.2167360,
+  "lon": 21.0187215,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "Ello",
+    "opening_hours": "Mo-Fr 12:00-19:00; Sa 12:00-16:00",
+    "shop": "houseware",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512112,
+  "lat": 52.2167228,
+  "lon": 21.0186612,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "SH",
+    "opening_hours": "Mo-Fr 12:00-19:00; Sa 12:00-17:00",
+    "shop": "sports",
+    "sport": "skateboard",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512113,
+  "lat": 52.2166953,
+  "lon": 21.0185384,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "contact:instagram": "https://www.instagram.com/_fotopol/",
+    "email": "galeria@fotopol.pl",
+    "gallery": "photography",
+    "name": "Fotopol",
+    "opening_hours": "We-Fr 17:00-20:00; Sa 12:00-16:00",
+    "shop": "art",
+    "tourism": "gallery",
+    "website": "fotopol.pl",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512114,
+  "lat": 52.2166768,
+  "lon": 21.0184525,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "clothes": "women;beach",
+    "disused:shop": "clothes",
+    "name": "Switcha",
+    "opening_hours": "Tu-Sa 11:00-19:00; Su 11:00-15:00",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512115,
+  "lat": 52.2166631,
+  "lon": 21.0183910,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "Rojewscy",
+    "opening_hours": "Mo-Th 10:00-18:00; Fr 10:00-17:00",
+    "shop": "jewelry",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512116,
+  "lat": 52.2166373,
+  "lon": 21.0182734,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "John & Mary",
+    "opening_hours": "Mo,Su off; Tu-Fr 14:00-19:00; Sa 12:00-16:00",
+    "shop": "bag",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512119,
+  "lat": 52.2168805,
+  "lon": 21.0185706,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "Oleandrów",
+    "check_date": "2025-07-25",
+    "clothes": "sports",
+    "name": "Kickback",
+    "opening_hours": "Fr 14:00-19:00; Sa 12:00-18:00; Su 12:00-16:00",
+    "shop": "clothes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512120,
+  "lat": 52.2168938,
+  "lon": 21.0186320,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "Kopi",
+    "opening_hours": "Tu-Fr 12:00-19:00; Sa 12:00-16:00",
+    "shop": "jewelry",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512121,
+  "lat": 52.2168314,
+  "lon": 21.0183605,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "clothes": "workwear",
+    "name": "Ordynator",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00",
+    "shop": "clothes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512122,
+  "lat": 52.2168037,
+  "lon": 21.0182289,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "Polski Związek Łuczniczy",
+    "office": "association"
+  }
+},
+{
+  "type": "way",
+  "id": 5001047,
+  "bounds": {
+    "minlat": 52.2164506,
+    "minlon": 21.0173751,
+    "maxlat": 52.2169909,
+    "maxlon": 21.0194378
+  },
+  "geometry": [
+    { "lat": 52.2164506, "lon": 21.0173751 },
+    { "lat": 52.2164684, "lon": 21.0174053 },
+    { "lat": 52.2165043, "lon": 21.0174657 },
+    { "lat": 52.2165551, "lon": 21.0175524 },
+    { "lat": 52.2165645, "lon": 21.0175703 },
+    { "lat": 52.2165739, "lon": 21.0175918 },
+    { "lat": 52.2169909, "lon": 21.0194378 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Oleandrów",
+    "parking:right": "separate",
+    "sidewalk": "separate",
+    "source:maxspeed": "PL:zone30",
+    "surface": "paving_stones",
+    "wikidata": "Q67621349"
+  }
+},
+{
+  "type": "way",
+  "id": 109388248,
+  "bounds": {
+    "minlat": 52.2171338,
+    "minlon": 21.0179290,
+    "maxlat": 52.2173976,
+    "maxlon": 21.0184607
+  },
+  "geometry": [
+    { "lat": 52.2173397, "lon": 21.0182093 },
+    { "lat": 52.2173566, "lon": 21.0181995 },
+    { "lat": 52.2173591, "lon": 21.0181981 },
+    { "lat": 52.2173603, "lon": 21.0181974 },
+    { "lat": 52.2173619, "lon": 21.0182050 },
+    { "lat": 52.2173707, "lon": 21.0182461 },
+    { "lat": 52.2173766, "lon": 21.0182736 },
+    { "lat": 52.2173781, "lon": 21.0182807 },
+    { "lat": 52.2173798, "lon": 21.0182883 },
+    { "lat": 52.2173962, "lon": 21.0183652 },
+    { "lat": 52.2173976, "lon": 21.0183718 },
+    { "lat": 52.2173941, "lon": 21.0183739 },
+    { "lat": 52.2173772, "lon": 21.0183836 },
+    { "lat": 52.2172476, "lon": 21.0184587 },
+    { "lat": 52.2172466, "lon": 21.0184542 },
+    { "lat": 52.2172359, "lon": 21.0184607 },
+    { "lat": 52.2172180, "lon": 21.0183797 },
+    { "lat": 52.2171659, "lon": 21.0184098 },
+    { "lat": 52.2171338, "lon": 21.0182622 },
+    { "lat": 52.2171974, "lon": 21.0182254 },
+    { "lat": 52.2171492, "lon": 21.0180021 },
+    { "lat": 52.2172741, "lon": 21.0179315 },
+    { "lat": 52.2172786, "lon": 21.0179290 },
+    { "lat": 52.2173278, "lon": 21.0181549 },
+    { "lat": 52.2173397, "lon": 21.0182093 }
+  ],
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "30B",
+    "addr:postcode": "00-635",
+    "addr:street": "Polna",
+    "building": "apartments",
+    "building:colour": "lightgray",
+    "building:levels": "12",
+    "old_addr:housenumber": "13",
+    "old_addr:street": "Aleja Armii Ludowej",
+    "operator": "Spółdzielnia Mieszkaniowa \"Łazienkowska\"",
+    "operator:short": "SM \"Łazienkowska\"",
+    "operator:type": "cooperative",
+    "operator:website": "https://lazienkowska.info/",
+    "roof:colour": "#88878d",
+    "roof:levels": "0",
+    "roof:shape": "flat",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 109388258,
+  "bounds": {
+    "minlat": 52.2166725,
+    "minlon": 21.0177038,
+    "maxlat": 52.2169175,
+    "maxlon": 21.0181436
+  },
+  "geometry": [
+    { "lat": 52.2169175, "lon": 21.0180566 },
+    { "lat": 52.2167598, "lon": 21.0181436 },
+    { "lat": 52.2166725, "lon": 21.0177681 },
+    { "lat": 52.2167803, "lon": 21.0177038 },
+    { "lat": 52.2168478, "lon": 21.0180020 },
+    { "lat": 52.2168983, "lon": 21.0179699 },
+    { "lat": 52.2169175, "lon": 21.0180566 }
+  ],
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "8",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 262118815,
+  "bounds": {
+    "minlat": 52.2170291,
+    "minlon": 21.0184754,
+    "maxlat": 52.2173529,
+    "maxlon": 21.0188959
+  },
+  "geometry": [
+    { "lat": 52.2170291, "lon": 21.0186247 },
+    { "lat": 52.2171754, "lon": 21.0185409 },
+    { "lat": 52.2172899, "lon": 21.0184754 },
+    { "lat": 52.2173529, "lon": 21.0187767 },
+    { "lat": 52.2171442, "lon": 21.0188959 }
+  ],
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 371870212,
+  "bounds": {
+    "minlat": 52.2166256,
+    "minlon": 21.0185971,
+    "maxlat": 52.2168235,
+    "maxlon": 21.0190753
+  },
+  "geometry": [
+    { "lat": 52.2167745, "lon": 21.0187650 },
+    { "lat": 52.2167949, "lon": 21.0188550 },
+    { "lat": 52.2168235, "lon": 21.0189818 },
+    { "lat": 52.2166699, "lon": 21.0190753 },
+    { "lat": 52.2166509, "lon": 21.0189940 },
+    { "lat": 52.2166852, "lon": 21.0189727 },
+    { "lat": 52.2166863, "lon": 21.0189778 },
+    { "lat": 52.2167020, "lon": 21.0189681 },
+    { "lat": 52.2166945, "lon": 21.0189351 },
+    { "lat": 52.2166892, "lon": 21.0189385 },
+    { "lat": 52.2166846, "lon": 21.0189210 },
+    { "lat": 52.2166649, "lon": 21.0188304 },
+    { "lat": 52.2166620, "lon": 21.0188320 },
+    { "lat": 52.2166599, "lon": 21.0188240 },
+    { "lat": 52.2166627, "lon": 21.0188207 },
+    { "lat": 52.2166256, "lon": 21.0186650 },
+    { "lat": 52.2167367, "lon": 21.0185971 },
+    { "lat": 52.2167745, "lon": 21.0187650 }
+  ],
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "3",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 371870213,
+  "bounds": {
+    "minlat": 52.2168448,
+    "minlon": 21.0184635,
+    "maxlat": 52.2170911,
+    "maxlon": 21.0189183
+  },
+  "geometry": [
+    { "lat": 52.2170911, "lon": 21.0188369 },
+    { "lat": 52.2169319, "lon": 21.0189183 },
+    { "lat": 52.2168448, "lon": 21.0185301 },
+    { "lat": 52.2169549, "lon": 21.0184635 },
+    { "lat": 52.2170174, "lon": 21.0187408 },
+    { "lat": 52.2170104, "lon": 21.0187459 },
+    { "lat": 52.2170215, "lon": 21.0187940 },
+    { "lat": 52.2170738, "lon": 21.0187625 },
+    { "lat": 52.2170911, "lon": 21.0188369 }
+  ],
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "4",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 371870214,
+  "bounds": {
+    "minlat": 52.2164952,
+    "minlon": 21.0182144,
+    "maxlat": 52.2167367,
+    "maxlon": 21.0186650
+  },
+  "geometry": [
+    { "lat": 52.2167367, "lon": 21.0185971 },
+    { "lat": 52.2166256, "lon": 21.0186650 },
+    { "lat": 52.2166141, "lon": 21.0186140 },
+    { "lat": 52.2166184, "lon": 21.0186109 },
+    { "lat": 52.2165995, "lon": 21.0185285 },
+    { "lat": 52.2165956, "lon": 21.0185310 },
+    { "lat": 52.2165677, "lon": 21.0184063 },
+    { "lat": 52.2165728, "lon": 21.0184028 },
+    { "lat": 52.2165656, "lon": 21.0183709 },
+    { "lat": 52.2165145, "lon": 21.0184000 },
+    { "lat": 52.2164952, "lon": 21.0183063 },
+    { "lat": 52.2165424, "lon": 21.0182784 },
+    { "lat": 52.2166508, "lon": 21.0182144 },
+    { "lat": 52.2167367, "lon": 21.0185971 }
+  ],
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "5",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "roof:levels": "1",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 371870215,
+  "bounds": {
+    "minlat": 52.2167598,
+    "minlon": 21.0180566,
+    "maxlat": 52.2169549,
+    "maxlon": 21.0185301
+  },
+  "geometry": [
+    { "lat": 52.2169549, "lon": 21.0184635 },
+    { "lat": 52.2168448, "lon": 21.0185301 },
+    { "lat": 52.2167598, "lon": 21.0181436 },
+    { "lat": 52.2169175, "lon": 21.0180566 },
+    { "lat": 52.2169389, "lon": 21.0181531 },
+    { "lat": 52.2169205, "lon": 21.0181638 },
+    { "lat": 52.2169188, "lon": 21.0181570 },
+    { "lat": 52.2169009, "lon": 21.0181674 },
+    { "lat": 52.2168993, "lon": 21.0181608 },
+    { "lat": 52.2168813, "lon": 21.0181712 },
+    { "lat": 52.2168892, "lon": 21.0182069 },
+    { "lat": 52.2168956, "lon": 21.0182032 },
+    { "lat": 52.2169549, "lon": 21.0184635 }
+  ],
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "6",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 371870216,
+  "bounds": {
+    "minlat": 52.2164623,
+    "minlon": 21.0178526,
+    "maxlat": 52.2166508,
+    "maxlon": 21.0183063
+  },
+  "geometry": [
+    { "lat": 52.2165362, "lon": 21.0182133 },
+    { "lat": 52.2165388, "lon": 21.0181889 },
+    { "lat": 52.2165354, "lon": 21.0181913 },
+    { "lat": 52.2165212, "lon": 21.0181313 },
+    { "lat": 52.2165112, "lon": 21.0181372 },
+    { "lat": 52.2165097, "lon": 21.0181303 },
+    { "lat": 52.2165009, "lon": 21.0180898 },
+    { "lat": 52.2164982, "lon": 21.0180778 },
+    { "lat": 52.2164899, "lon": 21.0180397 },
+    { "lat": 52.2164814, "lon": 21.0180458 },
+    { "lat": 52.2164737, "lon": 21.0180092 },
+    { "lat": 52.2164821, "lon": 21.0180041 },
+    { "lat": 52.2164623, "lon": 21.0179181 },
+    { "lat": 52.2165567, "lon": 21.0178602 },
+    { "lat": 52.2165692, "lon": 21.0178526 },
+    { "lat": 52.2165972, "lon": 21.0179769 },
+    { "lat": 52.2166057, "lon": 21.0180144 },
+    { "lat": 52.2166087, "lon": 21.0180279 },
+    { "lat": 52.2166176, "lon": 21.0180674 },
+    { "lat": 52.2166508, "lon": 21.0182144 },
+    { "lat": 52.2165424, "lon": 21.0182784 },
+    { "lat": 52.2164952, "lon": 21.0183063 },
+    { "lat": 52.2164740, "lon": 21.0182058 },
+    { "lat": 52.2165090, "lon": 21.0181853 },
+    { "lat": 52.2165177, "lon": 21.0182233 },
+    { "lat": 52.2165362, "lon": 21.0182133 }
+  ],
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "7",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:colour": "beige",
+    "building:levels": "5",
+    "historic": "yes",
+    "roof:colour": "dimgray",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 997785595,
+  "bounds": {
+    "minlat": 52.2168460,
+    "minlon": 21.0171011,
+    "maxlat": 52.2171754,
+    "maxlon": 21.0185409
+  },
+  "geometry": [
+    { "lat": 52.2168460, "lon": 21.0171011 },
+    { "lat": 52.2168683, "lon": 21.0172183 },
+    { "lat": 52.2168736, "lon": 21.0173101 },
+    { "lat": 52.2168847, "lon": 21.0173898 },
+    { "lat": 52.2168724, "lon": 21.0175613 },
+    { "lat": 52.2169649, "lon": 21.0179810 },
+    { "lat": 52.2170353, "lon": 21.0179999 },
+    { "lat": 52.2170545, "lon": 21.0180153 },
+    { "lat": 52.2170736, "lon": 21.0180476 },
+    { "lat": 52.2171754, "lon": 21.0185409 }
+  ],
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 997785596,
+  "bounds": {
+    "minlat": 52.2169285,
+    "minlon": 21.0181735,
+    "maxlat": 52.2170291,
+    "maxlon": 21.0186247
+  },
+  "geometry": [
+    { "lat": 52.2169285, "lon": 21.0181735 },
+    { "lat": 52.2170291, "lon": 21.0186247 }
+  ],
+  "tags": {
+    "access": "private",
+    "highway": "footway"
+  }
+},
+{
+  "type": "way",
+  "id": 1240840149,
+  "bounds": {
+    "minlat": 52.2165516,
+    "minlon": 21.0184388,
+    "maxlat": 52.2166573,
+    "maxlon": 21.0189413
+  },
+  "geometry": [
+    { "lat": 52.2166072, "lon": 21.0189413 },
+    { "lat": 52.2166573, "lon": 21.0189096 },
+    { "lat": 52.2165516, "lon": 21.0184388 }
+  ],
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 1394242355,
+  "bounds": {
+    "minlat": 52.2164552,
+    "minlon": 21.0175381,
+    "maxlat": 52.2169444,
+    "maxlon": 21.0194653
+  },
+  "geometry": [
+    { "lat": 52.2169444, "lon": 21.0194653 },
+    { "lat": 52.2165398, "lon": 21.0176759 },
+    { "lat": 52.2164552, "lon": 21.0175381 }
+  ],
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1394242356,
+  "bounds": {
+    "minlat": 52.2165711,
+    "minlon": 21.0173707,
+    "maxlat": 52.2170352,
+    "maxlon": 21.0194117
+  },
+  "geometry": [
+    { "lat": 52.2165711, "lon": 21.0173707 },
+    { "lat": 52.2170352, "lon": 21.0194117 }
+  ],
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "paving_stones"
+  }
+}
+
+  ]
+}

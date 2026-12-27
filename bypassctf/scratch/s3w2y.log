@@ -1,0 +1,22 @@
+{
+ "text": "Slow as a Sloth | Sanity check passed. | Reveal flag | Play Again",
+ "value": null,
+ "rules": [],
+ "buttons": [
+  {
+   "t": "Reveal flag",
+   "cls": "",
+   "disabled": false
+  },
+  {
+   "t": "Play Again",
+   "cls": "final-lock-btn",
+   "disabled": false
+  }
+ ],
+ "inputs": [],
+ "svgs": 0,
+ "signTexts": []
+}
+SAVED: []
+[02:37:09] WON: Slow as a Sloth | Sanity check passed. | Reveal flag | Play Again

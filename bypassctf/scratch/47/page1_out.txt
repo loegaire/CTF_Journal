@@ -1,0 +1,269 @@
+{
+ "note": 1,
+ "description": "A fictional six-channel encoder works over the field on the calibration card. The export bus permutes the six physical outputs. The label card contains three damaged label comparisons. Each other calibration pair is an input stimulus and exported output of one shared invertible affine map, with nine corrupted outputs. The capture chains blocks: add the previous canonical output (or initial_feedback for block zero) to the six plaintext symbols modulo the field, then apply that affine map. The exported block is permuted. Recover the capture message and identify the nine damaged calibration IDs. The supplied alphabet indexes the field elements from zero.\n\nCanonical answer: the plaintext, `|`, damaged calibration IDs sorted ascending and comma-separated.",
+ "evidence": [
+  {
+   "name": "calibration.json",
+   "json": {
+    "modulus": 31,
+    "channel_labels": [
+     {
+      "canonical": [
+       345,
+       235,
+       365,
+       744,
+       794,
+       279
+      ],
+      "exported": [
+       279,
+       744,
+       365,
+       235,
+       794,
+       345
+      ]
+     },
+     {
+      "canonical": [
+       670,
+       398,
+       477,
+       621,
+       284,
+       484
+      ],
+      "exported": [
+       484,
+       621,
+       477,
+       398,
+       284,
+       670
+      ]
+     },
+     {
+      "canonical": [
+       289,
+       655,
+       329,
+       543,
+       409,
+       712
+      ],
+      "exported": [
+       655,
+       543,
+       289,
+       409,
+       712,
+       329
+      ]
+     },
+     {
+      "canonical": [
+       468,
+       370,
+       260,
+       262,
+       848,
+       257
+      ],
+      "exported": [
+       257,
+       262,
+       260,
+       370,
+       848,
+       468
+      ]
+     },
+     {
+      "canonical": [
+       418,
+       380,
+       781,
+       321,
+       737,
+       763
+      ],
+      "exported": [
+       763,
+       321,
+       781,
+       380,
+       737,
+       418
+      ]
+     },
+     {
+      "canonical": [
+       399,
+       340,
+       617,
+       521,
+       293,
+       753
+      ],
+      "exported": [
+       753,
+       521,
+       617,
+       340,
+       293,
+       399
+      ]
+     },
+     {
+      "canonical": [
+       612,
+       803,
+       725,
+       702,
+       587,
+       715
+      ],
+      "exported": [
+       715,
+       702,
+       725,
+       803,
+       587,
+       612
+      ]
+     },
+     {
+      "canonical": [
+       238,
+       468,
+       622,
+       216,
+       560,
+       683
+      ],
+      "exported": [
+       683,
+       468,
+       622,
+       216,
+       238,
+       560
+      ]
+     },
+     {
+      "canonical": [
+       415,
+       295,
+       408,
+       267,
+       671,
+       580
+      ],
+      "exported": [
+       580,
+       267,
+       408,
+       295,
+       671,
+       415
+      ]
+     },
+     {
+      "canonical": [
+       726,
+       757,
+       527,
+       639,
+       595,
+       573
+      ],
+      "exported": [
+       573,
+       639,
+       527,
+       757,
+       595,
+       726
+      ]
+     },
+     {
+      "canonical": [
+       715,
+       851,
+       696,
+       526,
+       323,
+       578
+      ],
+      "exported": [
+       323,
+       526,
+       696,
+       715,
+       578,
+       851
+      ]
+     },
+     {
+      "canonical": [
+       878,
+       276,
+       601,
+       643,
+       213,
+       865
+      ],
+      "exported": [
+       865,
+       643,
+       601,
+       276,
+       213,
+       878
+      ]
+     }
+    ],
+    "label_faults": 3,
+    "samples": [
+     {
+      "id": "K00",
+      "stimulus": [
+       10,
+       2,
+       30,
+       9,
+       1,
+       2
+      ],
+      "exported": [
+       23,
+       26,
+       17,
+       21,
+       9,
+       5
+      ]
+     },
+     {
+      "id": "K01",
+      "stimulus": [
+       13,
+       0,
+       2,
+       9,
+       22,
+       22
+      ],
+      "exported": [
+       9,
+       9,
+       0,
+       15,
+       20,
+       17
+      ]
+     },
+     {
+      "id": "K02",
+      "stimulus"

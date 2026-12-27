@@ -1,0 +1,38 @@
+SystemUptimeMs: 5989903
+Process: unknown
+Build: google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.043/12960925:userdebug/dev-keys
+System-App: true
+Uptime-Millis: 5989835
+
+android.os.strictmode.LeakedClosableViolation: A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+	at android.os.StrictMode$AndroidCloseGuardReporter.report(StrictMode.java:2011)
+	at dalvik.system.CloseGuard.warnIfOpen(CloseGuard.java:336)
+	at java.io.FileInputStream.finalize(FileInputStream.java:662)
+	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:370)
+	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:350)
+	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:322)
+	at java.lang.Daemons$Daemon.run(Daemons.java:131)
+	at java.lang.Thread.run(Thread.java:1012)
+Caused by: java.lang.Throwable: Explicit termination method 'close' not called
+	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+	at java.io.FileInputStream.<init>(FileInputStream.java:195)
+	at java.io.FileInputStream.<init>(FileInputStream.java:133)
+	at com.android.server.powerstats.PowerStatsLogger.dataChanged(PowerStatsLogger.java:268)
+	at com.android.server.powerstats.PowerStatsLogger.<init>(PowerStatsLogger.java:336)
+	at com.android.server.powerstats.PowerStatsService$Injector.createPowerStatsLogger(PowerStatsService.java:178)
+	at com.android.server.powerstats.PowerStatsService.onBootCompleted(PowerStatsService.java:325)
+	at com.android.server.powerstats.PowerStatsService.onBootPhase(PowerStatsService.java:285)
+	at com.android.server.SystemServiceManager.startBootPhase(SystemServiceManager.java:318)
+	at com.android.server.am.ActivityManagerService.finishBooting(ActivityManagerService.java:5271)
+	at com.android.server.am.ActivityManagerService.bootAnimationComplete(ActivityManagerService.java:5409)
+	at com.android.server.wm.WindowManagerService.performEnableScreen(WindowManagerService.java:3961)
+	at com.android.server.wm.WindowManagerService.-$$Nest$mperformEnableScreen(WindowManagerService.java:0)
+	at com.android.server.wm.WindowManagerService$H.handleMessage(WindowManagerService.java:5867)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:232)
+	at android.os.Looper.loop(Looper.java:317)
+	at android.os.HandlerThread.run(HandlerThread.java:85)
+	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+
+A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.

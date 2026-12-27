@@ -1,0 +1,81 @@
+{
+ "note": 20,
+ "description": "Each channel has an unknown odd exponent in [1,65535]. The calibration base has order 65536. Target symbol j uses channel j mod 8; symbols are ASCII.\n\nCanonical answer: ASCII message.",
+ "evidence": [
+  {
+   "name": "observations.json",
+   "json": {
+    "p": 65537,
+    "calibration": [
+     [
+      3,
+      13549
+     ],
+     [
+      3,
+      47532
+     ],
+     [
+      3,
+      44567
+     ],
+     [
+      3,
+      52243
+     ],
+     [
+      3,
+      38023
+     ],
+     [
+      3,
+      20546
+     ],
+     [
+      3,
+      14859
+     ],
+     [
+      3,
+      53657
+     ]
+    ],
+    "target": [
+     4536,
+     39009,
+     59352,
+     8071,
+     6167,
+     35626,
+     46865,
+     12776,
+     59444,
+     39009,
+     11511,
+     64317,
+     55306,
+     1595,
+     11371,
+     43912,
+     6678,
+     64475,
+     63091,
+     19093,
+     58885,
+     1823,
+     45130,
+     4448,
+     34815,
+     16033,
+     36307,
+     8071,
+     60919,
+     3605,
+     44660,
+     16383
+    ],
+    "answer_sha256": "3e056c2571814514d33136537c22f16aac5f83275b17f079e2e3645782cca329"
+   }
+  }
+ ]
+}

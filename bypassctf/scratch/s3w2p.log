@@ -1,0 +1,743 @@
+{
+ "text": "Enter game text | Rule 9 | Rule 8 | Rule 7 | Rule 6 | Rule 5 | Rule 4 | Rule 3 | Rule 2 | Rule 1",
+ "value": "goSanityCheck2026\u20b8\u20be9999993JunePreacher",
+ "rules": [
+  {
+   "id": "Rule 9",
+   "passed": false,
+   "body": "Rule 9",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 8",
+   "passed": true,
+   "body": "Rule 8",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 7",
+   "passed": true,
+   "body": "Rule 7",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 6",
+   "passed": true,
+   "body": "Rule 6",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 5",
+   "passed": true,
+   "body": "Rule 5",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 4",
+   "passed": true,
+   "body": "Rule 4",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 3",
+   "passed": true,
+   "body": "Rule 3",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 2",
+   "passed": true,
+   "body": "Rule 2",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 1",
+   "passed": true,
+   "body": "Rule 1",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  }
+ ],
+ "buttons": [],
+ "inputs": [
+  {
+   "id": "entry",
+   "cls": "password-input",
+   "value": "goSanityCheck2026\u20b8\u20be9999993JunePreacher"
+  }
+ ],
+ "svgs": 0,
+ "signTexts": []
+}
+SAVED: [{"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_02_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_03_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_04_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_05_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_06_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_07_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_08_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_09_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_10_rule-prompt-img.png", "cls": "rule-prompt-img"}]
+[22:39:03] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:03] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:03] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:07] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:07] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:07] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:11] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:11] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:11] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:15] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:15] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:15] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:19] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:19] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:19] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:23] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:23] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:23] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:27] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:27] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:27] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:31] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:31] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:31] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:35] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:35] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:35] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:39] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:39] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:39] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:43] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:43] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:43] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:47] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:47] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:47] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:51] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:51] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:51] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:55] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:55] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:55] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:39:59] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:39:59] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:39:59] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:40:03] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:40:03] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:40:03] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:40:07] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:40:07] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:40:07] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:40:11] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:40:11] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:40:11] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:40:15] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:40:15] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:40:15] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:40:19] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:40:19] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:40:19] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:01] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:01] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:01] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:22] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:22] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:22] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:26] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:26] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:26] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:30] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:30] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:30] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:34] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:34] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:34] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:38] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:38] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:38] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:42] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:42] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:42] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:46] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:46] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:46] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:50] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:50] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:50] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:54] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:54] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:54] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:41:59] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:41:59] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:41:59] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:03] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:03] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:03] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:07] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:07] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:07] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:11] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:11] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:11] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:15] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:15] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:15] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:19] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:19] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:19] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:23] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:23] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:23] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:27] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:27] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:27] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:31] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:31] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:31] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:35] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:35] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:35] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:39] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:39] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:39] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:43] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:43] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:43] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:47] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:47] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:47] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:51] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:51] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:51] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:55] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:55] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:55] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:42:59] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:42:59] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:42:59] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:03] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:03] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:03] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:07] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:07] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:07] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:11] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:11] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:11] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:15] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:15] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:15] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:19] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:19] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:19] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:23] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:23] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:23] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:27] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:27] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:27] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:31] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:31] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:31] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:35] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:35] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:35] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:39] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:39] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:39] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:43] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:43] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:43] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:47] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:47] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:47] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:51] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:51] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:51] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:55] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:55] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:55] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:43:59] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:43:59] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:43:59] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:03] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:03] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:03] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:07] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:07] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:07] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:11] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:11] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:11] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:15] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:15] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:15] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:19] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:19] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:19] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:23] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:23] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:23] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:27] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:27] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:27] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:31] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:31] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:31] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:35] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:35] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:35] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:39] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:39] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:39] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:43] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:43] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:43] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:47] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:47] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:47] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:51] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:51] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:51] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:55] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:55] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:55] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:44:59] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:44:59] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:44:59] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:03] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:03] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:03] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:07] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:07] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:07] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:11] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:11] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:11] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:15] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:15] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:15] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:19] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:19] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:19] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:23] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:23] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:23] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:27] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:27] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:27] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:31] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:31] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:31] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:35] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:35] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:35] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:39] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:39] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:39] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:43] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:43] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:43] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:47] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:47] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:47] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:51] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:51] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:51] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:55] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:55] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:55] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:45:59] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:45:59] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:45:59] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:03] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:03] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:03] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:07] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:07] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:07] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:11] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:11] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:11] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:15] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:15] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:15] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:19] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:19] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:19] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:23] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:23] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:23] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:27] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:27] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:27] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:31] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:31] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:31] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:35] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:35] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:35] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:39] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:39] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:39] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:43] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:43] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:43] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:47] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:47] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:47] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:51] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:51] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:52] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:46:56] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:46:56] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:46:56] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:00] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:00] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:00] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:04] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:04] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:04] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:08] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:08] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:08] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:12] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:12] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:12] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:16] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:16] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:16] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:20] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:20] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:20] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:24] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:24] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:24] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:28] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:28] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:28] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:32] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:32] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:32] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:36] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:36] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:36] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:40] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:40] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:40] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:44] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:44] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:44] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:48] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:48] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:48] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:52] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:52] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:52] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:47:56] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:47:56] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:47:56] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:48:00] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:48:00] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:48:00] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:48:04] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:48:04] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:48:04] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:48:08] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:48:08] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:48:08] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:48:12] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:48:12] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:48:12] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:48:16] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:48:16] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:48:16] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:48:20] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:48:20] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:48:20] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:48:24] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:48:24] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:48:24] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:48:28] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:48:28] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:48:28] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+
+[22:48:32] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:48:32] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:48:32] action err: Locator.evaluate: SyntaxError: Unexpected token 'o', "[object HTM"... is not valid JSON
+    at JSON.parse (<anonymous>)
+

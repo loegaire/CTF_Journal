@@ -1,0 +1,19 @@
+Warning: Permanently added '10.48.145.39' (ED25519) to the list of known hosts.
+Password: 88986b5ea2e6d9c5
+
+uid=1002(operator) gid=37(operator) groups=37(operator)
+tryhackme-2404
+total 32
+drwxr-x--- 3 operator operator 4096 Nov  5 12:07 .
+drwxr-xr-x 5 root     root     4096 Sep 29 05:48 ..
+-rw-r--r-- 1 operator operator  220 Feb 25  2020 .bash_logout
+-rw-r--r-- 1 operator operator 3771 Feb 25  2020 .bashrc
+-rw-r--r-- 1 operator operator  807 Feb 25  2020 .profile
+-rw-r--r-- 1 operator operator    0 Sep 29 05:49 .sudo_as_admin_successful
+-rw-r----- 1 operator operator  240 Sep 29 06:54 README
+drwx------ 2 operator operator 4096 Oct 26 18:04 maintenance
+-rw-r----- 1 operator operator   28 Nov  5 12:07 operator.txt
+cat: /home/operator/user.txt: No such file or directory
+Connection to 10.48.145.39 closed.
+
+SSH exit status: 1

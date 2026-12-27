@@ -1,0 +1,35 @@
+observed: {'T1': (32, 96), 'T2': (32, 96)} 27
+fonts 1987
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+1000
+1100
+1200
+1300
+1400
+1500
+1600
+1700
+1800
+1900
+Traceback (most recent call last):
+  File "/home/thinh/ctf/bypassctf/scratch/56/work/fontmatch3.py", line 93, in <module>
+    main()
+    ~~~~^^
+  File "/home/thinh/ctf/bypassctf/scratch/56/work/fontmatch3.py", line 83, in main
+    scored=sorted(((sum(rows[l][0][0] for l in rows)/len(rows), ttf) for ttf,rows in out.items()),reverse=True)
+  File "/home/thinh/ctf/bypassctf/scratch/56/work/fontmatch3.py", line 83, in <genexpr>
+    scored=sorted(((sum(rows[l][0][0] for l in rows)/len(rows), ttf) for ttf,rows in out.items()),reverse=True)
+                    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/thinh/ctf/bypassctf/scratch/56/work/fontmatch3.py", line 83, in <genexpr>
+    scored=sorted(((sum(rows[l][0][0] for l in rows)/len(rows), ttf) for ttf,rows in out.items()),reverse=True)
+                        ~~~~~~~^^^
+IndexError: list index out of range

@@ -1,0 +1,6 @@
+[75382015ms] [ERROR] Access to fetch at 'https://app.wisdomtreeconnect.com/api/users/me' from origin 'http://136.71.2.216:6012' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ about:blank:1
+[75382016ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://app.wisdomtreeconnect.com/api/users/me:1
+[75382125ms] [ERROR] Access to fetch at 'https://api.wisdomtreeprimeapp.com/wt/person/details/' from origin 'http://136.71.2.216:6012' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ about:blank:1
+[75382125ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://api.wisdomtreeprimeapp.com/wt/person/details/:1
+[75422317ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://app.wisdomtreeconnect.com/login:1
+[75422648ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://app.wisdomtreeconnect.com/favicon.ico:1

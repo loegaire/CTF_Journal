@@ -1,0 +1,266 @@
+{
+ "text": "Enter game text | Rule 10 | Rule 9 | Rule 8 | Rule 7 | Rule 6 | Rule 5 | Rule 4 | Rule 3 | Rule 2 | Rule 1",
+ "value": "sanity-test-99999994AB\u20beJunePreacherVeVII",
+ "rules": [
+  {
+   "id": "Rule 10",
+   "passed": false,
+   "body": "Rule 10",
+   "imgs": [
+    "rule-prompt-img",
+    "captcha-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 9",
+   "passed": true,
+   "body": "Rule 9",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 8",
+   "passed": true,
+   "body": "Rule 8",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 7",
+   "passed": true,
+   "body": "Rule 7",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 6",
+   "passed": true,
+   "body": "Rule 6",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 5",
+   "passed": true,
+   "body": "Rule 5",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 4",
+   "passed": true,
+   "body": "Rule 4",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 3",
+   "passed": true,
+   "body": "Rule 3",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 2",
+   "passed": true,
+   "body": "Rule 2",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 1",
+   "passed": true,
+   "body": "Rule 1",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  }
+ ],
+ "buttons": [
+  {
+   "t": "",
+   "cls": "icon-btn",
+   "disabled": false
+  }
+ ],
+ "inputs": [
+  {
+   "id": "entry",
+   "cls": "password-input",
+   "value": "sanity-test-99999994AB\u20beJunePreacherVeVII"
+  }
+ ],
+ "svgs": 0,
+ "signTexts": []
+}
+SAVED: [{"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_02_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_04_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_05_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_06_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_07_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_08_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_09_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_10_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_11_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_12_rule-prompt-img.png", "cls": "rule-prompt-img"}]
+[21:01:23] Rule 10: 'Your password must include this CAPTCHA:'
+[21:01:25] captcha: 43f232
+[21:01:34] rule attempt failed
+[21:01:35] Rule 10: 'Your password must include this CAPTCHA:'
+[21:01:35] captcha: 
+[21:01:35] UNHANDLED rule — waiting
+[21:01:42] Rule 10: 'Your password must include this CAPTCHA:'
+[21:01:43] captcha: 491
+[21:01:51] rule attempt failed
+[21:01:51] Rule 10: 'Your password must include this CAPTCHA:'
+[21:01:52] captcha: 43f232
+[21:01:52] UNHANDLED rule — waiting
+[21:01:59] Rule 10: 'Your password must include this CAPTCHA:'
+[21:01:59] captcha: 43f2az
+[21:02:09] rule attempt failed
+[21:02:10] Rule 10: 'Your password must include this CAPTCHA:'
+[21:02:10] captcha: 290224
+[21:02:19] rule attempt failed
+[21:02:20] Rule 10: 'Your password must include this CAPTCHA:'
+[21:02:20] captcha: Ku655Y
+[21:02:29] rule attempt failed
+[21:02:30] Rule 10: 'Your password must include this CAPTCHA:'
+[21:02:31] captcha: Ku655Y
+[21:02:31] UNHANDLED rule — waiting
+[21:02:37] Rule 10: 'Your password must include this CAPTCHA:'
+[21:02:38] captcha: K4655Y
+[21:02:47] rule attempt failed
+[21:02:47] Rule 10: 'Your password must include this CAPTCHA:'
+[21:02:48] captcha: U655Y
+[21:02:57] rule attempt failed
+[21:02:58] Rule 10: 'Your password must include this CAPTCHA:'
+[21:02:59] captcha: K0655Y
+[21:03:07] rule attempt failed
+[21:03:08] Rule 10: 'Your password must include this CAPTCHA:'
+[21:03:09] captcha: Ku655Y
+[21:03:09] UNHANDLED rule — waiting
+[21:03:15] Rule 10: 'Your password must include this CAPTCHA:'
+[21:03:16] captcha: PhH
+[21:03:24] rule attempt failed
+[21:03:25] Rule 10: 'Your password must include this CAPTCHA:'
+[21:03:25] captcha: 
+[21:03:25] UNHANDLED rule — waiting
+[21:03:32] Rule 10: 'Your password must include this CAPTCHA:'
+[21:03:33] captcha: 54
+[21:03:41] rule attempt failed
+[21:03:42] Rule 10: 'Your password must include this CAPTCHA:'
+[21:03:42] captcha: 063J8V
+[21:03:51] rule handled, passed
+[21:03:51] GAME OVER: Game Over | Rule 9 broken. Password erased. | That was a speedrun. Wrong direction, though. | Try Again
+[21:03:54] seeding
+[21:04:02] Rule 1: 'Your password must be at least 17 characters.'
+[21:04:16] rule attempt failed
+[21:04:19] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:04:27] rule attempt failed
+[21:04:28] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:04:28] UNHANDLED rule — waiting
+[21:04:35] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:04:35] UNHANDLED rule — waiting
+[21:04:42] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:04:42] UNHANDLED rule — waiting
+[21:04:49] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:04:49] UNHANDLED rule — waiting
+[21:04:56] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:04:56] UNHANDLED rule — waiting
+[21:05:03] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:05:03] UNHANDLED rule — waiting
+[21:05:11] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:05:11] UNHANDLED rule — waiting
+[21:05:18] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:05:18] UNHANDLED rule — waiting
+[21:05:25] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:05:25] UNHANDLED rule — waiting
+[21:05:32] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:05:32] UNHANDLED rule — waiting
+[21:05:39] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:05:39] UNHANDLED rule — waiting
+[21:05:46] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:05:46] UNHANDLED rule — waiting
+[21:05:53] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:05:53] UNHANDLED rule — waiting
+[21:06:01] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:06:01] UNHANDLED rule — waiting
+[21:06:08] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:06:08] UNHANDLED rule — waiting
+[21:06:15] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:06:15] UNHANDLED rule — waiting
+[21:06:22] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:06:22] UNHANDLED rule — waiting
+[21:06:29] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:06:29] UNHANDLED rule — waiting
+[21:06:36] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:06:36] UNHANDLED rule — waiting
+[21:06:43] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:06:43] UNHANDLED rule — waiting
+[21:06:50] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:06:50] UNHANDLED rule — waiting
+[21:06:57] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:06:57] UNHANDLED rule — waiting
+[21:07:04] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:07:04] UNHANDLED rule — waiting
+[21:07:11] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:07:11] UNHANDLED rule — waiting
+[21:07:19] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:07:19] UNHANDLED rule — waiting
+[21:07:26] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:07:26] UNHANDLED rule — waiting
+[21:07:33] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:07:33] UNHANDLED rule — waiting
+[21:07:40] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:07:40] UNHANDLED rule — waiting
+[21:07:47] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:07:47] UNHANDLED rule — waiting
+[21:07:54] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:07:54] UNHANDLED rule — waiting
+[21:08:01] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:08:01] UNHANDLED rule — waiting
+[21:08:08] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:08:08] UNHANDLED rule — waiting
+[21:08:15] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:08:15] UNHANDLED rule — waiting
+[21:08:23] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:08:23] UNHANDLED rule — waiting
+[21:08:30] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:08:30] UNHANDLED rule — waiting
+[21:08:37] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:08:37] UNHANDLED rule — waiting
+[21:08:44] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:08:44] UNHANDLED rule — waiting
+[21:08:51] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:08:51] UNHANDLED rule — waiting
+[21:08:58] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:08:58] UNHANDLED rule — waiting
+[21:09:05] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:09:05] UNHANDLED rule — waiting
+[21:09:12] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:09:12] UNHANDLED rule — waiting
+[21:09:19] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:09:19] UNHANDLED rule — waiting
+[21:09:26] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:09:26] UNHANDLED rule — waiting
+[21:09:34] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:09:34] UNHANDLED rule — waiting
+[21:09:41] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:09:41] UNHANDLED rule — waiting
+[21:09:48] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:09:48] UNHANDLED rule — waiting
+[21:09:55] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:09:55] UNHANDLED rule — waiting
+[21:10:02] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:10:02] UNHANDLED rule — waiting
+[21:10:09] Rule 2: 'Your password must include a non-famous country currency sign.'
+[21:10:09] UNHANDLED rule — waiting

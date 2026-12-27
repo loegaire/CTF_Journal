@@ -1,0 +1,15 @@
+{
+  "id": 3,
+  "name": "Mos Espa",
+  "category": "Artificial Intelligence",
+  "value": 500,
+  "description": "3 drones start ahead of you. Pull off the comeback and get the flag.<br>\n<p style=\"color: #ffcc00;\"> Author: Indrath</p>\n",
+  "connection_info": "https://mosespa.nitectf.com",
+  "files": [],
+  "tags": [
+    "Artificial Intelligence",
+    "Reverse Engineering"
+  ],
+  "hints": [],
+  "solves": 1
+}

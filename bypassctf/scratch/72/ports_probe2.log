@@ -1,0 +1,6 @@
+127.1:3000   outer=200 kind=RESP inner=200 body='<!doctype html><html lang=en><head><meta charset=utf-8>\n<meta name=viewport content="width=device-wi' err=''
+127.1:9000   outer=200 kind=RESP inner=200 body='{"debug_asset":"/assets/app.js.map","instance_seed":"c33cf4a323e5043fd359e84015fa9fa3","legacy_flag"' err=''
+DONE 127.1
+orchestrator:3000   outer=200 kind=RESP inner=200 body='<!doctype html><html lang=en><head><meta charset=utf-8>\n<meta name=viewport content="width=device-wi' err=''
+orchestrator:9000   outer=200 kind=RESP inner=200 body='{"debug_asset":"/assets/app.js.map","instance_seed":"c33cf4a323e5043fd359e84015fa9fa3","legacy_flag"' err=''
+DONE orchestrator

@@ -1,0 +1,2 @@
+uid=1001(relay) gid=1001(relay) groups=1001(relay)
+tryhackme-2404

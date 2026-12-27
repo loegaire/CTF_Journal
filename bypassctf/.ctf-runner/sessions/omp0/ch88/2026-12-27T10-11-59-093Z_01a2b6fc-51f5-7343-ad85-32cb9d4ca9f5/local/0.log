@@ -1,0 +1,16 @@
+{"success": true, "data": {"id": 88, "name": "Echoes of the Old World", "value": 250, "description": "<div align=\"center\" style=\"font-size: 0.85rem; margin-bottom: 1rem;\"><strong>Author:</strong> <code>4N5H-007</code></div>\r\n\r\n*Some places survive the end of the world. Their names rarely do.*\r\n\r\nBuried beneath the debris of an abandoned quarantine zone, a weathered photograph was recovered from a survivor's journal. On its reverse, a few words remained legible.\r\n\r\n> \u201cI remember the evenings before the sirens, the warmth of those windows, and the quiet familiarity of that street.\r\n>\r\n> We never shared a wall, though we shared a neighbour.\r\n>\r\n> When they ordered us to evacuate, I left the keys beneath the counter. I thought I'd be back by morning.\r\n>\r\n> Years later, someone passing through told me the old sign was gone. A different name now hangs where mine once stood.\r\n>\r\n> I never learned what it was.\u201d\r\n\r\nThe journal ends there. The street, however, still has a story to tell.\r\n\r\n**Discover the name that replaced the one left behind.**\r\n\r\n**Flag Format:** `BYPASS_CTF{...}`", "attribution": null, "connection_info": null, "next_id": null, "category": "OSINT", "state": "visible", "max_attempts": 0, "position": 0, "logic": "any", "initial": null, "decay": null, "minimum": null, "function": "static", "type": "standard", "type_data": {"id": "standard", "name": "standard", "templates": {"create": "/plugins/challenges/assets/create.html", "update": "/plugins/challenges/assets/update.html", "view": "/plugins/challenges/assets/view.html"}, "scripts": {"create": "/plugins/challenges/assets/create.js", "update": "/plugins/challenges/assets/update.js", "view": "/plugins/challenges/assets/view.js"}}, "solves": 119, "solved_by_me": false, "attempts": 0, "files": ["/files/43127d52a8c482059340311053e3caa7/somewhere.png?token=eyJ1c2VyX2lkIjoxMTU1LCJ0ZWFtX2lkIjo3NzMsImZpbGVfaWQiOjcyfQ.azDnhw.BAKPb9vm0CkeVxq1_g68Xj4RD0o"], "tags": [], "hints": [], "rating": null, "ratings": null, "solution_id": null, "solution_state": "hidden", "view": "<div :class=\"getStyles()\" role=\"document\" x-data=\"Challenge\" x-init='id = 88; max_attempts = 0; attempts = 0; ratingValue = null; ratingReview = null;'>\n  <div class=\"modal-content\">\n    <div class=\"modal-body py-4 px-4 px-sm-5\">\n\n      <div>\n        <button type=\"button\" class=\"btn-close float-end\" data-bs-dismiss=\"modal\" aria-label=\"Close\"></button>\n\n        <ul class=\"nav nav-tabs\">\n          <li class=\"nav-item\">\n            <button class=\"nav-link active\" data-bs-target=\"#challenge\" @click=\"showChallenge()\">\n              Challenge\n            </button>\n          </li>\n\n          \n            \n          \n\n          \n            <li class=\"nav-item\" x-show=\"getSolutionId()\">\n              <button class=\"nav-link challenge-solution\" data-bs-target=\"#solution\" @click=\"showSolution()\">\n                Solution\n          
+--- tools ---
+/usr/bin/zbarimg
+/home/thinh/.local/bin/binwalk
+README.md
+c2-exfil-pcap-rev
+crypto
+forensics
+hw-8051-mcu-uart-recovery
+misc
+pwn
+rev
+steganography
+wasm-go
+web
+web-js-rev

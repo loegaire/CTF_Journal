@@ -1,0 +1,275 @@
+{
+ "text": "Enter game text | Rule 10 | Rule 5 | Rule 9 | Rule 8 | Rule 7 | Rule 6 | Rule 4 | Rule 3 | Rule 2 | Rule 1",
+ "value": "goSanity-VII-Vheck2026\u20b8\u20be9999993JunePreacherZ8BWHOZ8BWHW28donereasonstop2884HWZABWHWZABUHW8TEN3exWEWaexwP2kh8bOSHSKE05HSKE05H3ISKEWH",
+ "rules": [
+  {
+   "id": "Rule 10",
+   "passed": false,
+   "body": "Rule 10",
+   "imgs": [
+    "rule-prompt-img",
+    "captcha-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 5",
+   "passed": false,
+   "body": "Rule 5",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 9",
+   "passed": true,
+   "body": "Rule 9",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 8",
+   "passed": true,
+   "body": "Rule 8",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 7",
+   "passed": true,
+   "body": "Rule 7",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 6",
+   "passed": true,
+   "body": "Rule 6",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 4",
+   "passed": true,
+   "body": "Rule 4",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 3",
+   "passed": true,
+   "body": "Rule 3",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 2",
+   "passed": true,
+   "body": "Rule 2",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 1",
+   "passed": true,
+   "body": "Rule 1",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  }
+ ],
+ "buttons": [
+  {
+   "t": "",
+   "cls": "icon-btn",
+   "disabled": false
+  }
+ ],
+ "inputs": [
+  {
+   "id": "entry",
+   "cls": "password-input",
+   "value": "goSanity-VII-Vheck2026\u20b8\u20be9999993JunePreacherZ8BWHOZ8BWHW28donereasonstop2884HWZAB"
+  }
+ ],
+ "svgs": 0,
+ "signTexts": []
+}
+SAVED: [{"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_02_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_04_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_05_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_06_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_07_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_08_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_09_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_10_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_11_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_12_rule-prompt-img.png", "cls": "rule-prompt-img"}]
+[23:10:22] Rule 10: 'Your password must include this CAPTCHA:'
+[23:10:23] captcha: t2W3H0
+[23:10:32] rule attempt failed
+[23:10:33] Rule 10: 'Your password must include this CAPTCHA:'
+[23:10:33] captcha: t2WSH0
+[23:10:42] rule attempt failed
+[23:10:43] Rule 10: 'Your password must include this CAPTCHA:'
+[23:10:43] captcha: t2WsHI
+[23:10:52] rule attempt failed
+[23:10:53] Rule 10: 'Your password must include this CAPTCHA:'
+[23:10:54] captcha: t2WSHU
+[23:11:03] rule attempt failed
+[23:11:04] Rule 10: 'Your password must include this CAPTCHA:'
+[23:11:04] captcha: 2WSH0
+[23:11:13] rule attempt failed
+[23:11:13] Rule 10: 'Your password must include this CAPTCHA:'
+[23:11:14] captcha: 12WSHU
+[23:11:23] rule attempt failed
+[23:11:23] Rule 10: 'Your password must include this CAPTCHA:'
+[23:11:24] captcha: 20SH0
+[23:11:33] rule attempt failed
+[23:11:34] Rule 10: 'Your password must include this CAPTCHA:'
+[23:11:34] captcha: t2wsHU
+[23:11:44] rule attempt failed
+[23:11:44] Rule 10: 'Your password must include this CAPTCHA:'
+[23:11:45] captcha: t2WSH0
+[23:11:54] rule attempt failed
+[23:11:55] Rule 10: 'Your password must include this CAPTCHA:'
+[23:12:05] captcha: donereasonstop
+[23:12:08] UNHANDLED rule — waiting
+[23:12:15] Rule 10: 'Your password must include this CAPTCHA:'
+[23:12:16] captcha: WFWWBPY
+[23:12:26] rule attempt failed
+[23:12:27] Rule 10: 'Your password must include this CAPTCHA:'
+[23:12:28] captcha: WFWBPY
+[23:12:37] rule attempt failed
+[23:12:37] Rule 10: 'Your password must include this CAPTCHA:'
+[23:12:38] captcha: WFWBPY
+[23:12:47] rule attempt failed
+[23:12:47] Rule 10: 'Your password must include this CAPTCHA:'
+[23:12:48] captcha: UFWBPY
+[23:12:57] rule attempt failed
+[23:12:58] Rule 10: 'Your password must include this CAPTCHA:'
+[23:12:59] captcha: WFWBPY
+[23:13:08] rule attempt failed
+[23:13:09] Rule 10: 'Your password must include this CAPTCHA:'
+[23:13:09] captcha: WFBPY
+[23:13:18] rule attempt failed
+[23:13:19] Rule 10: 'Your password must include this CAPTCHA:'
+[23:13:19] captcha: WFUBPY
+[23:13:29] rule attempt failed
+[23:13:29] Rule 10: 'Your password must include this CAPTCHA:'
+[23:13:30] captcha: WFBPY
+[23:13:39] rule attempt failed
+[23:13:40] Rule 10: 'Your password must include this CAPTCHA:'
+[23:13:40] captcha: WFUBPY
+[23:13:49] rule attempt failed
+[23:13:50] Rule 10: 'Your password must include this CAPTCHA:'
+[23:13:50] captcha: UFUBPY
+[23:13:59] rule attempt failed
+[23:13:59] Rule 10: 'Your password must include this CAPTCHA:'
+[23:14:00] captcha: WFWBPY
+[23:14:08] rule attempt failed
+[23:14:09] Rule 10: 'Your password must include this CAPTCHA:'
+[23:14:10] captcha: WFWBPY
+[23:14:18] rule attempt failed
+[23:14:19] Rule 10: 'Your password must include this CAPTCHA:'
+[23:14:19] captcha: WFUBPY
+[23:14:29] rule attempt failed
+[23:14:29] Rule 10: 'Your password must include this CAPTCHA:'
+[23:14:30] captcha: WFWBPY
+[23:14:39] rule attempt failed
+[23:14:39] Rule 10: 'Your password must include this CAPTCHA:'
+[23:14:40] captcha: UBPY
+[23:14:48] rule attempt failed
+[23:14:49] Rule 10: 'Your password must include this CAPTCHA:'
+[23:14:50] captcha: WFWBPY
+[23:15:00] rule attempt failed
+[23:15:00] Rule 10: 'Your password must include this CAPTCHA:'
+[23:15:01] captcha: WF0B
+[23:15:09] rule attempt failed
+[23:15:10] Rule 10: 'Your password must include this CAPTCHA:'
+[23:15:10] captcha: WFWBPY
+[23:15:19] rule attempt failed
+[23:15:19] Rule 10: 'Your password must include this CAPTCHA:'
+[23:15:20] captcha: WFUBPY
+[23:15:29] rule attempt failed
+[23:15:30] Rule 10: 'Your password must include this CAPTCHA:'
+[23:15:31] captcha: WFUBPY
+[23:15:40] rule attempt failed
+[23:15:40] Rule 10: 'Your password must include this CAPTCHA:'
+[23:15:41] captcha: WFWBPY
+[23:15:50] rule attempt failed
+[23:15:50] Rule 10: 'Your password must include this CAPTCHA:'
+[23:15:51] captcha: WFWBPY
+[23:16:00] rule attempt failed
+[23:16:01] Rule 10: 'Your password must include this CAPTCHA:'
+[23:16:01] captcha: WFUBPY
+[23:16:11] rule attempt failed
+[23:16:11] Rule 10: 'Your password must include this CAPTCHA:'
+[23:16:12] captcha: WFUBPY
+[23:16:20] rule attempt failed
+[23:16:21] Rule 10: 'Your password must include this CAPTCHA:'
+[23:16:21] captcha: WFWBPY
+[23:16:31] rule attempt failed
+[23:16:32] Rule 10: 'Your password must include this CAPTCHA:'
+[23:16:32] captcha: WFUBPY
+[23:16:42] rule attempt failed
+[23:16:42] Rule 10: 'Your password must include this CAPTCHA:'
+[23:16:43] captcha: WFWBPY
+[23:16:52] rule attempt failed
+[23:16:53] Rule 10: 'Your password must include this CAPTCHA:'
+[23:16:53] captcha: WFWBPY
+[23:17:03] rule attempt failed
+[23:17:04] Rule 10: 'Your password must include this CAPTCHA:'
+[23:17:04] captcha: WFWBPY
+[23:17:13] rule attempt failed
+[23:17:14] Rule 10: 'Your password must include this CAPTCHA:'
+[23:17:15] captcha: WFWBPY
+[23:17:24] rule attempt failed
+[23:17:25] Rule 10: 'Your password must include this CAPTCHA:'
+[23:17:25] captcha: WFWBPY
+[23:17:34] rule attempt failed
+[23:17:35] Rule 10: 'Your password must include this CAPTCHA:'
+[23:17:35] captcha: WFWBPY
+[23:17:45] rule attempt failed
+[23:17:45] Rule 10: 'Your password must include this CAPTCHA:'
+[23:17:46] captcha: WFWBPY
+[23:17:55] rule attempt failed
+[23:17:55] Rule 10: 'Your password must include this CAPTCHA:'
+[23:17:56] captcha: WFWBPY
+[23:18:05] rule attempt failed
+[23:18:05] Rule 10: 'Your password must include this CAPTCHA:'
+[23:18:06] captcha: WFWBPY
+[23:18:16] rule attempt failed
+[23:18:16] Rule 10: 'Your password must include this CAPTCHA:'
+[23:18:17] captcha: WFWBPY
+[23:18:26] rule attempt failed
+[23:18:27] Rule 10: 'Your password must include this CAPTCHA:'
+[23:18:27] captcha: WFWBPY
+[23:18:36] rule attempt failed
+[23:18:37] Rule 10: 'Your password must include this CAPTCHA:'
+[23:18:37] captcha: WFWBPY
+[23:18:47] rule attempt failed
+[23:18:47] Rule 10: 'Your password must include this CAPTCHA:'
+[23:18:48] captcha: WFWBPY
+[23:18:58] rule attempt failed
+[23:18:58] Rule 10: 'Your password must include this CAPTCHA:'
+[23:18:59] captcha: WFABPY
+[23:19:07] rule attempt failed
+[23:19:08] Rule 10: 'Your password must include this CAPTCHA:'
+[23:19:08] captcha: WFWBPY
+[23:19:17] rule attempt failed
+[23:19:18] Rule 10: 'Your password must include this CAPTCHA:'
+[23:19:18] captcha: WFWBPY
+[23:19:27] rule attempt failed
+[23:19:28] Rule 10: 'Your password must include this CAPTCHA:'
+[23:19:28] captcha: WFWBPY
+[23:19:37] rule attempt failed
+[23:19:38] Rule 10: 'Your password must include this CAPTCHA:'
+[23:19:39] captcha: UFWBPY

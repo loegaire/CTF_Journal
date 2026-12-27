@@ -1,0 +1,27 @@
+SystemUptimeMs: 5989818
+Process: unknown
+Build: google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.043/12960925:userdebug/dev-keys
+System-App: true
+Uptime-Millis: 5989806
+Loop-Violation-Number: 7
+Duration-Millis: 5
+
+android.os.strictmode.DiskWriteViolation
+	at android.os.StrictMode$AndroidBlockGuardPolicy.onWriteToDisk(StrictMode.java:1639)
+	at libcore.io.BlockGuardOs.rename(BlockGuardOs.java:372)
+	at java.io.UnixFileSystem.rename(UnixFileSystem.java:419)
+	at java.io.File.renameTo(File.java:1426)
+	at android.util.AtomicFile.rename(AtomicFile.java:350)
+	at android.util.AtomicFile.finishWrite(AtomicFile.java:184)
+	at com.android.server.input.PersistentDataStore$Injector.finishWrite(PersistentDataStore.java:608)
+	at com.android.server.input.PersistentDataStore.save(PersistentDataStore.java:280)
+	at com.android.server.input.PersistentDataStore.saveIfNeeded(PersistentDataStore.java:97)
+	at com.android.server.input.KeyboardLayoutManager.onInputDeviceChangedInternal(KeyboardLayoutManager.java:250)
+	at com.android.server.input.KeyboardLayoutManager.onInputDeviceChanged(KeyboardLayoutManager.java:190)
+	at android.hardware.input.InputManagerGlobal$InputDeviceListenerDelegate.handleMessage(InputManagerGlobal.java:329)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:232)
+	at android.os.Looper.loop(Looper.java:317)
+	at android.os.HandlerThread.run(HandlerThread.java:85)
+	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+

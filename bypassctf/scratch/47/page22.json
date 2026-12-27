@@ -1,0 +1,25 @@
+{
+ "note": 22,
+ "description": "An exact monic degree-nine polynomial splits into nine distinct linear factors over the given prime field.\n\nCanonical answer: roots sorted and comma-separated.",
+ "evidence": [
+  {
+   "name": "observations.json",
+   "json": {
+    "p": 1000003,
+    "coefficients": [
+     902719,
+     834658,
+     464883,
+     273299,
+     735048,
+     517618,
+     385842,
+     129999,
+     359867,
+     1
+    ],
+    "answer_sha256": "a716ebc059cbb932e37930e5767fbb87102100162d41743dd2ec54724b2e91eb"
+   }
+  }
+ ]
+}

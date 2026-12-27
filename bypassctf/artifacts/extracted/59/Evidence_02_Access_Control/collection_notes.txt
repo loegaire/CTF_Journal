@@ -1,0 +1,1 @@
+Reader audit is UTC. Temporary reader decisions can be GRANTED before physical presence is established. Only GRANTED + VERIFIED with a valid active badge establishes a verified session.

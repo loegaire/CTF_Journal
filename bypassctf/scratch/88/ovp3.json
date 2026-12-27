@@ -1,0 +1,599 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-27T11:43:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3863626755,
+  "lat": 52.2167255,
+  "lon": 21.0178984,
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:housenumber": "8",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "amenity": "restaurant",
+    "check_date": "2026-10-05",
+    "indoor_seating": "yes",
+    "name": "MOD",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "outdoor_seating": "sidewalk",
+    "phone": "+48 570 205 746",
+    "website": "https://modoleandrow8.pl/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 3863718484,
+  "lat": 52.2167721,
+  "lon": 21.0188811,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Oleandrów",
+    "amenity": "pub",
+    "check_date": "2026-10-05",
+    "indoor_seating": "yes",
+    "name": "Małe Piwo",
+    "opening_hours": "Mo-Sa 17:00-24:00; Su 16:00-22:00",
+    "outdoor_seating": "street",
+    "website": "http://malepiwo.waw.pl/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 4871708185,
+  "lat": 52.2167878,
+  "lon": 21.0189497,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Oleandrów",
+    "alt_name": "Ol3",
+    "amenity": "bar",
+    "check_date": "2026-10-05",
+    "indoor_seating": "yes",
+    "name": "Ole",
+    "opening_hours": "18:00-24:00",
+    "outdoor_seating": "parklet",
+    "smoking": "outside",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 4871708187,
+  "lat": 52.2170134,
+  "lon": 21.0191672,
+  "tags": {
+    "addr:housenumber": "21/25",
+    "addr:street": "Marszałkowska",
+    "amenity": "restaurant",
+    "check_date": "2026-10-05",
+    "cuisine": "sushi",
+    "indoor_seating": "yes",
+    "name": "Oni Izakaya",
+    "opening_hours": "We 16:00-22:00; Th 16:00-23:00; Fr-Sa 16:00-24:00; Su 14:00-21:00",
+    "outdoor_seating": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5921871211,
+  "lat": 52.2168654,
+  "lon": 21.0194244,
+  "tags": {
+    "addr:housenumber": "19",
+    "addr:street": "Marszałkowska",
+    "amenity": "cafe",
+    "check_date": "2025-07-25",
+    "indoor_seating": "yes",
+    "name": "Kubuś",
+    "opening_hours": "08:00-20:00",
+    "outdoor_seating": "sidewalk",
+    "shop": "bakery",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5921871212,
+  "lat": 52.2170476,
+  "lon": 21.0193118,
+  "tags": {
+    "addr:housenumber": "21/25",
+    "addr:street": "Marszałkowska",
+    "check_date": "2026-10-05",
+    "name": "IPN",
+    "opening_hours": "Mo-Fr 08:30-16:30",
+    "shop": "books",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9984033027,
+  "lat": 52.2167839,
+  "lon": 21.0194770,
+  "tags": {
+    "addr:housenumber": "19",
+    "addr:street": "Marszałkowska",
+    "check_date": "2024-12-27",
+    "craft": "leather_crafter",
+    "name": "Manufaktura Toreb",
+    "shop": "bag",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 9984033034,
+  "lat": 52.2173044,
+  "lon": 21.0191695,
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:housenumber": "21/25",
+    "addr:street": "Marszałkowska",
+    "check_date": "2024-08-28",
+    "email": "przystanek.historia@ipn.gov.pl",
+    "name": "Przystanek Historia",
+    "official_name": "Przystanek Historia - Centrum Edukacyjne IPN im. Janusza Kurtyki",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "operator": "Instytut Pamięci Narodowej",
+    "tourism": "museum",
+    "website": "https://przystanekhistoria.pl/pa2/",
+    "wheelchair": "yes",
+    "wikidata": "Q109279956",
+    "wikipedia": "pl:Centrum Edukacyjne Instytutu Pamięci Narodowej Przystanek Historia im. Janusza Kurtyki"
+  }
+},
+{
+  "type": "node",
+  "id": 10969786356,
+  "lat": 52.2168561,
+  "lon": 21.0184666,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Oleandrów",
+    "amenity": "cafe",
+    "check_date": "2026-10-05",
+    "cuisine": "japanese",
+    "indoor_seating": "yes",
+    "internet_access": "yes",
+    "name": "Moya Matcha",
+    "outdoor_seating": "street",
+    "takeaway": "yes",
+    "website": "https://moyamatcha.com/moya-matcha-oleandrow/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12075690273,
+  "lat": 52.2174865,
+  "lon": 21.0186821,
+  "tags": {
+    "addr:housenumber": "21/25",
+    "addr:street": "Marszałkowska",
+    "check_date": "2025-07-25",
+    "shop": "vacant",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512109,
+  "lat": 52.2166504,
+  "lon": 21.0183330,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "disused:shop": "perfumery",
+    "name": "Sen Nocy Letniej",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512111,
+  "lat": 52.2167360,
+  "lon": 21.0187215,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "Ello",
+    "opening_hours": "Mo-Fr 12:00-19:00; Sa 12:00-16:00",
+    "shop": "houseware",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512112,
+  "lat": 52.2167228,
+  "lon": 21.0186612,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "SH",
+    "opening_hours": "Mo-Fr 12:00-19:00; Sa 12:00-17:00",
+    "shop": "sports",
+    "sport": "skateboard",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512113,
+  "lat": 52.2166953,
+  "lon": 21.0185384,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "contact:instagram": "https://www.instagram.com/_fotopol/",
+    "email": "galeria@fotopol.pl",
+    "gallery": "photography",
+    "name": "Fotopol",
+    "opening_hours": "We-Fr 17:00-20:00; Sa 12:00-16:00",
+    "shop": "art",
+    "tourism": "gallery",
+    "website": "fotopol.pl",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512114,
+  "lat": 52.2166768,
+  "lon": 21.0184525,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "clothes": "women;beach",
+    "disused:shop": "clothes",
+    "name": "Switcha",
+    "opening_hours": "Tu-Sa 11:00-19:00; Su 11:00-15:00",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512115,
+  "lat": 52.2166631,
+  "lon": 21.0183910,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "Rojewscy",
+    "opening_hours": "Mo-Th 10:00-18:00; Fr 10:00-17:00",
+    "shop": "jewelry",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512116,
+  "lat": 52.2166373,
+  "lon": 21.0182734,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "John & Mary",
+    "opening_hours": "Mo,Su off; Tu-Fr 14:00-19:00; Sa 12:00-16:00",
+    "shop": "bag",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512119,
+  "lat": 52.2168805,
+  "lon": 21.0185706,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "Oleandrów",
+    "check_date": "2025-07-25",
+    "clothes": "sports",
+    "name": "Kickback",
+    "opening_hours": "Fr 14:00-19:00; Sa 12:00-18:00; Su 12:00-16:00",
+    "shop": "clothes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512120,
+  "lat": 52.2168938,
+  "lon": 21.0186320,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "Kopi",
+    "opening_hours": "Tu-Fr 12:00-19:00; Sa 12:00-16:00",
+    "shop": "jewelry",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512121,
+  "lat": 52.2168314,
+  "lon": 21.0183605,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "clothes": "workwear",
+    "name": "Ordynator",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00",
+    "shop": "clothes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512122,
+  "lat": 52.2168037,
+  "lon": 21.0182289,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Oleandrów",
+    "check_date": "2026-10-05",
+    "name": "Polski Związek Łuczniczy",
+    "office": "association"
+  }
+},
+{
+  "type": "node",
+  "id": 13024512123,
+  "lat": 52.2168109,
+  "lon": 21.0190563,
+  "tags": {
+    "addr:housenumber": "19",
+    "addr:street": "Marszałkowska",
+    "check_date": "2026-10-05",
+    "name": "Bazar Miejski",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+    "shop": "second_hand",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 109388254,
+  "center": {
+    "lat": 52.2165717,
+    "lon": 21.0195115
+  },
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "17",
+    "addr:postcode": "00-628",
+    "addr:street": "Marszałkowska",
+    "building": "apartments",
+    "building:levels": "7",
+    "historic": "yes",
+    "roof:levels": "1",
+    "roof:shape": "flat",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 109388257,
+  "center": {
+    "lat": 52.2167977,
+    "lon": 21.0192539
+  },
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "19",
+    "addr:postcode": "00-628",
+    "addr:street": "Marszałkowska",
+    "building": "apartments",
+    "building:levels": "7",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 109388258,
+  "center": {
+    "lat": 52.2167950,
+    "lon": 21.0179237
+  },
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "8",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 109388260,
+  "center": {
+    "lat": 52.2172823,
+    "lon": 21.0189568
+  },
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "21/25",
+    "addr:postcode": "00-628",
+    "addr:street": "Marszałkowska",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 109388263,
+  "center": {
+    "lat": 52.2170211,
+    "lon": 21.0189684
+  },
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "2/4",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 371870212,
+  "center": {
+    "lat": 52.2167245,
+    "lon": 21.0188362
+  },
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "3",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 371870213,
+  "center": {
+    "lat": 52.2169679,
+    "lon": 21.0186909
+  },
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "4",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 371870214,
+  "center": {
+    "lat": 52.2166160,
+    "lon": 21.0184397
+  },
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "5",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "roof:levels": "1",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 371870215,
+  "center": {
+    "lat": 52.2168573,
+    "lon": 21.0182934
+  },
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "6",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:levels": "5",
+    "historic": "yes",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 371870216,
+  "center": {
+    "lat": 52.2165565,
+    "lon": 21.0180795
+  },
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:city:simc": "0918123",
+    "addr:housenumber": "7",
+    "addr:postcode": "00-629",
+    "addr:street": "Oleandrów",
+    "building": "apartments",
+    "building:colour": "beige",
+    "building:levels": "5",
+    "historic": "yes",
+    "roof:colour": "dimgray",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 997785630,
+  "center": {
+    "lat": 52.2172633,
+    "lon": 21.0189853
+  },
+  "tags": {
+    "addr:housenumber": "21/25",
+    "addr:street": "Marszałkowska",
+    "building": "office",
+    "building:levels": "1",
+    "source": "www.geoportal.gov.pl"
+  }
+}
+
+  ]
+}

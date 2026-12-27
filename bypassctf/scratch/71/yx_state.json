@@ -1,0 +1,135 @@
+{
+ "form": {
+  "action": "/images/search",
+  "searchLabel": "Search",
+  "clearLabel": "Clear",
+  "isCbirDisabled": false,
+  "hiddenInputs": [],
+  "logo": {
+   "href": "//yandex.com",
+   "isForeign": true,
+   "size": 44
+  },
+  "isNewRuntime": true,
+  "placeholder": "Find an image"
+ },
+ "navigation": {
+  "tabs": [
+   {
+    "id": "search",
+    "label": "Web",
+    "url": "//yandex.com",
+    "params": {
+     "text": "[$query]",
+     "site": "[$site]",
+     "source": "tabbar"
+    }
+   },
+   {
+    "id": "search_neuro",
+    "label": "Yandex AI",
+    "url": "//yandex.com",
+    "params": {
+     "text": "[$query]",
+     "source": "tabbar",
+     "promo": "force_neuro"
+    },
+    "target": "_self"
+   },
+   {
+    "id": "images",
+    "label": "Images",
+    "url": "//yandex.com/images",
+    "params": {
+     "site": "[$site]",
+     "parent-reqid": "[$reqid]"
+    },
+    "target": "_self"
+   },
+   {
+    "id": "video",
+    "label": "Video",
+    "url": "//yandex.com/video",
+    "params": {
+     "text": "[$query]",
+     "site": "[$site]",
+     "noreask": "[$noreask]",
+     "parent-reqid": "[$reqid]",
+     "from": "tabbar"
+    }
+   },
+   {
+    "id": "maps",
+    "label": "Maps",
+    "url": "//yandex.com/maps/",
+    "params": {
+     "text": "[$query]",
+     "source": "serp_navig"
+    }
+   },
+   {
+    "id": "translate",
+    "label": "Translate",
+    "url": "//translate.yandex.com",
+    "params": {
+     "text": "[$query]",
+     "from": "tabbar"
+    }
+   }
+  ],
+  "isMordaTabs": true
+ },
+ "user": {
+  "ariaLabel": "Меню",
+  "loggedIn": false,
+  "dialogProps": {
+   "host": "yandex.com",
+   "platform": "desktop",
+   "lang": "en",
+   "project": "images",
+   "tld": "com",
+   "queryParams": {
+    "utm_source": "images",
+    "exp_flags": "my_search,my_search_addition,skin",
+    "preset": "oceania"
+   }
+  },
+  "loginUrl": "https://passport.yandex.com/auth?origin=images_head_auth&login%5B%5D=",
+  "clearLoginUrl": "https://passport.yandex.com/auth?origin=images_head_auth&login%5B%5D=",
+  "loginText": "Log in"
+ },
+ "actions": {
+  "hasCbir": true
+ },
+ "context": {
+  "query": "",
+  "reqid": "1798362184051388-11383543189161800874-syqpktkdhlv3yjbo-BAL",
+  "lr": "10552",
+  "page": "search-by-image",
+  "selectedTabId": "images",
+  "expFlags": {},
+  "aliceDeeplink": "{\"text\":\"\"}",
+  "isAjaxDisabled": true,
+  "counters": {
+   "type": "w",
+   "data": {
+    "login": "175.290.290",
+    "register": "175.290.727",
+    "logo": "8.228.175.179",
+    "tab-search": "8.228.208.153",
+    "tab-search_neuro": "8.228.208.",
+    "tab-images": "8.228.208.277",
+    "tab-video": "8.228.208.231",
+    "tab-maps": "8.228.208.23",
+    "tab-translate": "8.228.208.575"
+   }
+  }
+ },
+ "embedded": false,
+ "loggedIn": false,
+ "mix": {
+  "outerContainer": [
+   "HeaderDesktop_tr"
+  ]
+ }
+}

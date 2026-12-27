@@ -1,0 +1,1 @@
+Local timestamp carries no timezone suffix. Convert to UTC by subtracting signed local_minus_utc offset. A staged commit must occur from the verified login time through 120 seconds after it. Draft and abort events are not commits.

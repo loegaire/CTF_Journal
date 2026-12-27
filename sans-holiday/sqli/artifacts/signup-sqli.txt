@@ -1,0 +1,135 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+vary: Cookie
+x-cloud-trace-context: 976023d3193c97b5ebbd08ff8c7f9356
+date: Wed, 02 Dec 2026 15:22:43 GMT
+server: Google Frontend
+content-length: 5351
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Pole Task Tracker - Sign Up</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script>
+        function initializeSnowflakes() {
+            const snowflakes = document.querySelectorAll('.snowflake');
+            snowflakes.forEach((snowflake) => {
+                // Random horizontal position (0-100%)
+                const randomX = Math.random() * 100;
+                snowflake.style.left = randomX + '%';
+                
+                // Random size between 75% and 200%
+                const randomSize = 0.75 + Math.random() * 1.25;
+                snowflake.style.fontSize = (1.5 * randomSize) + 'em';
+                
+                // Random animation duration (8s to 15s)
+                const randomDuration = 8 + Math.random() * 7;
+                snowflake.style.animationDuration = randomDuration + 's';
+                
+                // Use negative animation delay to make snowflakes appear at random positions initially
+                // This simulates the animation already being in progress
+                const randomDelay = -Math.random() * randomDuration;
+                snowflake.style.animationDelay = randomDelay + 's';
+            });
+        }
+
+        async function checkUsernameAvailability() {
+            const username = document.getElementById('username').value;
+            const response = await fetch(`/check-username?username=${encodeURIComponent(username)}`);
+            const data = await response.json();
+
+            const feedback = document.getElementById('username-feedback');
+            if (data.available) {
+                feedback.textContent = "Username is available.";
+                feedback.style.color = "green";
+            } else {
+                feedback.textContent = "Sorry that username has already been taken.";
+                feedback.style.color = "red";
+            }
+        }
+
+        function validateInputLength(input, feedbackId) {
+            const feedback = document.getElementById(feedbackId);
+            if (input.value.length > 20) {
+                feedback.textContent = "Maximum 20 characters allowed.";
+                feedback.style.color = "red";
+            } else {
+                feedback.textContent = "";
+            }
+        }
+
+        function validateAlphanumeric(input, feedbackId) {
+            const feedback = document.getElementById(feedbackId);
+            const alphanumericRegex = /^[a-zA-Z0-9]*$/;
+            if (!alphanumericRegex.test(input.value)) {
+                feedback.textContent = "Only alphanumeric characters are allowed.";
+                feedback.style.color = "red";
+            } else {
+                feedback.textContent = "";
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeSnowflakes();
+
+            const usernameInput = document.getElementById('username');
+            const passwordInput = document.getElementById('password');
+
+            usernameInput.addEventListener('input', () => {
+                validateInputLength(usernameInput, 'username-feedback');
+                validateAlphanumeric(usernameInput, 'username-feedback');
+            });
+
+            passwordInput.addEventListener('input', () => validateInputLength(passwordInput, 'password-feedback'));
+        });
+    </script>
+</head>
+<body>
+    <div class="snowflakes" aria-hidden="true">
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+    </div>
+    <div class="container">
+        <h1>Sign Up for the North Pole Task Tracker</h1>
+        <p>The North Pole Task Tracker is currently in a closed beta. If you've received an invite code complete the signup below.</p>
+        <form method="POST" action="/signup">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" oninput="checkUsernameAvailability()" required>
+            <span id="username-feedback"></span>
+            <br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <span id="password-feedback"></span>
+            <br>
+            <label for="invite-code">Invite Code:</label>
+            <input type="text" id="invite-code" name="invite_code" required>
+            <br>
+            <button type="submit">Sign Up</button>
+        </form>
+        
+            <p style="color: red;">Sorry, the invite code you entered was invalid.</p>
+        
+        <p>Already have an account? <a href="/login">Login here</a></p>
+    </div>
+</body>
+</html>

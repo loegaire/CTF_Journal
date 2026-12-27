@@ -1,0 +1,13 @@
+# Nmap 7.92 scan initiated Sun Dec  6 12:45:44 2026 as: nmap -Pn -sV -sC --max-retries 3 -p 22 -oN artifacts/nmap-ssh.txt 10.48.145.39
+Nmap scan report for 10.48.145.39
+Host is up (0.24s latency).
+
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.5 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 ea:7c:95:de:a4:aa:3d:8c:4f:ca:ed:0f:d3:26:68:7b (ECDSA)
+|_  256 c1:4f:ba:dc:49:b4:f7:68:5c:8c:34:1c:dd:8a:e9:24 (ED25519)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Dec  6 12:45:50 2026 -- 1 IP address (1 host up) scanned in 5.52 seconds

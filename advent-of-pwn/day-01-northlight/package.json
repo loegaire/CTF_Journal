@@ -1,0 +1,15 @@
+{
+  "name": "northlight",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "mkdir -p public/vendor && cp node_modules/three/build/three.module.min.js node_modules/three/examples/jsm/utils/BufferGeometryUtils.js public/vendor/ && cp node_modules/three/LICENSE public/vendor/THREE-LICENSE && cp node_modules/livekit-client/dist/livekit-client.esm.mjs public/vendor/livekit-client.js && cp node_modules/livekit-client/LICENSE public/vendor/LIVEKIT-LICENSE",
+    "start": "node server/main.js"
+  },
+  "dependencies": {
+    "livekit-client": "2.26.0",
+    "obscenity": "0.4.6",
+    "three": "0.170.0",
+    "ws": "8.23.1"
+  }
+}

@@ -1,0 +1,49 @@
+SystemUptimeMs: 42630
+Process: unknown
+Build: google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.043/12960925:userdebug/dev-keys
+System-App: true
+Uptime-Millis: 42629
+
+android.os.strictmode.LeakedClosableViolation: A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+	at android.os.StrictMode$AndroidCloseGuardReporter.report(StrictMode.java:2011)
+	at dalvik.system.CloseGuard.warnIfOpen(CloseGuard.java:336)
+	at android.hardware.HardwareBuffer.finalize(HardwareBuffer.java:298)
+	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:370)
+	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:350)
+	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:322)
+	at java.lang.Daemons$Daemon.run(Daemons.java:131)
+	at java.lang.Thread.run(Thread.java:1012)
+Caused by: java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:292)
+	at android.window.ScreenCapture.nativeCaptureLayers(Native Method)
+	at android.window.ScreenCapture.captureLayers(ScreenCapture.java:139)
+	at android.window.ScreenCapture.captureLayersExcluding(ScreenCapture.java:167)
+	at com.android.server.wm.AbsAppSnapshotController.createSnapshot(AbsAppSnapshotController.java:277)
+	at com.android.server.wm.AbsAppSnapshotController.snapshot(AbsAppSnapshotController.java:219)
+	at com.android.server.wm.AbsAppSnapshotController.snapshot(AbsAppSnapshotController.java:207)
+	at com.android.server.wm.AbsAppSnapshotController.captureSnapshot(AbsAppSnapshotController.java:168)
+	at com.android.server.wm.AbsAppSnapshotController.recordSnapshotInner(AbsAppSnapshotController.java:181)
+	at com.android.server.wm.TaskSnapshotController.recordSnapshot(TaskSnapshotController.java:168)
+	at com.android.server.wm.TaskSnapshotController.recordSnapshot(TaskSnapshotController.java:161)
+	at com.android.server.wm.SnapshotController.onTransactionReady(SnapshotController.java:92)
+	at com.android.server.wm.Transition.onTransactionReady(Transition.java:1888)
+	at com.android.server.wm.BLASTSyncEngine$SyncGroup.finishNow(BLASTSyncEngine.java:274)
+	at com.android.server.wm.BLASTSyncEngine$SyncGroup.tryFinish(BLASTSyncEngine.java:206)
+	at com.android.server.wm.BLASTSyncEngine$SyncGroup.-$$Nest$mtryFinish(BLASTSyncEngine.java:0)
+	at com.android.server.wm.BLASTSyncEngine.onSurfacePlacement(BLASTSyncEngine.java:579)
+	at com.android.server.wm.RootWindowContainer.performSurfacePlacementNoTrace(RootWindowContainer.java:803)
+	at com.android.server.wm.RootWindowContainer.performSurfacePlacement(RootWindowContainer.java:751)
+	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop(WindowSurfacePlacer.java:177)
+	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:126)
+	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:115)
+	at com.android.server.wm.WindowSurfacePlacer$Traverser.run(WindowSurfacePlacer.java:57)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:232)
+	at android.os.Looper.loop(Looper.java:317)
+	at android.os.HandlerThread.run(HandlerThread.java:85)
+	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+
+A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.

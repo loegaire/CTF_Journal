@@ -1,0 +1,30 @@
+SystemUptimeMs: 19290
+Process: unknown
+Build: google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.043/12960925:userdebug/dev-keys
+System-App: true
+Uptime-Millis: 19216
+Loop-Violation-Number: 10
+Duration-Millis: 73
+
+android.os.strictmode.DiskReadViolation
+	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1683)
+	at java.io.UnixFileSystem.list(UnixFileSystem.java:395)
+	at java.io.File.list(File.java:1145)
+	at com.android.internal.util.FileRotator.<init>(FileRotator.java:116)
+	at com.android.server.powerstats.PowerStatsDataStorage.<init>(PowerStatsDataStorage.java:207)
+	at com.android.server.powerstats.PowerStatsLogger.<init>(PowerStatsLogger.java:329)
+	at com.android.server.powerstats.PowerStatsService$Injector.createPowerStatsLogger(PowerStatsService.java:178)
+	at com.android.server.powerstats.PowerStatsService.onBootCompleted(PowerStatsService.java:325)
+	at com.android.server.powerstats.PowerStatsService.onBootPhase(PowerStatsService.java:285)
+	at com.android.server.SystemServiceManager.startBootPhase(SystemServiceManager.java:318)
+	at com.android.server.am.ActivityManagerService.finishBooting(ActivityManagerService.java:5271)
+	at com.android.server.am.ActivityManagerService.bootAnimationComplete(ActivityManagerService.java:5409)
+	at com.android.server.wm.WindowManagerService.performEnableScreen(WindowManagerService.java:3961)
+	at com.android.server.wm.WindowManagerService.-$$Nest$mperformEnableScreen(WindowManagerService.java:0)
+	at com.android.server.wm.WindowManagerService$H.handleMessage(WindowManagerService.java:5748)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:232)
+	at android.os.Looper.loop(Looper.java:317)
+	at android.os.HandlerThread.run(HandlerThread.java:85)
+	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+

@@ -1,0 +1,9 @@
+- generic [active] [ref=f30e1]:
+  - heading "Notes" [level=1] [ref=f30e2]
+  - generic [ref=f30e4]:
+    - textbox [ref=f30e5]
+    - button "Create" [ref=f30e6] [cursor=pointer]
+  - list
+  - generic [ref=f30e8]:
+    - textbox [ref=f30e9]
+    - button "Search" [ref=f30e10] [cursor=pointer]

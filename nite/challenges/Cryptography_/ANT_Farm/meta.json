@@ -1,0 +1,16 @@
+{
+  "id": 14,
+  "name": "ANT Farm",
+  "category": "Cryptography",
+  "value": 465,
+  "description": "2 bytes of uncertainty was never enough to keep NSA out of everything that follows<br>\n\n<p style=\"color: #ffcc00;\">Author: pin3apple07</p>\n",
+  "connection_info": "https://instancer.challsa.nitectf.com/challenge/antfarm",
+  "files": [
+    "/files/783166129fd368f7866855e41517602e/handout.zip?token=eyJ1c2VyX2lkIjoyMDIwLCJ0ZWFtX2lkIjo1NTYsImZpbGVfaWQiOjE0fQ.axvtPg.4OwAVj_pGqf8hFyIrHXbWNLEils"
+  ],
+  "tags": [
+    "Cryptography"
+  ],
+  "hints": [],
+  "solves": 6
+}

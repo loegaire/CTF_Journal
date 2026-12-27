@@ -1,0 +1,29 @@
+/usr/lib/python3.14/site-packages/OpenSSL/crypto.py:77: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  dsa.DSAPrivateKey,
+/usr/lib/python3.14/site-packages/OpenSSL/crypto.py:84: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  dsa.DSAPublicKey,
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:37<8:27:44, 37.02s/it]Loading weights: 100%|██████████| 824/824 [00:37<00:00, 31.67it/s]Loading weights: 100%|██████████| 824/824 [00:37<00:00, 22.20it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1964.02it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 3105.74it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 3468.00it/s]
+WARNING:accelerate.big_modeling:Some parameters are on the meta device because they were offloaded to the cpu.
+loaded
+/home/thinh/.local/lib/python3.14/site-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
+  warnings.warn(
+/home/thinh/.local/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+work2/sil_A.png -> 'A'
+/home/thinh/.local/lib/python3.14/site-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
+  warnings.warn(
+work2/sil_P.png -> 'D'
+work2/sil_B.png -> 'E'
+work2/sil_S.png -> 'S'
+work2/sil_U.png -> 'U'
+work2/sil_X9.png -> 'E'
+work2/sil_X8.png -> 'T'
+work2/sil_X7.png -> 'A'
+work2/sil_X11.png -> 'S'
+work2/sil_X15.png -> 'C'
+work2/sil_X23.png -> 'B'
+work2/sil_c1.png -> 'C'
+DONE

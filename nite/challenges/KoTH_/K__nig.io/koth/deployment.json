@@ -1,0 +1,23 @@
+{
+  "status": "active",
+  "team_id": 556,
+  "team_name": "0xfun",
+  "initial_submission_id": 454,
+  "previous_submission_id": 533,
+  "latest_observed_submission_id": 549,
+  "latest_observed_rating": 409,
+  "latest_observed_rank": 3,
+  "submitted_at": "2026-12-11T14:06:29Z",
+  "server_binary_bytes": 1024,
+  "server_binary_sha256": "8f2c778965257476cb29a801f09f70316d6e4a7207ecb45edbc53dff96e8e3e1",
+  "source_file": "submissions/549.s",
+  "source_sha256": "ce9a551813d8af27d7d6a2dee6fba3066cc0b522d689da632839dd6b87b7de94",
+  "code_bytes": 880,
+  "local_scenarios": 28,
+  "local_wins": 20,
+  "authoritative_server_validation": true,
+  "submitted_by_this_session": true,
+  "observed_at": "2026-12-11T14:07:19Z",
+  "server_matches": 4,
+  "server_wins": 4
+}

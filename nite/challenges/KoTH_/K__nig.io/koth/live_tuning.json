@@ -1,0 +1,258 @@
+[
+  {
+    "a": 14,
+    "b": 13,
+    "style": 2,
+    "games": 28,
+    "wins": 20,
+    "mean_rank": 1.3928571428571428,
+    "mean_score": 47821.46428571428,
+    "min_score": 2520,
+    "regression_scores": [
+      44291,
+      33556,
+      44291,
+      65447
+    ]
+  },
+  {
+    "a": 14,
+    "b": 12,
+    "style": 2,
+    "games": 28,
+    "wins": 19,
+    "mean_rank": 1.5357142857142858,
+    "mean_score": 44563.75,
+    "min_score": 2520,
+    "regression_scores": [
+      52795,
+      61795,
+      42996,
+      47611
+    ]
+  },
+  {
+    "a": 13,
+    "b": 13,
+    "style": 2,
+    "games": 28,
+    "wins": 13,
+    "mean_rank": 1.6428571428571428,
+    "mean_score": 44326.92857142857,
+    "min_score": 2520,
+    "regression_scores": [
+      39910,
+      47540,
+      39910,
+      64961
+    ]
+  },
+  {
+    "a": 16,
+    "b": 12,
+    "style": 2,
+    "games": 28,
+    "wins": 16,
+    "mean_rank": 1.6785714285714286,
+    "mean_score": 43479.03571428572,
+    "min_score": 2520,
+    "regression_scores": [
+      33637,
+      33637,
+      30676,
+      2520
+    ]
+  },
+  {
+    "a": 15,
+    "b": 12,
+    "style": 2,
+    "games": 28,
+    "wins": 16,
+    "mean_rank": 1.7857142857142858,
+    "mean_score": 40871.892857142855,
+    "min_score": 2520,
+    "regression_scores": [
+      44977,
+      44977,
+      31167,
+      2520
+    ]
+  },
+  {
+    "a": 15,
+    "b": 13,
+    "style": 2,
+    "games": 28,
+    "wins": 15,
+    "mean_rank": 1.8214285714285714,
+    "mean_score": 41556.642857142855,
+    "min_score": 2520,
+    "regression_scores": [
+      33348,
+      33348,
+      32136,
+      2520
+    ]
+  },
+  {
+    "a": 16,
+    "b": 13,
+    "style": 2,
+    "games": 28,
+    "wins": 13,
+    "mean_rank": 1.9642857142857142,
+    "mean_score": 38509.392857142855,
+    "min_score": 2520,
+    "regression_scores": [
+      33128,
+      30978,
+      2520,
+      20344
+    ]
+  },
+  {
+    "a": 13,
+    "b": 12,
+    "style": 2,
+    "games": 28,
+    "wins": 10,
+    "mean_rank": 1.9642857142857142,
+    "mean_score": 41342.96428571428,
+    "min_score": 7798,
+    "regression_scores": [
+      36477,
+      36477,
+      42841,
+      45549
+    ]
+  },
+  {
+    "a": 13,
+    "b": 13,
+    "style": 4,
+    "games": 28,
+    "wins": 7,
+    "mean_rank": 2.1785714285714284,
+    "mean_score": 37582.21428571428,
+    "min_score": 2520,
+    "regression_scores": [
+      45308,
+      45308,
+      30360,
+      30398
+    ]
+  },
+  {
+    "a": 13,
+    "b": 12,
+    "style": 4,
+    "games": 28,
+    "wins": 3,
+    "mean_rank": 2.4642857142857144,
+    "mean_score": 34583.67857142857,
+    "min_score": 2520,
+    "regression_scores": [
+      44832,
+      44832,
+      27446,
+      29041
+    ]
+  },
+  {
+    "a": 15,
+    "b": 13,
+    "style": 4,
+    "games": 28,
+    "wins": 7,
+    "mean_rank": 2.5357142857142856,
+    "mean_score": 22545.64285714286,
+    "min_score": 1224,
+    "regression_scores": [
+      2520,
+      2520,
+      70086,
+      70086
+    ]
+  },
+  {
+    "a": 15,
+    "b": 12,
+    "style": 4,
+    "games": 28,
+    "wins": 6,
+    "mean_rank": 2.5357142857142856,
+    "mean_score": 21732.14285714286,
+    "min_score": 1224,
+    "regression_scores": [
+      2520,
+      2520,
+      49388,
+      49083
+    ]
+  },
+  {
+    "a": 16,
+    "b": 12,
+    "style": 4,
+    "games": 28,
+    "wins": 7,
+    "mean_rank": 2.607142857142857,
+    "mean_score": 19360.285714285714,
+    "min_score": 1224,
+    "regression_scores": [
+      2520,
+      2520,
+      2520,
+      2520
+    ]
+  },
+  {
+    "a": 14,
+    "b": 13,
+    "style": 4,
+    "games": 28,
+    "wins": 6,
+    "mean_rank": 2.607142857142857,
+    "mean_score": 22854.14285714286,
+    "min_score": 1224,
+    "regression_scores": [
+      2520,
+      2520,
+      45090,
+      33038
+    ]
+  },
+  {
+    "a": 16,
+    "b": 13,
+    "style": 4,
+    "games": 28,
+    "wins": 7,
+    "mean_rank": 2.6785714285714284,
+    "mean_score": 19974.60714285714,
+    "min_score": 1224,
+    "regression_scores": [
+      2520,
+      2520,
+      2520,
+      2520
+    ]
+  },
+  {
+    "a": 14,
+    "b": 12,
+    "style": 4,
+    "games": 28,
+    "wins": 5,
+    "mean_rank": 2.7142857142857144,
+    "mean_score": 20342.821428571428,
+    "min_score": 1224,
+    "regression_scores": [
+      2520,
+      2520,
+      44481,
+      29244
+    ]
+  }
+]

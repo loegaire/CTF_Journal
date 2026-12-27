@@ -1,0 +1,60 @@
+=== 0,2 k 2 nrecs 2
+  rec0 r180 pi=[2, 1, 3, 0] amb=False cbad=0 maxd=2 sets=[[0], [8], [8], [5, 11, 14]] sc=0.833
+       '1 1 4! ltnnp contribution fp $$serial1 hsb serial1%$se'
+  rec1 r180 pi=[2, 3, 1, 0] amb=False cbad=2 maxd=2 sets=[[0], [8], [8], [5, 11, 14]] sc=0.833
+       '1 1 4! ltnnp contribution fp $$serial1 hsb serial1%$se'
+=== 1,5 k 1 nrecs 2
+  rec0 r90  pi=[1, 0, 2, 3] amb=False cbad=0 maxd=2 sets=[[3], [3], [17], [6]] sc=0.870
+       'le serials fa wall order!! !material!5!va rlt!major lr'
+  rec1 r90  pi=[1, 2, 0, 3] amb=False cbad=2 maxd=2 sets=[[3], [3], [17], [6]] sc=0.870
+       'le serials fa wall order!! !material!5!va rlt!major lr'
+=== 2,0 k 1 nrecs 4
+  rec2 fh   pi=[1, 0, 3, 2] amb=False cbad=0 maxd=2 sets=[[13], [6], [6], [11]] sc=0.870
+       'lwkhoka 0 sha054 md compact kyack hymn arris md kln vc'
+  rec3 fh   pi=[1, 2, 3, 0] amb=False cbad=2 maxd=2 sets=[[13], [6], [6], [11]] sc=0.870
+       'lwkhoka 0 sha054 md compact kyack hymn arris md kln vc'
+=== 2,1 k 0 nrecs 2
+  rec0 fh   pi=[0, 1, 3, 2] amb=False cbad=2 maxd=2 sets=[[0], [14], [13], [14]] sc=0.870
+       'wmc xc whf right lr vertical kota! sluer nlc 100 brick'
+  rec1 fh   pi=[0, 3, 1, 2] amb=False cbad=0 maxd=2 sets=[[0], [14], [13], [14]] sc=0.870
+       'wmc xc whf right lr vertical kota! sluer nlc 100 brick'
+=== 2,7 k 3 nrecs 4
+  rec2 fv   pi=[3, 0, 1, 2] amb=False cbad=2 maxd=2 sets=[[13], [0], [6], [5]] sc=0.898
+       'ile kt rope!$ rmr ciphertext with stroke1 verily plaid'
+  rec3 fv   pi=[3, 2, 1, 0] amb=False cbad=0 maxd=2 sets=[[13], [0], [6], [5]] sc=0.898
+       'ile kt rope!$ rmr ciphertext with stroke1 verily plaid'
+=== 3,8 k 1 nrecs 4
+  rec2 at   pi=[1, 0, 3, 2] amb=False cbad=2 maxd=1 sets=[[0], [5], [13], [17]] sc=0.907
+       'brick$ rope%hasen coordinates$ sue contributions mmf 1'
+  rec3 at   pi=[1, 2, 3, 0] amb=False cbad=0 maxd=1 sets=[[0], [5], [13], [17]] sc=0.907
+       'brick$ rope%hasen coordinates$ que contributions mmf 1'
+=== 3,9 k 0 nrecs 4
+  rec0 id   pi=[0, 1, 2, 3] amb=False cbad=0 maxd=2 sets=[[3, 6, 13], [11], [17], [3]] sc=0.898
+       ' material0 compact kyack hymn arris$ le whitespace$ ke'
+  rec1 id   pi=[0, 3, 2, 1] amb=False cbad=2 maxd=2 sets=[[3, 6, 13], [11], [17], [3]] sc=0.898
+       ' material0 compact kyack hymn arris$ le whitespace$ ke'
+=== 4,7 k 2 nrecs 2
+  rec0 fh   pi=[2, 1, 3, 0] amb=False cbad=2 maxd=1 sets=[[11], [5], [8], [6]] sc=0.861
+       '@!ltr155$hiv unsigned 4!mute clunter nfd!indian  swart'
+  rec1 fh   pi=[2, 3, 1, 0] amb=False cbad=0 maxd=1 sets=[[11], [5], [8], [6]] sc=0.861
+       '@!ltr155$hiv unsigned 4!mute clunter nfd!indian  swart'
+=== 5,3 k 3 nrecs 4
+  rec2 fv   pi=[3, 0, 1, 2] amb=False cbad=0 maxd=2 sets=[[0], [0], [13], [6]] sc=0.870
+       '5 1$ fill the minimum votal agst kmole vinal valines$ '
+  rec3 fv   pi=[3, 2, 1, 0] amb=False cbad=2 maxd=2 sets=[[0], [0], [13], [6]] sc=0.870
+       '5 1$ fill the minimum votal agst kmole vinal valines$ '
+=== 7,7 k 1 nrecs 2
+  rec0 r180 pi=[1, 0, 2, 3] amb=False cbad=2 maxd=2 sets=[[17], [3], [5], [8]] sc=0.926
+       'ferswcserial sillagoserial semalign!! !envelopfossil!5'
+  rec1 r180 pi=[1, 2, 0, 3] amb=False cbad=0 maxd=2 sets=[[17], [3], [5], [8]] sc=0.926
+       'ferswcserial sillagoserial semalign!! !envelopfossil!5'
+=== 8,8 k 1 nrecs 4
+  rec0 r180 pi=[1, 0, 3, 2] amb=False cbad=2 maxd=2 sets=[[8], [6], [6], [11]] sc=0.861
+       '[0 sha054 material! raw bytes$ stroke0 concatenate hmc'
+  rec1 r180 pi=[1, 2, 3, 0] amb=False cbad=0 maxd=2 sets=[[8], [6], [6], [11]] sc=0.861
+       '[0 sha054 material! raw bytes$ stroke0 concatenate hmc'
+=== 9,0 k 3 nrecs 2
+  rec0 at   pi=[3, 0, 2, 1] amb=False cbad=2 maxd=2 sets=[[0], [6], [3, 17], [14]] sc=0.870
+       '} lost fp sub le whf xtc facing costs  fa wop lift not'
+  rec1 at   pi=[3, 2, 0, 1] amb=False cbad=0 maxd=2 sets=[[0], [6], [3, 17], [14]] sc=0.870
+       '} lost fp sub le whf xtc facing costs  fa wop lift not'

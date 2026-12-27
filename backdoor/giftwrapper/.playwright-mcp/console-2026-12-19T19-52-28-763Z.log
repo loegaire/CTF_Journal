@@ -1,0 +1,4 @@
+[   19767ms] [ERROR] Access to fetch at 'http://136.71.2.216:6012/drop?t=WLyFF0MvjVNfEL0YEbH7HUFC02xSwoFY' from origin 'http://127.0.0.1:8001' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:8001/harness15.html:1
+[   19768ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://136.71.2.216:6012/drop?t=WLyFF0MvjVNfEL0YEbH7HUFC02xSwoFY:1
+[   43045ms] [ERROR] Access to fetch at 'http://136.71.2.216:6012/drop?t=WLyFF0MvjVNfEL0YEbH7HUFC02xSwoFY' from origin 'http://127.0.0.1:8001' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:8001/harness15.html:1
+[   43045ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://136.71.2.216:6012/drop?t=WLyFF0MvjVNfEL0YEbH7HUFC02xSwoFY:1

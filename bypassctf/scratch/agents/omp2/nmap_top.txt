@@ -1,0 +1,8 @@
+# Nmap 7.92 scan initiated Sat Dec 26 09:54:19 2026 as: nmap -Pn -T4 --top-ports 1000 --min-rate 800 -oN scratch/agents/omp2/nmap_top.txt 20.207.193.56
+Nmap scan report for 20.207.193.56
+Host is up (0.13s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+8080/tcp open  http-proxy
+
+# Nmap done at Sat Dec 26 09:54:22 2026 -- 1 IP address (1 host up) scanned in 3.57 seconds

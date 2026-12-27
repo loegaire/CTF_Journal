@@ -1,0 +1,1 @@
+Command '/opt/cypher-stream/recover.sh creekside_inn;ls -la /home/relay/.ssh' returned non-zero exit status 2.

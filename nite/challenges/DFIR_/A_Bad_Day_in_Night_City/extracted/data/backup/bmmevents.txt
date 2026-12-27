@@ -1,0 +1,20 @@
+[2026-12-01 17:29:41.816] - Invoked restore at install
+	Package: com.aurora.store
+[2026-12-01 17:29:41.816] - Skip restore at install
+	Package: com.aurora.store
+[2026-12-01 17:31:21.844] - Invoked restore at install
+	Package: com.beemdevelopment.aegis
+[2026-12-01 17:31:21.845] - Skip restore at install
+	Package: com.beemdevelopment.aegis
+[2026-12-01 17:41:07.719] - Invoked restore at install
+	Package: com.kunzisoft.keepass.free
+[2026-12-01 17:41:07.720] - Skip restore at install
+	Package: com.kunzisoft.keepass.free
+[2026-12-01 18:31:01.439] - Invoked restore at install
+	Package: com.palmtronix.shreddit.v1
+[2026-12-01 18:31:01.440] - Skip restore at install
+	Package: com.palmtronix.shreddit.v1
+[2026-12-01 18:42:44.123] - Invoked restore at install
+	Package: com.emanuelef.remote_capture
+[2026-12-01 18:42:44.124] - Skip restore at install
+	Package: com.emanuelef.remote_capture

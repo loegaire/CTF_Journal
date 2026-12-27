@@ -1,0 +1,1 @@
+{"id":"A26","record":"Translated coefficient register","specification":"Q(t)=P(t+s) over F257; s is unknown and P,Q coefficients are supplied. Find s. Return [s, P(s), P(2s), Q(1)] as integers.","observations":{"p":257,"P":[225,147,100,34,94,43,135],"Q":[127,79,227,8,152,248,135]}}

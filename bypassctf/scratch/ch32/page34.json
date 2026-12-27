@@ -1,0 +1,1 @@
+{"id":"A34","record":"Circular convolution field","specification":"y[i]=sum_j h[(i-j) mod n]*m[j] mod p. The convolution has an inverse. Return m.","observations":{"p":257,"h":[104,42,185,200,36,10,150,221,239,65],"y":[106,241,4,184,255,155,206,239,42,154]}}

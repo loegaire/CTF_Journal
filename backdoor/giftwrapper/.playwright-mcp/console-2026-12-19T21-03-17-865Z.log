@@ -1,0 +1,11 @@
+[76734101ms] [ERROR] Access to fetch at 'https://api.wisdomtreeprimeapp.com/wt/person/details/' from origin 'http://136.71.2.216:6012' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ about:blank:1
+[76734102ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://api.wisdomtreeprimeapp.com/wt/person/details/:1
+[76734151ms] [ERROR] Access to fetch at 'https://api.wisdomtreeprimeapp.com/wt/person/signup/' from origin 'http://136.71.2.216:6012' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ about:blank:1
+[76734151ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://api.wisdomtreeprimeapp.com/wt/person/signup/:1
+[76734184ms] [ERROR] Access to fetch at 'https://api.wisdomtreeprimeapp.com/wt/person/signup/' from origin 'http://136.71.2.216:6012' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ about:blank:1
+[76734184ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://api.wisdomtreeprimeapp.com/wt/person/signup/:1
+[76747983ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://api.wisdomtreeprimeapp.com/.well-known/assetlinks.json:1
+[76748132ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://api.wisdomtreeprimeapp.com/favicon.ico:1
+[76753081ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://api.wisdomtreeprimeapp.com/wt/person/details/:1
+[76753116ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://api.wisdomtreeprimeapp.com/wt/person/signup/:1
+[76753157ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://api.wisdomtreeprimeapp.com/wt/person/login/:1

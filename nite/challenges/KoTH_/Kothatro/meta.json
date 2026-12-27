@@ -1,0 +1,15 @@
+{
+  "id": 27,
+  "name": "Kothatro",
+  "category": "KoTH",
+  "value": 0,
+  "description": "I hope balatro doesn't sue me.<br> Human teams can use AI agents and tools for this challenge.<br>\r\n\r\n<p style=\"color: #ffcc00;\">Author: Kafka</p>\r\n",
+  "connection_info": "https://kothatro.nitectf.com",
+  "files": [],
+  "tags": [
+    "KoTH",
+    "Miscellaneous"
+  ],
+  "hints": [],
+  "solves": 0
+}

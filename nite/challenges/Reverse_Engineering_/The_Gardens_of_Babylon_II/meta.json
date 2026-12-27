@@ -1,0 +1,14 @@
+{
+  "id": 39,
+  "name": "The Gardens of Babylon II",
+  "category": "Reverse Engineering",
+  "value": 487,
+  "description": "last year the dahaka devoured everyone who came after him, all but one. a kinder man would have let the dead lie. luckily for you, i have never been that man.<br>\n\nFlag format: <code>nite{...}</code><br>\n\n<p style=\"color: #ffcc00;\">Author: shady</p>\n",
+  "connection_info": "ncat --ssl thegardensofbabylonii.challsa.nitectf.com 1337",
+  "files": [],
+  "tags": [
+    "Reverse Engineering"
+  ],
+  "hints": [],
+  "solves": 3
+}

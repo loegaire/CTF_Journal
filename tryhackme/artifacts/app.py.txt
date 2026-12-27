@@ -1,0 +1,81 @@
+[recover] searching the Cypher Stream for 'creekside_inn'...
+[recover] found creekside_inn.enc (349 bytes)
+[recover] decrypting bundle from the stream...
+[recover] restoring files to creekside_inn... done.
+[recover] creekside_inn's files are back. The Yeti keeps his word.
+import hmac
+import hashlib
+import os
+import subprocess
+
+from flask import Flask, request, jsonify, render_template, session, redirect, url_for
+
+app = Flask(__name__)
+app.secret_key = os.urandom(32)
+
+# Deliberately exposed to the client too (see static/game.js). This is the
+# challenge's core lesson, not an oversight. A signature only proves
+# possession of the key, and this key ships in the bundle.
+SCORE_SECRET = "yeti-loves-round-numbers"
+WIN_SCORE = 50
+
+
+@app.route("/")
+def index():
+    return render_template("index.html")
+
+
+@app.route("/api/score", methods=["POST"])
+def api_score():
+    data = request.get_json(force=True, silent=True) or {}
+    score = data.get("score")
+    sig = data.get("sig")
+    if not isinstance(score, int) or not isinstance(sig, str):
+        return jsonify({"ok": False, "error": "malformed request"}), 400
+
+    expected = hmac.new(
+        SCORE_SECRET.encode(), str(score).encode(), hashlib.sha256
+    ).hexdigest()
+    if not hmac.compare_digest(expected, sig):
+        return jsonify({"ok": False, "error": "signature invalid"}), 403
+
+    if score >= WIN_SCORE:
+        session["won"] = True
+        return jsonify(
+            {
+                "ok": True,
+                "won": True,
+                "message": "That's... not supposed to happen.",
+            }
+        )
+    return jsonify({"ok": True, "won": False})
+
+
+@app.route("/vault")
+def vault():
+    if not session.get("won"):
+        return redirect(url_for("index"))
+    return render_template("vault.html")
+
+
+@app.route("/api/recover", methods=["POST"])
+def api_recover():
+    if not session.get("won"):
+        return jsonify({"error": "not authorized"}), 403
+    household = request.form.get("household", "")
+    # Pull the household's bundle back out of the stream and restore it.
+    # Deliberately vulnerable: the household name is concatenated straight
+    # into the shell command that drives the recovery helper.
+    cmd = "/opt/cypher-stream/recover.sh " + household
+    try:
+        out = subprocess.check_output(
+            cmd, shell=True, stderr=subprocess.STDOUT, timeout=10
+        ).decode(errors="replace")
+    except Exception as exc:  # noqa: BLE001 - intentionally broad for a debug tool
+        out = str(exc)
+    return jsonify({"output": out})
+
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=31337, threaded=True)
+

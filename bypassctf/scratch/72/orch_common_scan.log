@@ -1,0 +1,25 @@
+paths 10140 workers 16
+progress 500/10140 56.5s hits=0 errs=0
+progress 1000/10140 124.0s hits=0 errs=0
+progress 1500/10140 171.7s hits=0 errs=0
+progress 2000/10140 221.3s hits=0 errs=0
+progress 2500/10140 277.4s hits=0 errs=0
+progress 3000/10140 332.9s hits=0 errs=0
+progress 3500/10140 383.7s hits=0 errs=0
+progress 4000/10140 440.2s hits=0 errs=0
+progress 4500/10140 503.1s hits=0 errs=0
+progress 5000/10140 561.1s hits=0 errs=0
+progress 5500/10140 616.8s hits=0 errs=0
+progress 6000/10140 666.3s hits=0 errs=0
+HIT /config st=200 {"debug_asset":"/assets/app.js.map","instance_seed":"73c67bc2180e1e64bcbcbf33331b427a","legacy_flag":"BYPASS_CTF{0rch3str4t0r_d3c0y_n0t_th3_r34l_fl4g}","note":"invite signing logic is in the debug asset. release channel is on the edge X-Release header.","service":"continuum-orchestrator","sign_key_p
+progress 6500/10140 715.3s hits=1 errs=0
+progress 7000/10140 770.6s hits=1 errs=0
+HIT /health st=200 {"status":"ok"}
+
+progress 7500/10140 818.8s hits=2 errs=0
+progress 8000/10140 866.7s hits=2 errs=0
+progress 8500/10140 916.7s hits=2 errs=0
+progress 9000/10140 960.6s hits=2 errs=0
+progress 9500/10140 1010.1s hits=2 errs=0
+progress 10000/10140 1060.9s hits=2 errs=0
+DONE 10140 hits 2 errs 0 in 1091.0

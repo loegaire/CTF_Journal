@@ -1,0 +1,11 @@
+from PIL import Image
+im = Image.open('/tmp/ch88_rot270.png')
+c = im.crop((0, 300, 220, 620))
+c = c.resize((c.width * 4, c.height * 4))
+c.save('/tmp/ch88_sign_zoom.png')
+print(c.size)
+im2 = Image.open('/tmp/ch88_rot270.png')
+c2 = im2.crop((1080, 180, 1280, 660))
+c2 = c2.resize((c2.width * 4, c2.height * 4))
+c2.save('/tmp/ch88_num_zoom.png')
+print(c2.size)

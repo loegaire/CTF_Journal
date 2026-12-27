@@ -1,0 +1,1 @@
+Lossless exports from receipt scanners. Original PNG tEXt acquisition fields are preserved. PREVIEW images are temporary; FINAL is the sealed capture. Match both scanner station and download GUID. The printed scanner pattern is only a visual reference, not a separate encoding puzzle.

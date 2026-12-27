@@ -1,0 +1,20 @@
+12-01 17:28:10.026 1743 1743 I o: processValidityUpdateForAllData
+12-01 17:28:11.234 1743 1964 I CPController: register the profile change listener
+12-01 17:28:11.377 1743 1964 I SS3PSurfacesSuggestAggr: Neither TNG Smartspace widget nor OEM is enabled.
+12-01 17:28:11.379 1743 1964 I BcSsSuggestionAgg: TNG Bluechip smartspace not enabled.
+12-01 17:28:11.379 1743 1964 W t: Triggering event does not contain a headphone connection.
+12-01 17:28:14.488 1743 1743 I o: processValidityUpdateForAllData
+12-01 17:28:14.809 1743 1991 I TNG.SSStartupListener: Successfully loaded Smartspace flags. Applied false
+12-01 17:28:14.836 1743 1991 I TNG.SSStartupListener: Not eligible for settings logging. Skipping task enqueuing and cancelling any preexisting work.
+12-01 18:28:57.858 11387 11767 I CPController: register the profile change listener
+12-01 18:28:57.997 11387 11613 I h: CTF Update success.
+12-01 18:28:59.239 11387 11387 I o: processValidityUpdateForAllData
+12-01 18:52:52.065 17114 17478 I CPController: register the profile change listener
+12-01 18:52:52.084 17114 17478 I h: CTF Update success.
+12-01 18:52:52.559 17114 17114 I o: processValidityUpdateForAllData
+12-01 19:04:35.150 20642 21016 I CPController: register the profile change listener
+12-01 19:04:35.450 20642 20880 I h: CTF Update success.
+12-01 19:04:36.781 20642 20642 I o: processValidityUpdateForAllData
+12-01 19:10:17.816 23513 23866 I CPController: register the profile change listener
+12-01 19:10:18.167 23513 24123 I h: CTF Update success.
+12-01 19:10:19.135 23513 23513 I o: processValidityUpdateForAllData

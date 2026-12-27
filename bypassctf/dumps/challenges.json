@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/login?next=%2Fapi%2Fv1%2Fchallenges%3F">/login?next=%2Fapi%2Fv1%2Fchallenges%3F</a>. If not, click the link.

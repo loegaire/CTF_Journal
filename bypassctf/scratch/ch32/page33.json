@@ -1,0 +1,1 @@
+{"id":"A33","record":"Subset moment seal","specification":"Exactly five listed field elements were retained. Their first through fifth power sums are supplied modulo 263. Return selected zero-based indices in ascending order.","observations":{"p":263,"items":[70,183,212,188,55,257,117,101,63,185,125,79,132],"moments":[211,10,95,28,148]}}

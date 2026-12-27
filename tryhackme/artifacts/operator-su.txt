@@ -1,0 +1,1 @@
+Command '/opt/cypher-stream/recover.sh creekside_inn;printf '88986b5ea2e6d9c5\n' | script -qec "su operator -c 'id; hostname; ls -la /home/operator; cat /home/operator/user.txt'" /dev/null' returned non-zero exit status 1.

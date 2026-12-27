@@ -1,0 +1,9 @@
+# Nmap 7.92 scan initiated Sun Dec  6 12:42:17 2026 as: nmap -Pn -p- --min-rate 2000 -T4 -oN artifacts/nmap-all.txt 10.48.145.39
+Warning: 10.48.145.39 giving up on port because retransmission cap hit (6).
+Nmap scan report for 10.48.145.39
+Host is up (0.094s latency).
+Not shown: 58881 closed tcp ports (conn-refused), 6653 filtered tcp ports (no-response)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+# Nmap done at Sun Dec  6 12:43:16 2026 -- 1 IP address (1 host up) scanned in 59.16 seconds

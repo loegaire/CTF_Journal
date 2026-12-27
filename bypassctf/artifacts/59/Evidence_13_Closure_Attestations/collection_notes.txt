@@ -1,0 +1,1 @@
+Two independent accepted reviews (MEDICAL_REVIEW and GATE_REVIEW) under the same closure_id and exact manifest hash are required. A withdrawn decision is not an accepted review. These are recorded review decisions, not cryptographic signatures; both roles must approve the same exact preserved member.

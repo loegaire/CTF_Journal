@@ -1,0 +1,501 @@
+{
+ "text": "Enter game text | Rule 28 | Show Morse Reference | Rule 27 | Rule 26 | Rule 25 | Rule 24 | Rule 23 | Rule 22 | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z | Sacrificed permanently: N & R | Rule 21 | Open target video | Rule 20 | Rule 19 | Rule 18 | Rule 17 | Rule 16 | Rule 15 | Rule 14 | CENTRO | Rule 13 | Rule 12 | Rule 11 | ? | ? | ? | ? | ? | Play NYT Wordle | Synced with today's NYT Wordle | Rule 10 | Rule 9 | Rule 8 | Rule 7 | Rule 6 | Rule 5 | Rule 4 | Rule 3 | Rule 2 | Rule 1",
+ "value": "131--00:46---#c1d2df-9996-https://www.youtube.com/watch?v=xvFZjo5PgG0&t=4s-Qxf7#\u20beJulyHeVeVIIPxxhkj guilt\ud83c\udf16 italy\ud83d\udc1b\ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83c\udfcb\ufe0f\u200d\u2642\ufe0fi love jasuskixd",
+ "rules": [
+  {
+   "id": "Rule 28",
+   "passed": false,
+   "body": "Rule 28 | Show Morse Reference",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 27",
+   "passed": true,
+   "body": "Rule 27",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 26",
+   "passed": true,
+   "body": "Rule 26",
+   "imgs": [
+    "rule-prompt-img",
+    "clock-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 25",
+   "passed": true,
+   "body": "Rule 25",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 24",
+   "passed": true,
+   "body": "Rule 24",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 23",
+   "passed": true,
+   "body": "Rule 23",
+   "imgs": [
+    "rule-prompt-img",
+    "hex-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 22",
+   "passed": true,
+   "body": "Rule 22 | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z | Sacrificed permanently: N & R",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 21",
+   "passed": true,
+   "body": "Rule 21 | Open target video",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 20",
+   "passed": true,
+   "body": "Rule 20",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 19",
+   "passed": true,
+   "body": "Rule 19",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 18",
+   "passed": true,
+   "body": "Rule 18",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 17",
+   "passed": true,
+   "body": "Rule 17",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 16",
+   "passed": true,
+   "body": "Rule 16",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 15",
+   "passed": true,
+   "body": "Rule 15",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 14",
+   "passed": true,
+   "body": "Rule 14 | CENTRO",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 13",
+   "passed": true,
+   "body": "Rule 13",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 12",
+   "passed": true,
+   "body": "Rule 12",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 11",
+   "passed": true,
+   "body": "Rule 11 | ? | ? | ? | ? | ? | Play NYT Wordle | Synced with today's NYT Wordle",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 10",
+   "passed": true,
+   "body": "Rule 10",
+   "imgs": [
+    "rule-prompt-img",
+    "captcha-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 9",
+   "passed": true,
+   "body": "Rule 9",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 8",
+   "passed": true,
+   "body": "Rule 8",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 7",
+   "passed": true,
+   "body": "Rule 7",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 6",
+   "passed": true,
+   "body": "Rule 6",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 5",
+   "passed": true,
+   "body": "Rule 5",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 4",
+   "passed": true,
+   "body": "Rule 4",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 3",
+   "passed": true,
+   "body": "Rule 3",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 2",
+   "passed": true,
+   "body": "Rule 2",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 1",
+   "passed": true,
+   "body": "Rule 1",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  }
+ ],
+ "buttons": [
+  {
+   "t": "Show Morse Reference",
+   "cls": "pill-copy-btn",
+   "disabled": false
+  },
+  {
+   "t": "A",
+   "cls": "sacrifice-key ",
+   "disabled": true
+  },
+  {
+   "t": "B",
+   "cls": "sacrifice-key ",
+   "disabled": true
+  },
+  {
+   "t": "C",
+   "cls": "
+SAVED: [{"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_02_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_03_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_04_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_05_clock-img.png", "cls": "clock-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_06_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_07_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_08_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_09_hex-img.png", "cls": "hex-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_10_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_11_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_12_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_13_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_14_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_15_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_16_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_17_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_18_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_19_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_20_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_21_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_22_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_24_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_25_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_26_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_27_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_28_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_29_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_30_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_31_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_50_32_rule-prompt-img.png", "cls": "rule-prompt-img"}]
+[19:55:46] waiting: failing=['Rule 28'] len=143 poop=0
+[19:55:50] waiting: failing=['Rule 28'] len=143 poop=0
+[19:55:54] waiting: failing=['Rule 28'] len=143 poop=0
+[19:55:58] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:02] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:06] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:10] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:14] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:18] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:22] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:26] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:30] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:34] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:38] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:42] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:46] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:50] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:54] waiting: failing=['Rule 28'] len=143 poop=0
+[19:56:58] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:02] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:06] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:10] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:14] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:18] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:22] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:26] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:30] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:34] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:38] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:42] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:46] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:50] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:54] waiting: failing=['Rule 28'] len=143 poop=0
+[19:57:58] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:02] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:06] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:10] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:14] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:18] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:22] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:26] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:30] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:34] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:38] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:42] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:46] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:50] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:54] waiting: failing=['Rule 28'] len=143 poop=0
+[19:58:58] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:02] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:06] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:10] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:14] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:18] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:22] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:26] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:30] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:34] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:38] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:42] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:46] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:50] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:54] waiting: failing=['Rule 28'] len=143 poop=0
+[19:59:58] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:02] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:06] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:10] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:14] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:18] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:22] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:26] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:30] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:34] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:38] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:42] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:46] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:50] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:54] waiting: failing=['Rule 28'] len=143 poop=0
+[20:00:58] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:02] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:06] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:10] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:16] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:23] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:27] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:31] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:35] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:39] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:43] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:47] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:51] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:55] waiting: failing=['Rule 28'] len=143 poop=0
+[20:01:59] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:03] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:07] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:11] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:15] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:19] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:23] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:27] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:31] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:35] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:39] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:43] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:47] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:51] waiting: failing=['Rule 28'] len=143 poop=0
+[20:02:56] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:00] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:04] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:08] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:12] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:16] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:20] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:24] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:28] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:32] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:37] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:41] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:46] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:50] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:54] waiting: failing=['Rule 28'] len=143 poop=0
+[20:03:58] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:02] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:06] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:10] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:14] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:18] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:22] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:26] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:30] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:34] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:38] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:42] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:46] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:50] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:54] waiting: failing=['Rule 28'] len=143 poop=0
+[20:04:58] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:02] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:06] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:10] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:14] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:18] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:22] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:26] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:30] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:34] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:38] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:42] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:46] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:50] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:54] waiting: failing=['Rule 28'] len=143 poop=0
+[20:05:58] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:02] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:06] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:10] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:14] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:18] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:22] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:26] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:30] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:34] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:38] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:42] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:46] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:50] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:54] waiting: failing=['Rule 28'] len=143 poop=0
+[20:06:58] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:02] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:06] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:10] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:14] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:18] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:22] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:26] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:30] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:34] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:38] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:42] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:46] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:50] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:54] waiting: failing=['Rule 28'] len=143 poop=0
+[20:07:58] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:02] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:06] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:10] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:14] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:18] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:22] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:26] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:30] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:34] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:38] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:42] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:46] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:50] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:54] waiting: failing=['Rule 28'] len=143 poop=0
+[20:08:58] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:02] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:06] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:10] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:14] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:18] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:22] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:26] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:30] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:34] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:38] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:42] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:46] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:50] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:54] waiting: failing=['Rule 28'] len=143 poop=0
+[20:09:58] waiting: failing=['Rule 28'] len=143 poop=0
+[20:10:02] waiting: failing=['Rule 28'] len=143 poop=0
+[20:10:06] waiting: failing=['Rule 28'] len=143 poop=0
+[20:10:11] waiting: failing=['Rule 28'] len=143 poop=0
+[20:10:15] waiting: failing=['Rule 28'] len=143 poop=0
+[20:10:19] waiting: failing=['Rule 28'] len=143 poop=0
+[20:10:23] waiting: failing=['Rule 28'] len=143 poop=0
+[20:10:27] waiting: failing=['Rule 28'] len=143 poop=0
+[20:10:31] waiting: failing=['Rule 28'] len=143 poop=0
+[20:10:35] waiting: failing=['Rule 28'] len=143 poop=0

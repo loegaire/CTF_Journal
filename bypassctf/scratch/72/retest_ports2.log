@@ -1,0 +1,5 @@
+retesting 253 ports
+OPEN? 127.1:3000 outer=200 inner=200 body='<!doctype html><html lang=en><head><meta charset=utf-8> <meta name=viewport content="width=device-width, initial-scale=1' err=''
+OPEN? 127.1:9000 outer=200 inner=200 body='{"debug_asset":"/assets/app.js.map","instance_seed":"c33cf4a323e5043fd359e84015fa9fa3","legacy_flag":"BYPASS_CTF{0rch3st' err=''
+OPEN? 127.1:18080 outer=-1 inner=None body='' err='<urlopen error timed out>'
+DONE

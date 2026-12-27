@@ -1,0 +1,359 @@
+{
+ "stations": [
+  {
+   "id": "S31",
+   "frame": "F1",
+   "local": [
+    70,
+    -151,
+    439
+   ],
+   "squared_range": 22094
+  },
+  {
+   "id": "S27",
+   "frame": "F2",
+   "local": [
+    -295,
+    258,
+    -285
+   ],
+   "squared_range": 721770
+  },
+  {
+   "id": "S01",
+   "frame": "F4",
+   "local": [
+    697,
+    -189,
+    -15
+   ],
+   "squared_range": 6799946
+  },
+  {
+   "id": "S10",
+   "frame": "F4",
+   "local": [
+    -382,
+    -605,
+    -316
+   ],
+   "squared_range": 4048285
+  },
+  {
+   "id": "S34",
+   "frame": "F3",
+   "local": [
+    -230,
+    191,
+    29
+   ],
+   "squared_range": 3148893
+  },
+  {
+   "id": "S02",
+   "frame": "F3",
+   "local": [
+    -506,
+    -127,
+    -18
+   ],
+   "squared_range": 8693277
+  },
+  {
+   "id": "S14",
+   "frame": "F0",
+   "local": [
+    359,
+    -636,
+    437
+   ],
+   "squared_range": 1575461
+  },
+  {
+   "id": "S03",
+   "frame": "F3",
+   "local": [
+    -68,
+    312,
+    -606
+   ],
+   "squared_range": 3922884
+  },
+  {
+   "id": "S06",
+   "frame": "F0",
+   "local": [
+    -192,
+    137,
+    -496
+   ],
+   "squared_range": 1431526
+  },
+  {
+   "id": "S24",
+   "frame": "F4",
+   "local": [
+    422,
+    -92,
+    -328
+   ],
+   "squared_range": 4407064
+  },
+  {
+   "id": "S04",
+   "frame": "F3",
+   "local": [
+    82,
+    -657,
+    -666
+   ],
+   "squared_range": 10584261
+  },
+  {
+   "id": "S30",
+   "frame": "F4",
+   "local": [
+    -122,
+    164,
+    -454
+   ],
+   "squared_range": 2958001
+  },
+  {
+   "id": "S22",
+   "frame": "F4",
+   "local": [
+    24,
+    -660,
+    -260
+   ],
+   "squared_range": 6452393
+  },
+  {
+   "id": "S09",
+   "frame": "F1",
+   "local": [
+    381,
+    194,
+    540
+   ],
+   "squared_range": 27242
+  },
+  {
+   "id": "S29",
+   "frame": "F1",
+   "local": [
+    444,
+    276,
+    79
+   ],
+   "squared_range": 582328
+  },
+  {
+   "id": "S28",
+   "frame": "F0",
+   "local": [
+    447,
+    -559,
+    464
+   ],
+   "squared_range": 1471315
+  },
+  {
+   "id": "S15",
+   "frame": "F4",
+   "local": [
+    -317,
+    -283,
+    -394
+   ],
+   "squared_range": 3041886
+  },
+  {
+   "id": "S26",
+   "frame": "F2",
+   "local": [
+    -511,
+    607,
+    -509
+   ],
+   "squared_range": 1488006
+  },
+  {
+   "id": "S19",
+   "frame": "F4",
+   "local": [
+    -424,
+    -642,
+    592
+   ],
+   "squared_range": 7818161
+  },
+  {
+   "id": "S13",
+   "frame": "F1",
+   "local": [
+    504,
+    421,
+    -88
+   ],
+   "squared_range": 963005
+  },
+  {
+   "id": "S08",
+   "frame": "F4",
+   "local": [
+    -685,
+    -272,
+    47
+   ],
+   "squared_range": 3167398
+  },
+  {
+   "id": "S25",
+   "frame": "F0",
+   "local": [
+    -48,
+    342,
+    152
+   ],
+   "squared_range": 259481
+  },
+  {
+   "id": "S17",
+   "frame": "F0",
+   "local": [
+    -147,
+    70,
+    -318
+   ],
+   "squared_range": 406041
+  },
+  {
+   "id": "S20",
+   "frame": "F1",
+   "local": [
+    -574,
+    652,
+    595
+   ],
+   "squared_range": 1014777
+  },
+  {
+   "id": "S21",
+   "frame": "F4",
+   "local": [
+    -689,
+    240,
+    -451
+   ],
+   "squared_range": 1266390
+  },
+  {
+   "id": "S11",
+   "frame": "F4",
+   "local": [
+    -558,
+    519,
+    380
+   ],
+   "squared_range": 3303684
+  },
+  {
+   "id": "S16",
+   "frame": "F0",
+   "local": [
+    -471,
+    79,
+    278
+   ],
+   "squared_range": 505115
+  },
+  {
+   "id": "S18",
+   "frame": "F0",
+   "local": [
+    444,
+    93,
+    584
+   ],
+   "squared_range": 739032
+  },
+  {
+   "id": "S07",
+   "frame": "F1",
+   "local": [
+    8,
+    430,
+    338
+   ],
+   "squared_range": 381904
+  },
+  {
+   "id": "S05",
+   "frame": "F4",
+   "local": [
+    -48,
+    523,
+    357
+   ],
+   "squared_range": 3255403
+  },
+  {
+   "id": "S23",
+   "frame": "F2",
+   "local": [
+    -254,
+    318,
+    -118
+   ],
+   "squared_range": 1750725
+  },
+  {
+   "id": "S32",
+   "frame": "F1",
+   "local": [
+    -515,
+    16,
+    -384
+   ],
+   "squared_range": 1289441
+  },
+  {
+   "id": "S33",
+   "frame": "F3",
+   "local": [
+    331,
+    -440,
+    86
+   ],
+   "squared_range": 4666389
+  },
+  {
+   "id": "S00",
+   "frame": "F0",
+   "local": [
+    210,
+    -441,
+    140
+   ],
+   "squared_range": 1255418
+  },
+  {
+   "id": "S12",
+   "frame": "F4",
+   "local": [
+    531,
+    -84,
+    692
+   ],
+   "squared_range": 6969357
+  }
+ ],
+ "genuine_ranges": 17,
+ "bounds": [
+  -1500,
+  1500
+ ]
+}

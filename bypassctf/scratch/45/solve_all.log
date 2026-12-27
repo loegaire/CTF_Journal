@@ -1,0 +1,419 @@
+
+=== running decode_audio.py ===
+h = [4.0, 0.0, -1.0, 0.0, 2.0]
+burst 0 two-tone nsym 19 sols [(11, 8)] max sse 12.56
+   observed x: [11, 4, 6, 1, 14, 8, 5, 4, 9, 14, 13, 10, 7, 14, 0, 10, 11, 1, 3]
+   original k: [1, 4, 10, 3, 2, 0, 15, 4, 11, 2, 7, 6, 5, 2, 8, 6, 1, 3, 9]
+burst 1 phase nsym 19 sols [(13, 14)] max sse 8.21
+   observed x: [15, 14, 12, 3, 9, 11, 2, 12, 8, 5, 14, 0, 2, 11, 11, 15, 1, 8, 7]
+   original k: [1, 4, 10, 5, 3, 13, 8, 10, 6, 15, 4, 14, 8, 13, 13, 1, 11, 6, 9]
+burst 2 chirp nsym 19 sols [(7, 0)] max sse 11.55
+   observed x: [7, 12, 6, 6, 8, 10, 10, 11, 14, 15, 9, 4, 0, 7, 4, 8, 12, 0, 2]
+   original k: [1, 4, 10, 10, 8, 6, 6, 13, 2, 9, 15, 12, 0, 1, 12, 8, 4, 0, 14]
+burst 3 position nsym 19 sols [(9, 7)] max sse 0.0
+   observed x: [10, 5, 11, 3, 5, 8, 10, 4, 7, 4, 11, 13, 11, 15, 15, 8, 6, 10, 1]
+   original k: [1, 4, 10, 2, 4, 15, 1, 11, 6, 11, 10, 12, 10, 14, 14, 15, 13, 1, 0]
+burst 4 amplitude nsym 19 sols [(7, 14)] max sse 11.4
+   observed x: [5, 10, 4, 2, 7, 3, 4, 6, 0, 10, 12, 3, 5, 11, 9, 11, 0, 12, 8]
+   original k: [1, 4, 10, 12, 15, 3, 10, 8, 14, 4, 2, 3, 1, 11, 13, 11, 14, 2, 6]
+burst 5 parallel nsym 19 sols [(7, 6)] max sse 8.24
+   observed x: [13, 2, 12, 4, 3, 1, 1, 10, 12, 13, 12, 6, 15, 14, 7, 7, 5, 3, 11]
+   original k: [1, 4, 10, 2, 11, 13, 13, 12, 10, 1, 10, 0, 15, 8, 7, 7, 9, 11, 3]
+nibbles per burst [19, 19, 19, 19, 19, 19] data bytes 48
+TOKEN = 320f4b276528613953d8a6f4e8dd1b69a866d29fc01c840e24f1b6bacaeefd10cf3a8e4231bdbe262bddca1a0f8779b3
+native token: 320f4b276528613953d8a6f4e8dd1b69a866d29fc01c840e24f1b6bacaeefd10cf3a8e4231bdbe262bddca1a0f8779b3
+
+--- page 1 decrypted (135599 bytes) ---
+
+=== running page1_solve.py ===
+top sync correlations:
+    (6226.5, -6226.5, 57, 7)
+    (4502.75, 4502.75, 285, 2)
+    (4370.5, -4370.5, 56, 7)
+    (4099.75, -4099.75, 58, 7)
+    (3017.8333333333335, 3017.8333333333335, 286, 2)
+    (2933.5833333333335, 2933.5833333333335, 284, 2)
+selected frames:
+  start 57 code 7 S=-6226.5 sync_ok True fixes 14 crc_ok True
+    data hex: 55524b523834385959433654455153384d32384151474d524746523256454e571e476cef
+    msg: b'URKR848YYC6TEQS8M28AQGMRGFR2VENW'
+  start 285 code 2 S=4502.8 sync_ok True fixes 14 crc_ok False
+    data hex: 66a38219977b6ea7de7127cda47e2543ec5792e6310332cb7dc619330f7c48befcb35066
+    msg: b"f\xa3\x82\x19\x97{n\xa7\xdeq'\xcd\xa4~%C\xecW\x92\xe61\x032\xcb}\xc6\x193\x0f|H\xbe"
+valid frames: 1
+ANSWER: URKR848YYC6TEQS8M28AQGMRGFR2VENW
+page 1 answer (32 chars): URKR848YYC6TEQS8M28AQGMRGFR2VENW
+
+--- page 2 decrypted (2781 bytes) ---
+
+=== running page2_solve.py ===
+inliers 32 / 41 faults expected 9
+h (newest-first): [1, -1, -3, 3, -2, -1, 2, -1, 2] bias -23
+history [82, 58, 86, 57, 105, 113, 38, 32] N 96 crc_target 3970807508
+CRC HIT rotation 83 b'YUS4328Q7VUGXKUET6F37KQFSGBV94CTDXDV8E54G57LCCZDECWMQVNUN6QHYT9687XUHS3TLU2VCNA46BT767RHWWYL9RCY'
+hits: 1
+ANSWER: YUS4328Q7VUGXKUET6F37KQFSGBV94CTDXDV8E54G57LCCZDECWMQVNUN6QHYT9687XUHS3TLU2VCNA46BT767RHWWYL9RCY|1,-1,-3,3,-2,-1,2,-1,2,-23
+page 2 answer (123 chars): YUS4328Q7VUGXKUET6F37KQFSGBV94CTDXDV8E54G57LCCZDECWMQVNUN6QHYT9687XUHS3TLU2VCNA46BT767RHWWYL9RCY|1,-...
+
+--- page 3 decrypted (192671 bytes) ---
+
+=== running page3_solve.py ===
+training samples 19968 N 624 sr 8000
+   4 (375, 1500) conf 12.1
+   D (825, 2250) conf 11.6
+   S (375, 1125) conf 10.2
+   5 (450, 1425) conf 11.3
+   H (600, 1425) conf 23.0
+   L (600, 1725) conf 10.6
+   Q (375, 1425) conf 10.5
+   Z (825, 1500) conf 8.7
+   J (450, 1725) conf 33.4
+   3 (450, 2250) conf 9.9
+   U (450, 1950) conf 11.0
+   T (450, 1875) conf 10.7
+   X (825, 1875) conf 11.0
+   K (825, 1350) conf 8.9
+   R (825, 1950) conf 10.0
+   9 (825, 1725) conf 12.4
+   A (600, 1125) conf 10.3
+   G (450, 1125) conf 12.4
+   7 (600, 2250) conf 11.4
+   V (375, 1725) conf 10.1
+   N (450, 1350) conf 11.3
+   E (375, 1350) conf 9.8
+   M (600, 1950) conf 30.8
+   B (600, 1875) conf 11.7
+   Y (375, 1875) conf 8.6
+   6 (600, 1500) conf 7.9
+   2 (825, 1125) conf 11.1
+   C (600, 1350) conf 9.7
+   P (375, 1950) conf 11.4
+   F (825, 1425) conf 12.0
+   8 (450, 1500) conf 12.7
+   W (375, 2250) conf 9.3
+recording samples 51709 onset 197 tail 51512
+short/long 624 702 total 51012 end 51209 len 51709
+  sym 0 (375, 1950) P conf 8.9
+  sym 1 (600, 1125) A conf 28.4
+  sym 2 (450, 1125) G conf 8.5
+  sym 3 (600, 1875) B conf 10.2
+  sym 4 (600, 1875) B conf 10.7
+  sym 5 (825, 1125) 2 conf 12.5
+  sym 71 (450, 2250) 3 conf 9.6
+  sym 72 (450, 1425) 5 conf 7.8
+  sym 73 (825, 1125) 2 conf 7.7
+  sym 74 (450, 1125) G conf 10.0
+  sym 75 (825, 1500) Z conf 12.3
+  sym 76 (600, 1500) 6 conf 10.3
+decoded sync: PAGBB2 expected PAGBB2
+payload: 88BAELJG52YFL34QA4VTQYV5Y42ENKJ8C4TYSJY4QF2SL5UPDSGGMZ9LT6B98HKA
+crc digits: B352GZ6
+crc32 hex 73bc1afc expected digits B352GZ6 match True
+octal digits: 125272462328 oct(crc)=16357015374
+ANSWER: 88BAELJG52YFL34QA4VTQYV5Y42ENKJ8C4TYSJY4QF2SL5UPDSGGMZ9LT6B98HKA|600/1125,600/1875,600/1350,825/2250,375/1350,825/1425,450/1125,600/1425,450/1725,825/1350,600/1725,600/1950,450/1350,375/1950,375/1425,825/1950,375/1125,450/1875,450/1950,375/1725,375/2250,825/1875,375/1875,825/1500,825/1125,450/2250,375/1500,450/1425,600/1500,600/2250,450/1500,825/1725
+page 3 answer (352 chars): 88BAELJG52YFL34QA4VTQYV5Y42ENKJ8C4TYSJY4QF2SL5UPDSGGMZ9LT6B98HKA|600/1125,600/1875,600/1350,825/2250...
+
+--- page 4 decrypted (7595 bytes) ---
+
+=== running page4_solve.py ===
+training samples 224
+perm (exported j -> canonical i): [5, 0, 2, 4, 1, 3, 6]
+pol bits: [1, 0, 0, 0, 1, 1, 0]
+  j 0 best (205, 5, 1) second (117, 4, 0) margin 88
+  j 1 best (203, 0, 0) second (119, 6, 0) margin 84
+  j 2 best (204, 2, 0) second (118, 4, 0) margin 86
+  j 3 best (203, 4, 0) second (119, 3, 1) margin 84
+  j 4 best (209, 1, 1) second (119, 3, 1) margin 90
+  j 5 best (208, 3, 1) second (116, 5, 1) margin 92
+  j 6 best (209, 6, 0) second (117, 3, 0) margin 92
+training error histogram after inverse serializer: {0: 97, 1: 127}
+W 248 bits len 1736 planes ['FN2YTP9', 'GGC3EUT', 'U2SP5SW', 'E66EWMV', '83ZCV2F', '9AL2JPB', 'D6ZRHQR']
+tag2actual {'GGC3EUT': 0, '83ZCV2F': 1, 'E66EWMV': 2, '9AL2JPB': 3, 'FN2YTP9': 4, 'D6ZRHQR': 5, 'U2SP5SW': 6}
+mode actual direct syndrome hist {0: 55, 1: 37, 3: 25, 2: 29, 5: 27, 6: 33, 7: 25, 4: 17} fixed 193 printable 120/120 crc_ok True crc_stored 0xb4ff2abe
+MESSAGE: b'JSHDG2TJQA86SXVEV6JLEQQZPQWN5XZACCAZ3FAT5XWD7HRG8LCPA9WWALLSRL4BYGZGN8LN5EN38GU3LE9XBY5F7ASJ9KRZCQBHUX8KNUJPJ2MCZYKVXXN8'
+ANSWER: JSHDG2TJQA86SXVEV6JLEQQZPQWN5XZACCAZ3FAT5XWD7HRG8LCPA9WWALLSRL4BYGZGN8LN5EN38GU3LE9XBY5F7ASJ9KRZCQBHUX8KNUJPJ2MCZYKVXXN8|5,0,2,4,1,3,6|1000110
+mode actual inverse syndrome hist {7: 39, 0: 37, 5: 40, 6: 24, 3: 32, 1: 20, 2: 34, 4: 22} fixed 211 printable 83/120 crc_ok False crc_stored 0x748d4ab4
+mode order direct syndrome hist {1: 42, 3: 28, 5: 25, 7: 27, 2: 34, 6: 19, 0: 46, 4: 27} fixed 202 printable 36/120 crc_ok False crc_stored 0xc0ee2075
+mode order inverse syndrome hist {0: 51, 2: 33, 6: 27, 1: 31, 4: 35, 5: 26, 7: 24, 3: 21} fixed 197 printable 65/120 crc_ok False crc_stored 0xd29c6cd5
+page 4 answer (142 chars): JSHDG2TJQA86SXVEV6JLEQQZPQWN5XZACCAZ3FAT5XWD7HRG8LCPA9WWALLSRL4BYGZGN8LN5EN38GU3LE9XBY5F7ASJ9KRZCQBH...
+
+--- page 5 decrypted (3207 bytes) ---
+
+=== running page5_solve.py ===
+rows 44 features 6 bound 15 corrupt 14
+PAIR 1 4 inliers 30 coef [np.int64(-15), np.int64(5), np.int64(-12), np.int64(10), np.int64(-15), np.int64(-5), np.int64(0), np.int64(6)]
+bad IDs: ['I00', 'I06', 'I07', 'I08', 'I11', 'I17', 'I18', 'I24', 'I25', 'I33', 'I35', 'I36', 'I38', 'I39'] count 14
+ANSWER: 1,4|-15,5,-12,10,-15,-5,0,6|I00,I06,I07,I08,I11,I17,I18,I24,I25,I33,I35,I36,I38,I39
+wrong rows: ['I00', 'I06', 'I07', 'I08', 'I11', 'I17', 'I18', 'I24', 'I25', 'I33', 'I35', 'I36', 'I38', 'I39'] count 14
+page 5 answer (83 chars): 1,4|-15,5,-12,10,-15,-5,0,6|I00,I06,I07,I08,I11,I17,I18,I24,I25,I33,I35,I36,I38,I39
+
+--- page 6 decrypted (10301 bytes) ---
+
+=== running page6_solve.py ===
+interleaved True masks [19, 31, 23] pols [0, 1, 0] errors per ch [47, 53, 56] of 1680 (3.10%)
+   viterbi cost 39 tail bits [0, 0, 0, 0] printable 90/90 crc_ok True msg b'DULA3J9DA4L3AN4TJH8KTBP3TMV4U9G8U9EHVHEJKMBPBGZXPV'
+interleaved False masks [18, 7, 16] pols [1, 0, 0] errors per ch [783, 793, 792] of 1680 (46.98%)
+   viterbi cost 515 tail bits [0, 0, 0, 0] printable 42/90 crc_ok False msg b'0\x98\x99\x1f`\xd2\x813_a\xd9A{ !\xf7\x04\xbd\x1b\x08dl\x93\xd0a\xd3\x8e!\xf8\x82P\xda\xd0\x81,&\xd5\x0bd\x92\x08N\xec\x93[\x1d\xc0^\x96\xd6'
+ANSWER: DULA3J9DA4L3AN4TJH8KTBP3TMV4U9G8U9EHVHEJKMBPBGZXPV4TLWB7XR8Q34WGL6CBU92G2CSZQ3YGYG2E2QT82X|19,31,23|010
+page 6 answer (103 chars): DULA3J9DA4L3AN4TJH8KTBP3TMV4U9G8U9EHVHEJKMBPBGZXPV4TLWB7XR8Q34WGL6CBU92G2CSZQ3YGYG2E2QT82X|19,31,23|...
+
+--- page 7 decrypted (1974 bytes) ---
+
+=== running page7_solve.py ===
+p 257 nprobes 30 input len 6 output len 6 target 6 x 6
+row 0 inliers 29 of 30 sol [25, 208, 17, 248, 123, 43, 116]
+row 1 inliers 30 of 30 sol [147, 26, 109, 37, 231, 228, 87]
+row 2 inliers 29 of 30 sol [228, 6, 3, 238, 48, 144, 213]
+row 3 inliers 29 of 30 sol [121, 198, 101, 83, 190, 229, 28]
+row 4 inliers 29 of 30 sol [31, 94, 4, 65, 12, 232, 115]
+row 5 inliers 29 of 30 sol [165, 204, 195, 56, 165, 61, 14]
+bad cells: [(8, 0), (29, 2), (6, 3), (1, 4), (2, 5)] count 5
+inverse vals: [69, 71, 55, 57, 85, 56, 71, 84, 70, 85, 67, 90, 81, 83, 69, 70, 72, 83, 72, 87, 84, 77, 77, 88, 81, 66, 74, 77, 90, 75, 82, 71, 0, 0, 0, 0]
+  ascii? True raw: b'EG79U8GTFUCZQSEFHSHWTMMXQBJMZKRG\x00\x00\x00\x00'
+  msg: EG79U8GTFUCZQSEFHSHWTMMXQBJMZKRG
+  sha256: af4f3b08badb24163c702174ef34c9e4350963d2de98837d8ac4d1d451a02e96 expected af4f3b08badb24163c702174ef34c9e4350963d2de98837d8ac4d1d451a02e96 match True
+ANSWER: EG79U8GTFUCZQSEFHSHWTMMXQBJMZKRG
+forward vals: [177, 176, 153, 103, 143, 181, 121, 83, 86, 166, 237, 145, 113, 27, 72, 107, 241, 152, 184, 3, 114, 161, 164, 63, 129, 247, 101, 37, 185, 105, 125, 133, 124, 208, 42, 185]
+  ascii? False raw: b'\xb1\xb0\x99g\x8f\xb5ySV\xa6\xed\x91q\x1bHk\xf1\x98\xb8\x03r\xa1\xa4?\x81\xf7e%\xb9i}\x85|\xd0*\xb9'
+page 7 answer (32 chars): EG79U8GTFUCZQSEFHSHWTMMXQBJMZKRG
+
+--- page 8 decrypted (3653 bytes) ---
+
+=== running page8_solve.py ===
+p 257 nprobes 25 L 17 target 2 x 17
+kernel k: [0, 119, 20, 119, 248, 111, 134, 6, 33, 153, 186, 125, 231, 52, 140, 96, 240]
+probe0 reproduce: True
+decoded vals: [53, 82, 84, 76, 90, 50, 82, 66, 67, 53, 89, 88, 71, 82, 50, 50, 75, 86, 65, 88, 84, 90, 68, 67, 66, 81, 89, 80, 66, 87, 83, 74, 0, 0]
+msg: 5RTLZ2RBC5YXGR22KVAXTZDCBQYPBWSJ
+sha256: 73fe58b4019bd49fca3aea00f9d4720fb6050c12811bf2d7230371c4e8049e23 expected 73fe58b4019bd49fca3aea00f9d4720fb6050c12811bf2d7230371c4e8049e23 match True
+ANSWER: 5RTLZ2RBC5YXGR22KVAXTZDCBQYPBWSJ
+page 8 answer (32 chars): 5RTLZ2RBC5YXGR22KVAXTZDCBQYPBWSJ
+
+--- page 9 decrypted (2098 bytes) ---
+
+=== running page9_solve.py ===
+alpha 32 nprobes 18 probe len 42 target len 35 expected len 32
+num blocks 108
+out pos 0 consistent input positions: [4] [(4, 31)]
+out pos 1 consistent input positions: [3] [(3, 32)]
+out pos 2 consistent input positions: [2] [(2, 31)]
+out pos 3 consistent input positions: [6] [(6, 32)]
+out pos 4 consistent input positions: [1] [(1, 32)]
+out pos 5 consistent input positions: [5] [(5, 31)]
+out pos 6 consistent input positions: [0] [(0, 31)]
+pi (out i <- in pi[i]): [4, 3, 2, 6, 1, 5, 0]
+S size 32 bijective True
+plain blocks: R8BAVZ2ECT5TY9YG7N88MXCR7NM9G3HTAAA
+partial raw: 
+first_n: 
+candidate 'R8BAVZ2ECT5TY9YG7N88MXCR7NM9G3HTAAA' sha d615b5260d28b7f1 expected 6fb3b80c7a99f296
+candidate '' sha e3b0c44298fc1c14 expected 6fb3b80c7a99f296
+message(len=32): 'R8BAVZ2ECT5TY9YG7N88MXCR7NM9G3HT' sha match True
+page 9 answer (32 chars): R8BAVZ2ECT5TY9YG7N88MXCR7NM9G3HT
+
+--- page 10 decrypted (1965 bytes) ---
+
+=== running page10_solve.py ===
+nprobes 64 target cells 8
+out bit 0 <- in bit 3 mask 1 consistency 63 / 64
+out bit 1 <- in bit 7 mask 1 consistency 64 / 64
+out bit 2 <- in bit 13 mask 1 consistency 63 / 64
+out bit 3 <- in bit 26 mask 1 consistency 63 / 64
+out bit 4 <- in bit 21 mask 1 consistency 64 / 64
+out bit 29 <- in bit 25 mask 1 consistency 64 / 64
+out bit 30 <- in bit 31 mask 0 consistency 64 / 64
+out bit 31 <- in bit 1 mask 1 consistency 64 / 64
+perm: [3, 7, 13, 26, 21, 16, 22, 8, 5, 12, 28, 20, 23, 6, 17, 30, 4, 19, 10, 27, 2, 29, 11, 24, 14, 9, 0, 15, 18, 25, 31, 1]
+bijective: True
+mask: 0xaeb1ae7f
+total bit mismatches over probes: 9 (expected 9)
+decoded cells hex: ['0x434a3538', '0x5a463957', '0x4d525950', '0x4c535444', '0x45323537', '0x36583453', '0x54414639', '0x44363954']
+data: b'85JCW9FZPYRMDTSL752ES4X69FATT96D'
+sha: a2e274c01fe549afe5eb7e6f499677f4b7269b307f1ee2571fb26de017e055eb expected a2e274c01fe549afe5eb7e6f499677f4b7269b307f1ee2571fb26de017e055eb match True
+ANSWER: 85JCW9FZPYRMDTSL752ES4X69FATT96D
+page 10 answer (32 chars): 85JCW9FZPYRMDTSL752ES4X69FATT96D
+
+--- page 11 decrypted (3163 bytes) ---
+
+=== running page11_solve.py ===
+card meta: {'archive_sha256': '9914b1b146869848570bfae17e0a581c62bb1d7df018b2e81e3857f6eefeef73', 'size': 491, 'width': 8, 'faults': 4}
+n calibration 38 faults 4 width 8
+lane 0 len 62 first8 f1e2eeff85f8eeb1
+lane 1 len 62 first8 e9719bafb74038b0
+lane 2 len 62 first8 8e09132ba31ed642
+lane 3 len 62 first8 299f787eee6a5579
+lane 4 len 62 first8 6ce375bbcebc3dd4
+lane 5 len 62 first8 a1d6a7a3ceb99c5a
+lane 6 len 62 first8 e52128d87acb0f7f
+lane 7 len 62 first8 f9fdebd4b1e91aa9
+emitted col 0 <- orig col 5 mask 0x82 matches 34 / 38
+emitted col 1 <- orig col 0 mask 0x4b matches 34 / 38
+emitted col 2 <- orig col 6 mask 0xbc matches 34 / 38
+emitted col 3 <- orig col 7 mask 0x94 matches 34 / 38
+emitted col 4 <- orig col 1 mask 0xdb matches 34 / 38
+emitted col 5 <- orig col 2 mask 0x63 matches 34 / 38
+emitted col 6 <- orig col 3 mask 0x32 matches 34 / 38
+emitted col 7 <- orig col 4 mask 0x4f matches 34 / 38
+total mismatched cells 32 bad vectors 4 [5, 14, 23, 31]
+nwords 62 total bytes 496
+reconstructed stream len 496 size 491 tail after size 0000000000
+archive sha256 9914b1b146869848570bfae17e0a581c62bb1d7df018b2e81e3857f6eefeef73 expected 9914b1b146869848570bfae17e0a581c62bb1d7df018b2e81e3857f6eefeef73 match True
+tail nonzero? False
+ANSWER: R63HZOJAEAACS65XSROWBGMYSY6UZCVSJRWXONO43PDIYMX5
+page 11 answer (48 chars): R63HZOJAEAACS65XSROWBGMYSY6UZCVSJRWXONO43PDIYMX5
+
+--- page 12 decrypted (5253 bytes) ---
+
+=== running page12_solve.py ===
+size 491 nexamples 45 nrecords 7
+mapping complete: 32 consistent: True
+val2char: bnwy=vfhpmea!#*&g$+d?z%rjxtkuscq
+unique chars: 32
+order 0 crc stored 258514927 calc 258514927 valid True len 180 head &*kws?jadd!=p%+gc***
+order 3 crc stored 1214145261 calc 1214145261 valid True len 180 head %nrbex&q$+pqrzwskskm
+order 2 crc stored 447913173 calc 447913173 valid True len 180 head &r?ps!dq=t=ws%&mr*au
+order 2 crc stored 447913173 calc 1098218441 valid False len 180 head &r?ps!dq=t=ws%&mr*au
+order 1 crc stored 1623665108 calc 1623665108 valid True len 180 head ?h#erff==cqudf#wdknm
+order 3 crc stored 1214145261 calc 2014709529 valid False len 180 head %nrbex&q$+pqrzwskskm
+order 4 crc stored 3208252702 calc 3208252702 valid True len 66 head u=!r!##qnfgbdcaqak=#
+valid orders: {0: 1, 3: 1, 2: 1, 1: 1, 4: 1}
+orders: [0, 1, 2, 3, 4]
+joined length 786
+pad 6 std len 792
+decoded len 491 expected 491
+sha256 25cd5f11063ff9cef36958ccc247ad7e7c0c5375178fdc124603872acc75cdea expected 25cd5f11063ff9cef36958ccc247ad7e7c0c5375178fdc124603872acc75cdea match True
+ANSWER: PZHN6LLXE4DF7M2POJBPNGQ2OJ4KJRTYFQKCT2TWQ6X5344T len 48
+page 12 answer (48 chars): PZHN6LLXE4DF7M2POJBPNGQ2OJ4KJRTYFQKCT2TWQ6X5344T
+
+--- page 13 decrypted (56187 bytes) ---
+
+=== running page13_solve.py ===
+B 48 bin 5 pilot blocks 36 text 36 target blocks 193 answer_sha 00c89552941b570c
+pilot qt (block k+1 vs k): [np.int64(1), np.int64(3), np.int64(3), np.int64(2), np.int64(2), np.int64(0), np.int64(0), np.int64(1), np.int64(3), np.int64(2), np.int64(0), np.int64(1), np.int64(1), np.int64(3), np.int64(3), np.int64(2), np.int64(2), np.int64(0), np.int64(0), np.int64(1), np.int64(3), np.int64(2), np.int64(0), np.int64(1)]
+digit -> qt sets (align k+1): {0: {1}, 1: {3}, 2: {2}, 3: {0}}
+digit->turn: {0: 1, 1: 3, 2: 2, 3: 0}
+ph[0]/(pi/2) = -1.8534295979137907 (mod 4 = 2.1465704020862093 )
+align k sets: {0: {1, 3}, 1: {2, 3}, 2: {0, 2}, 3: {0, 1}}
+target n increments 192 max residual 0.031 mean 0.009
+first 24 dibits: [1, 0, 3, 0, 1, 1, 0, 3, 1, 1, 0, 1, 0, 3, 1, 2, 1, 1, 2, 2, 1, 0, 2, 0]
+nbytes 48
+data: b'LSQ6ZHMB3TE76AE53NZGSCE877US8KLUQLDW9Q5F6YC2NAPP'
+sha: 00c89552941b570c93d3acbac40835aa4696823797b9e47182aaf14a8c9a7c67 expected 00c89552941b570c93d3acbac40835aa4696823797b9e47182aaf14a8c9a7c67 match True
+ANSWER: LSQ6ZHMB3TE76AE53NZGSCE877US8KLUQLDW9Q5F6YC2NAPP
+page 13 answer (48 chars): LSQ6ZHMB3TE76AE53NZGSCE877US8KLUQLDW9Q5F6YC2NAPP
+
+--- page 14 decrypted (36056 bytes) ---
+
+=== running page14_solve.py ===
+N 89 recording symbols 48.0 alphabet ABCDEFGHJKLMNPQRSTUVWXYZ23456789
+pilot 0 A slope -4 err 835352 vs next 59096428
+pilot 1 B slope -9 err 833213 vs next 60980667
+pilot 2 C slope -2 err 1033440 vs next 58867952
+pilot 3 D slope 0 err 872952 vs next 59648703
+pilot 4 E slope -12 err 1059630 vs next 50935581
+pilot 5 F slope 15 err 1062904 vs next 61496403
+pilot 6 G slope 12 err 1074614 vs next 58560536
+pilot 7 H slope -1 err 877730 vs next 63169473
+pilot 8 J slope -16 err 1321560 vs next 83675280
+pilot 9 K slope 11 err 633815 vs next 56790645
+pilot 10 L slope 8 err 1094138 vs next 61425178
+pilot 11 M slope 9 err 1238835 vs next 58722435
+pilot 12 N slope -14 err 789001 vs next 55105755
+pilot 13 P slope -8 err 858977 vs next 58368889
+pilot 14 Q slope 13 err 950018 vs next 60872310
+pilot 15 R slope 6 err 877726 vs next 60815911
+pilot 16 S slope 10 err 1061498 vs next 61659397
+pilot 17 T slope 16 err 1185576 vs next 62654979
+pilot 18 U slope -3 err 1024406 vs next 58456221
+pilot 19 V slope -13 err 1124784 vs next 50221234
+pilot 20 W slope 1 err 988160 vs next 60545711
+pilot 21 X slope 3 err 1010223 vs next 60888250
+pilot 22 Y slope 5 err 1003864 vs next 59982725
+pilot 23 Z slope -11 err 1210108 vs next 51263693
+pilot 24 2 slope 2 err 994758 vs next 60361318
+pilot 25 3 slope -10 err 818936 vs next 58799247
+pilot 26 4 slope -15 err 1038314 vs next 56788086
+pilot 27 5 slope 4 err 1049501 vs next 58944639
+pilot 28 6 slope 14 err 931937 vs next 57225290
+pilot 29 7 slope -7 err 1032005 vs next 58706060
+pilot 30 8 slope -5 err 1163829 vs next 59411306
+pilot 31 9 slope -6 err 1075005 vs next 62648201
+slopes: [-4, -9, -2, 0, -12, 15, 12, -1, -16, 11, 8, 9, -14, -8, 13, 6, 10, 16, -3, -13, 1, 3, 5, -11, 2, -10, -15, 4, 14, -7, -5, -6]
+distinct: 32 range ok: True
+margins min ratio 24.507467845466714 min rel 28735676.804474384
+msg: K7DZWRB32DWGU5VCFXBR9A2Y4U36CLD547XG5NHR6SBZQSZ8
+sha: 6d89844b81643f253bde33e4b2b17ad4696d07c047c0f9bc67b03c7214bdc4e4 expected 6d89844b81643f253bde33e4b2b17ad4696d07c047c0f9bc67b03c7214bdc4e4 match True
+ANSWER: K7DZWRB32DWGU5VCFXBR9A2Y4U36CLD547XG5NHR6SBZQSZ8
+page 14 answer (48 chars): K7DZWRB32DWGU5VCFXBR9A2Y4U36CLD547XG5NHR6SBZQSZ8
+
+--- page 15 decrypted (23168 bytes) ---
+
+=== running page15_solve.py ===
+fragments 158 card {'blocks': 29, 'terminal_crc32': 1622988891, 'archive_sha256': '913701f089fbf12f9671b3f60757f51414be61c7eb9acf148efcf2729a1de67a'}
+valid candidates 93
+SHA HIT chain len 29 last crc 0x60bcd85b term 1622988891 concat len 920
+solutions found: 1
+chain frags: [17, 141, 49, 32, 24, 100, 128, 127, 102, 11, 59, 97, 103, 86, 146, 71, 134, 92, 27, 132, 124, 98, 113, 150, 13, 129, 89, 65, 121]
+revs: BABAAABBAAABAAABABAABABBBBABA
+concat len 920 last crc 0x60bcd85b terminal_match True
+concat: b'XYYU8XBW7Q8BDSXMM5MNX5NRWWJXP5HNXCAJAJM27BQ4C7QDJN68KC8W6L2KGTL4R64UCF3WAZ3C8J7CKGNQ42YDNJXTUVZ9NT5XR72JVG92ZX29K9JNLR7D3CY8NH6DMWVXART2533B2P9XCP4U3JWWJ852DYP7F95H8NM23D9HL7PX9YADPZWGH7SKWDU822JCRCZT'
+ANSWER: XYYU8XBW7Q8BDSXMM5MNX5NRWWJXP5HNXCAJAJM27BQ4C7QDJN68KC8W6L2KGTL4R64UCF3WAZ3C8J7CKGNQ42YDNJXTUVZ9NT5XR72JVG92ZX29K9JNLR7D3CY8NH6DMWVXART2533B2P9XCP4U3JWWJ852DYP7F95H8NM23D9HL7PX9YADPZWGH7SKWDU822JCRCZTBRQ6RFKCAEYAQJWFQTVRAKLGFRJ5XFQDH7B5ESTVWZ7B4HWA2DCF855NXWBDFCP73F4L8ZTKGQWEK38JAM2ZGMWPXFGG4H5TPH8X3H9XLMJHNH6DPY8XTW86WLPUYEPNPNM89VA2Z2TJ4S7CS3B38GL4E4M6AKU3ZXW4J9CPEPLAALLNNTY4GLVJ8PLAVBCB2HTD7SRMJYUTCNXTVBF98FX7V4N57GDPY78PYC657YX9UGD2LQ9U9J9CD6AB8H34Q9WDPSE3N4XRVW5U4KXMUCBQQUKRHS2J5ZSED7V32GJSBEHQETY678V8CPYTFGJVYEJ3BFNGYFHZKBWHMYDMPQ9U9E3P8ZFQWEE9LHUQM2D2CQWKZ7YPJWC864G4EFBHYMSQNBKTB6U54N7MCCKMWLKPEH24J8432LPN739YSUQGYC3HKACUP54D9BKDCGPCF6STGHRFTAVZ5XFB5QR7YMR66C8NJNK9SFN9PSPZKSU324EX39SU9HVUG5BA3WU6QVB6N6QTLZMW7RK8EWEQMSH36NMKAKADUDSSNY4Y75HFGVMA92RXS4E24M72M33YCKXB2FQ4Y6WMF6D5WWFR9LTEP2YGNJZEWQ3ZRU5ND2Z85UYW6ZDVGQ82SZMZNLWES2JZBY7DQEVGJNKBNFZZJ9SUGZ8TRG7THGMHF829AZ95VFYVYXT4WGM9GF3NJ9STQWUWCUJZCFS2JAUU
+page 15 answer (920 chars): XYYU8XBW7Q8BDSXMM5MNX5NRWWJXP5HNXCAJAJM27BQ4C7QDJN68KC8W6L2KGTL4R64UCF3WAZ3C8J7CKGNQ42YDNJXTUVZ9NT5X...
+
+--- page 16 decrypted (1907 bytes) ---
+
+=== running page16_solve.py ===
+missing ['G', 'K', 'B', '3'] multiset [4, 5, 6, 7] T len 435 windows [[39, 57], [234, 252]] blens [2, 3, 4] want_len 86 crc 269521947
+burst candidate counts 48 48
+HIT perm {'G': 4, 'K': 6, 'B': 7, '3': 5} bursts (39, 3) (237, 2)
+msg: 3MM2YBVXJGRL6K74PAHL8XGU5G52NJXFCSWSQEFJ62QDZQQ6HGN6CZQ6KSDTNX5MQHZZCYXXXRMQBKT26WWL5Q
+hits 1
+ANSWER: 3MM2YBVXJGRL6K74PAHL8XGU5G52NJXFCSWSQEFJ62QDZQQ6HGN6CZQ6KSDTNX5MQHZZCYXXXRMQBKT26WWL5Q|39:3,237:2|3:5,B:7,G:4,K:6
+page 16 answer (113 chars): 3MM2YBVXJGRL6K74PAHL8XGU5G52NJXFCSWSQEFJ62QDZQQ6HGN6CZQ6KSDTNX5MQHZZCYXXXRMQBKT26WWL5Q|39:3,237:2|3:...
+
+--- page 17 decrypted (11768 bytes) ---
+
+=== running page17_solve.py ===
+groups 8 shards 96
+7J27BWK6AM good 10 bad ['A8GFHZM8S', 'R22LPB4PH'] all coeffs <256: True
+MV5RPAHZP3 good 10 bad ['PS4WALFFW', 'YSKW5FHQ5'] all coeffs <256: True
+MV78SEGKST good 10 bad ['GMMM8XN5D', 'R7PZV586P'] all coeffs <256: True
+PDSU7PKAK4 good 10 bad ['ASFNJNASM', 'D2XDEAZTT'] all coeffs <256: True
+Q3JJRW2L9F good 10 bad ['4RDM97AG7', 'A6P8W7NUG'] all coeffs <256: True
+S8UG7X9MMT good 10 bad ['EL9L45NRN', 'W93KLS52D'] all coeffs <256: True
+WHW9A5XQ54 good 10 bad ['556CU5S64', 'DPQWY27AM'] all coeffs <256: True
+YDWWWRQ7YS good 10 bad ['3JSTHXB2M', '9C4DCYNMB'] all coeffs <256: True
+total bad ids 16
+TAG 7J27BWK6AM block hex head 018c34384b52464c5344475334384d474b334d384c544254 ascii head b'\x01\x8c48KRFLSDGS48MGK3M8LTBTHXCDNVSHSDPDVZM7'
+   as repr: b'\x01\x8c48KRFLSDGS48MGK3M8LTBTHXCDNVSHSDPDVZM7XMC55ZQPUJ79CVR2U7KEYHCWZDQ92J2W3K5UQKBP567TAM562MS4SR4UBWHE59VGCZGKSNSCQGTHSDNG5RLYAPMRDXXBJD7YVYC3A2\x91g\x10\x8b\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+TAG MV5RPAHZP3 block hex head 038c3753364b5437464446514d5a53484443474a54445236 ascii head b'\x03\x8c7S6KT7FDFQMZSHDCGJTDR6592DYZUDN728AUU8'
+   as repr: b'\x03\x8c7S6KT7FDFQMZSHDCGJTDR6592DYZUDN728AUU8G9JMFRTW2D6V3G5LU9G6VV7YWJWAZ255UPSRL3SF5V2VZQ32JRQ8LNCA4XTTRYY7PRFMEXW5BPV3YKYQHUA7M9PCS9BMWH2ND6NJCV\xd5\x91h\xa7\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+TAG MV78SEGKST block hex head 028c544c4533393855463741575353594e4b4439434d3741 ascii head b'\x02\x8cTLE398UF7AWSSYNKD9CM7APJF3DQGNSKCWGYNV'
+   as repr: b'\x02\x8cTLE398UF7AWSSYNKD9CM7APJF3DQGNSKCWGYNVJX8P6VAMFUFX6846DZRUD437D8XJLPH62KNKWK4NHXJZ3ADUAQFTVKYX5GNY5EZDJ3XVKFEMQWAEQNG2MALADZRJR5JHE722SBLBSP\x86J\xef\xa6\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+TAG PDSU7PKAK4 block hex head 008c59484d46334b4642554639534458433441414c423657 ascii head b'\x00\x8cYHMF3KFBUF9SDXC4AALB6W362U9XFWUU2ABPAV'
+   as repr: b'\x00\x8cYHMF3KFBUF9SDXC4AALB6W362U9XFWUU2ABPAV2C42Y45C62PRQWXEJ7PVJLCL3LA97MGHB5H7M9M7SLDFPA9FRULRRA2TUDUWE3U4LTMB26XWE36D3NC5P6TZBUGX537JQVD8CAG679\xfa\xd7\x86\xbb\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+TAG Q3JJRW2L9F block hex head 078c59374458564e374745394a5153545841395242563344 ascii head b'\x07\x8cY7DXVN7GE9JQSTXA9RBV3DQ3CW7B7RNJ5A7EL9'
+   as repr: b'\x07\x8cY7DXVN7GE9JQSTXA9RBV3DQ3CW7B7RNJ5A7EL9AR737XSDFLLK868SE7DWSRNF8FERGKV8XBPK8WUQCD4BB32VTWTJYNT7N8YDAZKCZLKPGBTRX2QCFSUG9AGAS9C527UMTX3BEJTTFLU]-,\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+TAG S8UG7X9MMT block hex head 058c39475047565251534b33463754584834414433565033 ascii head b'\x05\x8c9GPGVRQSK3F7TXH4AD3VP3UCD33EBW4TER4YET'
+   as repr: b'\x05\x8c9GPGVRQSK3F7TXH4AD3VP3UCD33EBW4TER4YETK6P9N6GUJUMX8CD6HR2R2XVJLLDV8RJ6LU7GBXQRDVFFSC68U8TZQFLNAYZE6F8G82XK32CQJEMQGY545VNZWQWMP7J82NVDDBPFCJ\xc1\x1e~4\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+TAG WHW9A5XQ54 block hex head 068c4b50423232475333544454544a51464b365044544239 ascii head b'\x06\x8cKPB22GS3TDTTJQFK6PDTB9YGQ5EZEG4L9FBYT2'
+   as repr: b'\x06\x8cKPB22GS3TDTTJQFK6PDTB9YGQ5EZEG4L9FBYT2NXJSMMR5P8MMNM89SA5K464VEVNN24WVS5MCY338N96372SUC8LZ89X6ZEVE5HBAW3FJDQR6D3DQK64JGPAUSAZWMNRS9LZF6XE7GD\xf4\x870\x13\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+TAG YDWWWRQ7YS block hex head 048c324357584642555a4a35335a4d505944454a51474e5a ascii head b'\x04\x8c2CWXFBUZJ53ZMPYDEJQGNZR6DKWU884CB6FWQS'
+   as repr: b'\x04\x8c2CWXFBUZJ53ZMPYDEJQGNZR6DKWU884CB6FWQSB5ZNLCSBXTKZYTQN45QTQGAED5TX23RAJG7ZUSU67RGLUZAV398FDEKQQWWFPVQML94FE3EYAJWD5H6EQFQCQP3ZGMVCCVEEHSY2TX\xa7tr[\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+assembled 8 chunks, message len 1120, bad ids 16
+ANSWER: YHMF3KFBUF9SDXC4AALB6W362U9XFWUU2ABPAV2C42Y45C62PRQWXEJ7PVJLCL3LA97MGHB5H7M9M7SLDFPA9FRULRRA2TUDUWE3U4LTMB26XWE36D3NC5P6TZBUGX537JQVD8CAG67948KRFLSDGS48MGK3M8LTBTHXCDNVSHSDPDVZM7XMC55ZQPUJ79CVR2U7KEYHCWZDQ92J2W3K5UQKBP567TAM562MS4SR4UBWHE59VGCZGKSNSCQGTHSDNG5RLYAPMRDXXBJD7YVYC3A2TLE398UF7AWSSYNKD9CM7APJF3DQGNSKCWGYNVJX8P6VAMFUFX6846DZRUD437D8XJLPH62KNKWK4NHXJZ3ADUAQFTVKYX5GNY5EZDJ3XVKFEMQWAEQNG2MALADZRJR5JHE722SBLBSP7S6KT7FDFQMZSHDCGJTDR6592DYZUDN728AUU8G9JMFRTW2D6V3G5LU9G6VV7YWJWAZ255UPSRL3SF5V2VZQ32JRQ8LNCA4XTTRYY7PRFMEXW5BPV3YKYQHUA7M9PCS9BMWH2ND6NJCV2CWXFBUZJ53ZMPYDEJQGNZR6DKWU884CB6FWQSB5ZNLCSBXTKZYTQN45QTQGAED5TX23RAJG7ZUSU67RGLUZAV398FDEKQQWWFPVQML94FE3EYAJWD5H6EQFQCQP3ZGMVCCVEEHSY2TX9GPGVRQSK3F7TXH4AD3VP3UCD33EBW4TER4YETK6P9N6GUJUMX8CD6HR2R2XVJLLDV8RJ6LU7GBXQRDVFFSC68U8TZQFLNAYZE6F8G82XK32CQJEMQGY545VNZWQWMP7J82NVDDBPFCJKPB22GS3TDTTJQFK6PDTB9YGQ5EZEG4L9FBYT2NXJSMMR5P8MMNM89SA5K464VEVNN24WVS5MCY338N96372SUC8LZ89X6ZEVE5HBAW3FJDQR6D3DQK64JGPAUSAZWMNRS9LZF6XE7GDY7DXVN7GE9JQSTXA9RBV3DQ3CW7B7RNJ5A7EL9AR737XSDFLLK868SE7DWSRNF8FERGKV8XBPK8WUQCD4BB32VTWTJYNT7N8YDAZKCZLKPGBTRX2QCFSUG9AGAS9C527UMTX3BEJTTFL|3JSTHXB2M,4RDM97AG7,556CU5S64,9C4DCYNMB,A6P8W7NUG,A8GFHZM8S,ASFNJNASM,D2XDEAZTT,DPQWY27AM,EL9L45NRN,GMMM8XN5D,PS4WALFFW,R22LPB4PH,R7PZV586P,W93KLS52D,YSKW5FHQ5
+page 17 answer (1280 chars): YHMF3KFBUF9SDXC4AALB6W362U9XFWUU2ABPAV2C42Y45C62PRQWXEJ7PVJLCL3LA97MGHB5H7M9M7SLDFPA9FRULRRA2TUDUWE3...
+
+--- page 18 decrypted (6250 bytes) ---
+
+=== running page18_solve.py ===
+PPM 400 3 pix bytes 3600 expected 3600 shifts [253, 267, 250]
+prototypes: [(24.0, 12), (28.0, 7), (44.0, 9), (52.0, 15), (56.0, 6), (60.0, 8), (72.0, 3), (84.0, 5), (92.0, 1), (116.0, 4), (132.0, 14), (140.0, 0), (168.0, 2), (176.0, 13), (192.0, 10), (212.0, 11)]
+min gap 4.0
+n symbols 1200 bytes 600
+decoded bytes 600 tail after size nonzero? False
+sha256 2fb956c4ac03b93551f1138df79336c5bc6a44069ce1b67a74639146dd1c537a expected 2fb956c4ac03b93551f1138df79336c5bc6a44069ce1b67a74639146dd1c537a match True
+ANSWER: OLHC6XLHT7ZRMKL77BZAP46E6AR3XAWSH6OSOV2LT2BXFCAJ
+page 18 answer (48 chars): OLHC6XLHT7ZRMKL77BZAP46E6AR3XAWSH6OSOV2LT2BXFCAJ
+
+FLAG: BYPASS_CTF{qu137_57r1n95_571ll_51n9}

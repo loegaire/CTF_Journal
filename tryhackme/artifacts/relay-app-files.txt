@@ -1,0 +1,14 @@
+[recover] searching the Cypher Stream for 'creekside_inn'...
+[recover] found creekside_inn.enc (349 bytes)
+[recover] decrypting bundle from the stream...
+[recover] restoring files to creekside_inn... done.
+[recover] creekside_inn's files are back. The Yeti keeps his word.
+/home/relay/relay-app/templates/index.html
+/home/relay/relay-app/templates/vault.html
+/home/relay/relay-app/static/sha256.js
+/home/relay/relay-app/static/style.css
+/home/relay/relay-app/static/game.js
+/home/relay/relay-app/static/img/bandit-yeti.png
+/home/relay/relay-app/static/vault.js
+/home/relay/relay-app/app.py
+

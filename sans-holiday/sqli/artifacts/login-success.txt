@@ -1,0 +1,17 @@
+HTTP/2 302 
+content-type: text/html; charset=utf-8
+location: /
+vary: Cookie
+set-cookie: session=.eJyrVirKTFGyUkozMEpJSbFM0U00MjPWNbE0StNNNDa01E1KMzK1MDSzsDS0sFTSUSpOLS7OzM-LR9ED0gLSAdKApr60OLUIrNiwFgAe-x10.axA--A.YBg5tmTWrIqu_AptDjofRKhsOXc; HttpOnly; Path=/
+x-cloud-trace-context: 466bae47ef3b6ffd3d5ec3cb902123f1;o=1
+date: Wed, 02 Dec 2026 15:53:28 GMT
+server: Google Frontend
+content-length: 189
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000
+
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/">/</a>. If not, click the link.

@@ -1,0 +1,299 @@
+{
+ "round": 0,
+ "id": "707AA5C98B",
+ "rev": 0,
+ "stage": 0,
+ "charge": 6,
+ "history": [],
+ "marks": {},
+ "wrong": 0,
+ "noise": 0,
+ "wait": 0,
+ "route": "undecided",
+ "briefing": "Every dusk, a dead FEDRA officer orders an evacuation over the campus speakers. The infected follow his voice. Twelve survivors are waiting for a Firefly rescue team. Restore the workshop, get both runners out and silence the backup. Every app contains evidence, even without power. Open cases in any order. Scans share six battery cells for the whole run. Failed submissions wake extra amplifiers until Isolation opens. Accepted decisions persist. Your route cannot be undone.",
+ "files": [
+  {
+   "k": 0,
+   "name": "Power",
+   "title": "The five lamps",
+   "note": "\u201cWe took the labels off the six switches. The raiders can have the panel.\u201d \u2014 Dev",
+   "parts": [
+    "A strip is copied before each switch fires. The lamps form a ring. Socket 1 is at the left. The counter after 6 is 0. Switches read left to right. No switch shares a job.",
+    {
+     "head": [
+      "Strip",
+      "Switches",
+      "After"
+     ],
+     "rows": [
+      [
+       "01102",
+       "ACEB",
+       "52525"
+      ],
+      [
+       "44141",
+       "CAD",
+       "30221"
+      ],
+      [
+       "52132",
+       "EA",
+       "56465"
+      ]
+     ]
+    },
+    "Someone pasted the inventory into another file. Find the six jobs. Then splice these three output strips together.",
+    {
+     "head": [
+      "Strip",
+      "Switches"
+     ],
+     "rows": [
+      [
+       "13556",
+       "ABECDF"
+      ],
+      [
+       "52411",
+       "AFDEBC"
+      ],
+      [
+       "61323",
+       "AFEBDC"
+      ]
+     ]
+    },
+    "Loose tape / Dispatch: the 8 check-ins ran from 08:30 to 15:30, hourly. Compare noon by absolute distance. Parity means the check-in number, starting at 1.",
+    "Note on the cutoff dial: a replay reverses the hand BEFORE the hop. Keep that direction until another replay."
+   ],
+   "entry": "15 digits \u00b7 0\u20136",
+   "probe": "Five digits then 1\u20136 switches, e.g. 01234AB",
+   "status": "open"
+  },
+  {
+   "k": 1,
+   "name": "Dispatch",
+   "title": "The missing patrol",
+   "note": "\u201cThey used our old voices. We could only tell by the time on the gate camera.\u201d \u2014 Mira",
+   "parts": [
+    "A\u2013H checked in exactly once. Live callers always tell the truth. Replayed voices get every yes/no question backwards. Three slots were replays. The recorder in Memory lists which slots.",
+    "The speaker is the one answering. For X / earlier / Y read \u201cDid X check in before Y?\u201d Next to = consecutive. Within two includes two.",
+    {
+     "head": [
+      "Voice",
+      "Question",
+      "Reply"
+     ],
+     "rows": [
+      [
+       "F",
+       "B / next to / F",
+       "YES"
+      ],
+      [
+       "G",
+       "D / next to / E",
+       "NO"
+      ],
+      [
+       "H",
+       "A / next to / H",
+       "NO"
+      ],
+      [
+       "D",
+       "H / closer to noon / C",
+       "YES"
+      ],
+      [
+       "A",
+       "A / earlier / B",
+       "YES"
+      ],
+      [
+       "C",
+       "C / next to / D",
+       "NO"
+      ],
+      [
+       "C",
+       "E / closer to noon / C",
+       "NO"
+      ],
+      [
+       "E",
+       "B / closer to noon / F",
+       "YES"
+      ],
+      [
+       "F",
+       "D / earlier / B",
+       "NO"
+      ],
+      [
+       "E",
+       "F / within two / E",
+       "YES"
+      ],
+      [
+       "D",
+       "F / earlier / D",
+       "YES"
+      ],
+      [
+       "A",
+       "C / within two / A",
+       "NO"
+      ],
+      [
+       "H",
+       "G / earlier / B",
+       "NO"
+      ],
+      [
+       "F",
+       "A / within two / H",
+       "NO"
+      ],
+      [
+       "A",
+       "B / within two / D",
+       "YES"
+      ],
+      [
+       "B",
+       "A / within two / F",
+       "YES"
+      ]
+     ]
+    },
+    "Rigging order / Floor plan: both walkers read the old dial and gate. A wall or closed bar only stops that walker. Sharing a cell or trading places kills the link.",
+    "Last shift: the backup starts on the first bead moving forward from East. West starts on the last bead moving backward. At each beat read the next caller in chronological order, looping."
+   ],
+   "entry": "Earliest to latest \u00b7 eight IDs",
+   "probe": "One caller ID \u00b7 A\u2013H",
+   "status": "open"
+  },
+  {
+   "k": 2,
+   "name": "Radio",
+   "title": "Borrowed voices",
+   "note": "\u201cThey stole the patrol recordings. Play a stolen reel backwards to hear what we sent.\u201d",
+   "parts": [
+    "Receiver needs a live panel and the actual check-in order.",
+    "Power panel inventory / one job per switch, order unknown. \u201cNext\u201d points right.",
+    "01   previous lamp",
+    "02   self plus twice next",
+    "03   self plus mirrored partner",
+    "04   self plus previous",
+    "05   next lamp",
+    "06   square self then add one",
+    "Cutoff / hop one more than the corresponding recovered Radio digit."
+   ],
+   "entry": "15 decoded marks \u00b7 0\u20136",
+   "probe": "Pulse number \u00b7 1\u201315",
+   "status": "evidence"
+  },
+  {
+   "k": 3,
+   "name": "Floor plan",
+   "title": "Two runners",
+   "note": "\u201cBoth stairways reach the hall. Pick one. We can\u2019t put the door back once it closes.\u201d",
+   "parts": [
+    "Rows 1 to 6 run south. Columns A to F run east. Both scouts move once per command. Mira follows your compass. Dev wears the rig described in Console.",
+    {
+     "map": [
+      "...##.",
+      "......",
+      "###|*.",
+      "..+.#.",
+      "+.|...",
+      "...*.#"
+     ]
+    },
+    "Mira B1 \u00b7 Dev A6 \u00b7 dial E \u00b7 closed \u00b7 echo N",
+    "On ENTRY by either runner, + toggles all bars and * advances the dial 1 quarter-turns clockwise. Both effects count if both enter a switch. # is a wall, | is a bar. Outside is solid. See the Dispatch note.",
+    {
+     "head": [
+      "Exit",
+      "Mira",
+      "Dev"
+     ],
+     "rows": [
+      [
+       "East",
+       "C2",
+       "A4"
+      ],
+      [
+       "West",
+       "E2",
+       "A1"
+      ]
+     ]
+    },
+    "Finish together on one pair, dial north, bars open. Maximum 32 commands. Committing either route permanently determines your remaining equipment.",
+    "Route stamp: EAST / normal plates, clockwise film, add both pads. WEST / reflected plates, counterclockwise film, subtract the second pad."
+   ],
+   "entry": "Compass stream \u00b7 N E S W",
+   "probe": "Trace a route \u00b7 up to 32 commands",
+   "status": "open"
+  },
+  {
+   "k": 4,
+   "name": "Console",
+   "title": "The relay rack",
+   "note": "\u201cThe chalk dot is the screw. It stays put when the plate turns.\u201d",
+   "parts": [
+    "Rig calibration / Floor plan: Dev copies the current command. Reflect east and west first. Then turn it clockwise by the dial reading (N = zero).",
+    "Rack unpowered. A runner must bring the plates from an exit.",
+    "Isolation work order / Pad values: 0\u20139 are numbers. A is 10, B is 11 and so on. Counters wrap after 35.",
+    "Cutoff / once the line is known, start at the current bead\u2019s socket number on the rack (1\u201336). HOT goes forward one whole hop, COLD goes backward one whole hop. Wrap. Copy that rack letter. The wheel itself stays put."
+   ],
+   "entry": "36 plate letters \u00b7 A\u2013I",
+   "probe": "One rack cell \u00b7 A1\u2013F6",
+   "status": "evidence"
+  },
+  {
+   "k": 5,
+   "name": "Memory",
+   "title": "The spliced film",
+   "note": "\u201cI used the gaps between shots. Even when the witnesses disagreed, the scratches lined up.\u201d",
+   "parts": [
+    "Gate camera / replayed check-ins: 1, 7, 8. These are arrival positions, not caller IDs.",
+    "The film case needs a patrol list and a stairway stamp.",
+    "Cutoff / convert the bead letter you land on into a pad value. Add the beat number starting at zero. Wrap at 25. This picks a line, A = 0 through Y = 24."
+   ],
+   "entry": "15 beads in socket order",
+   "probe": "One bead \u00b7 A\u2013Q except I and O",
+   "status": "evidence"
+  },
+  {
+   "k": 6,
+   "name": "Isolation",
+   "title": "The wrong wires",
+   "note": "\u201cDon\u2019t cut power to the shelter fans. I circled the amplifier lines but the ink ran.\u201d",
+   "parts": [
+    "Restore the intercepted marks, the plate layout and the film. Each incorrect submission before this panel comes online wakes one extra amplifier, up to three.",
+    "Cutoff / a line in the isolated set is HOT. All others are COLD. The backup transmitter will repeat for fifteen beats."
+   ],
+   "entry": "HOT line letters in any order",
+   "probe": "Check one line \u00b7 A\u2013Y",
+   "status": "evidence"
+  },
+  {
+   "k": 7,
+   "name": "Shut down",
+   "title": "The last broadcast",
+   "note": "\u201cI wrote the sequence on the back of six work orders. Don\u2019t let the echo move my hand twice.\u201d \u2014 Mira",
+   "parts": [
+    "There is still current in the speaker lines.",
+    "At the first beat move from the starting bead before reading. Hops count spaces. No reset between beats."
+   ],
+   "entry": "15 rack letters \u00b7 A\u2013I",
+   "probe": "Read a complete beat \u00b7 1\u201315",
+   "status": "evidence"
+  }
+ ]
+}

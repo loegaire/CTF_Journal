@@ -1,0 +1,1 @@
+ZIP collection preserves all catalogue member bytes, including historical, post-blackout, and unverified versions. Resolve catalogue member_name, then independently compare its SHA-256 to member_sha256 before using the manifest_id. Similar names and archive keys do not establish provenance.

@@ -1,0 +1,7 @@
+[recover] searching the Cypher Stream for 'creekside_inn'...
+[recover] found creekside_inn.enc (349 bytes)
+[recover] decrypting bundle from the stream...
+[recover] restoring files to creekside_inn... done.
+[recover] creekside_inn's files are back. The Yeti keeps his word.
+tryhackme-2404
+

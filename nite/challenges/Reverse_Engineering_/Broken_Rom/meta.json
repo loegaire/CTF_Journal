@@ -1,0 +1,16 @@
+{
+  "id": 36,
+  "name": "Broken Rom",
+  "category": "Reverse Engineering",
+  "value": 115,
+  "description": "Someone broke my rom. Thankfully they left behind the tool they used. Can you fix it?<br>\n\nI might give you something good if you succeed<br>\n<ul>\n<li> encflag has a length of 17 bytes.\n<li>flag.sha256 contains the sha256 hash of the flag without any new lines computed as <code>printf '%s' \"$(cat flag.txt)\" | sha256sum</code>\n</ul>\n<br>\n<p style=\"color: #ffcc00;\">Author: kmadscientist</p>\n",
+  "connection_info": null,
+  "files": [
+    "/files/97032838c88ac1e5c08f00602c7fe85b/brokenrom.zip?token=eyJ1c2VyX2lkIjoyMDIwLCJ0ZWFtX2lkIjo1NTYsImZpbGVfaWQiOjIxfQ.axvuXg.3clcA2auI_OhVq_OMLm1Dzm558E"
+  ],
+  "tags": [
+    "Reverse Engineering"
+  ],
+  "hints": [],
+  "solves": 42
+}

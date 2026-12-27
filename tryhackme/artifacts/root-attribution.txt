@@ -1,0 +1,8 @@
+=== callback.conf ===
+# cypher-stream uplink, do not disable, the Yeti checks this hourly
+uplink_host = relay.mt-ransommit.summit
+uplink_port = 9443
+operator    = the_bandit_yeti
+note        = "the town pays the toll or the town stays dark"
+=== root history ===
+exit

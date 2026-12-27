@@ -1,0 +1,42 @@
+/home/thinh/.local/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+vellum pts 21
+vellum jets 21
+glass jets 21
+conic found with 6 pts [0, 1, 4, 13, 15, 18] t=0.08
+conic found with 6 pts [0, 8, 10, 14, 16, 20] t=0.82
+conic found with 6 pts [1, 3, 5, 6, 10, 19] t=1.17
+conic found with 6 pts [2, 3, 11, 12, 15, 20] t=1.87
+conic found with 6 pts [2, 9, 14, 17, 18, 19] t=2.31
+conic found with 6 pts [4, 6, 7, 8, 11, 17] t=2.94
+conic found with 6 pts [5, 7, 9, 12, 13, 16] t=3.32
+conics found 7 in 3.32s
+point conic multiplicities Counter({2: 21}) num pts covered 21
+conjugate pairs [(1, 5), (2, 3), (4, 6)] real conics [0]
+common pts of conjugate pair: {8}
+h rational? True
+f degree 3 coeffs b-only? True
+direction roots [(764532593, 0), (1128899385, 0), (138670209, 0)]
+dirs 3
+qs found 3
+  q= ((1450619659, 0), (949503235, 0)) rational? True
+  q= ((920016987, 0), (523544046, 0)) rational? True
+  q= ((1684401669, 0), (784881036, 0)) rational? True
+Q distinct pts 21
+Q lines (>=6 pts): 7 [6, 6, 6, 6, 6, 6, 6]
+P lines (>=6 pts): 7 [6, 6, 6, 6, 6, 6, 6]
+D found: True mapping: {0: 0, 1: 3, 2: 6, 3: 4, 4: 2, 5: 1, 6: 5}
+R0 maps P to Q: True
+recovered b-jets: 21 mismatches vs truth: 0
+key match: True

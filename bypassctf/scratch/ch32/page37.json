@@ -1,0 +1,1 @@
+{"id":"A37","record":"Quadratic polynomial pair","specification":"S=A+B and T=A*B over F257, both operands degree at most five. Given A constant, return [A,B] coefficient vectors.","observations":{"p":257,"S":[119,240,166,34,160,185],"T":[14,169,184,222,75,47,203,36,225,240,0],"A0":199}}

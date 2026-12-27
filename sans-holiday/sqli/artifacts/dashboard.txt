@@ -1,0 +1,225 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+vary: Cookie
+x-cloud-trace-context: 6e5f440a9960e9a42ac73ef150fb4517
+date: Wed, 02 Dec 2026 15:53:29 GMT
+server: Google Frontend
+content-length: 8197
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Pole Task Tracker - TODO</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script>
+        async function fetchTodos() {
+            const searchInput = document.getElementById('search');
+            const searchQuery = searchInput ? searchInput.value : '';
+            
+            const url = searchQuery ? `/api/todo?search=${encodeURIComponent(searchQuery)}` : '/api/todo';
+            const response = await fetch(url, { method: 'GET' });
+            // The search runs on every keystroke, so a half-typed query often fails; keep the current list.
+            if (!response.ok) return;
+            if (response.headers.get('X-HHC-Completion') === 'true') {
+                document.getElementById('completion-banner').hidden = false;
+            }
+            const todos = await response.json();
+
+            const todoList = document.querySelector('.todo-list');
+            todoList.innerHTML = '';
+
+            todos.forEach(todo => {
+                const todoItem = document.createElement('div');
+                todoItem.className = 'todo-item';
+                todoItem.draggable = true;
+                todoItem.dataset.id = todo.id;
+
+                const deleteButton = document.createElement('button');
+                deleteButton.className = 'delete-todo-button';
+                deleteButton.textContent = 'X';
+                deleteButton.addEventListener('click', () => deleteTodo(todo.id));
+
+                const todoText = document.createElement('p');
+                todoText.textContent = todo.item;
+
+                todoItem.appendChild(deleteButton);
+                todoItem.appendChild(todoText);
+
+                todoList.appendChild(todoItem);
+            });
+        }
+
+        async function addTodo(event) {
+            event.preventDefault();
+
+            const itemInput = document.getElementById('item');
+            const item = itemInput.value;
+
+            const response = await fetch('/api/todo', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ item }),
+            });
+
+            if (response.ok) {
+                itemInput.value = '';
+                fetchTodos();
+            }
+        }
+
+        async function deleteTodo(id) {
+            const response = await fetch('/api/todo', {
+                method: 'DELETE',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ id }),
+            });
+
+            if (response.ok) {
+                fetchTodos();
+            }
+        }
+
+        async function updateTodoOrder(order) {
+            const response = await fetch('/api/todo/reorder', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ order }),
+            });
+
+            if (!response.ok) {
+                console.error('Failed to update order');
+            }
+        }
+
+        function enableDragAndDrop() {
+            const todoList = document.querySelector('.todo-list');
+
+            let draggedItem = null;
+
+            todoList.addEventListener('dragstart', (e) => {
+                if (e.target.classList.contains('todo-item')) {
+                    draggedItem = e.target;
+                    e.target.style.opacity = '0.5';
+                }
+            });
+
+            todoList.addEventListener('dragend', (e) => {
+                if (draggedItem) {
+                    e.target.style.opacity = '';
+                    draggedItem = null;
+                }
+            });
+
+            todoList.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                const target = e.target;
+                if (target && target !== draggedItem && target.classList.contains('todo-item')) {
+                    const bounding = target.getBoundingClientRect();
+                    const offset = e.clientY - bounding.top - bounding.height / 2;
+                    if (offset > 0) {
+                        target.parentNode.insertBefore(draggedItem, target.nextSibling);
+                    } else {
+                        target.parentNode.insertBefore(draggedItem, target);
+                    }
+                }
+            });
+
+            todoList.addEventListener('drop', (e) => {
+                e.preventDefault();
+                if (draggedItem) {
+                    const newOrder = Array.from(todoList.children).map((item) => item.dataset.id);
+                    updateTodoOrder(newOrder);
+                }
+            });
+        }
+
+        function initializeSnowflakes() {
+            const snowflakes = document.querySelectorAll('.snowflake');
+            snowflakes.forEach((snowflake) => {
+                // Random horizontal position (0-100%)
+                const randomX = Math.random() * 100;
+                snowflake.style.left = randomX + '%';
+                
+                // Random size between 75% and 200%
+                const randomSize = 0.75 + Math.random() * 1.25;
+                snowflake.style.fontSize = (1.5 * randomSize) + 'em';
+                
+                // Random animation duration (8s to 15s)
+                const randomDuration = 8 + Math.random() * 7;
+                snowflake.style.animationDuration = randomDuration + 's';
+                
+                // Use negative animation delay to make snowflakes appear at random positions initially
+                // This simulates the animation already being in progress
+                const randomDelay = -Math.random() * randomDuration;
+                snowflake.style.animationDelay = randomDelay + 's';
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            fetchTodos();
+
+            const addTodoForm = document.getElementById('add-todo-form');
+            addTodoForm.addEventListener('submit', addTodo);
+
+            const searchInput = document.getElementById('search');
+            searchInput.addEventListener('input', fetchTodos);
+
+            enableDragAndDrop();
+            initializeSnowflakes();
+        });
+    </script>
+</head>
+<body>
+    <div class="snowflakes" aria-hidden="true">
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+    </div>
+    <div class="top-bar">
+        <div id="completion-banner" class="completion-banner" role="status" hidden>Thanks for retrieving my TODO list items. Your progress has been saved. You can close this window.</div>
+        <div class="logout-button">
+            <form method="POST" action="/reset">
+                <button type="submit" class="reset-button">Reset</button>
+            </form>
+            <form method="POST" action="/logout">
+                <button type="submit">Logout</button>
+            </form>
+        </div>
+    </div>
+    <div class="container">
+        <h1>Welcome to Your North Pole TODO List</h1>
+        <div class="search-container">
+            <label for="search">Search tasks:</label>
+            <input type="text" id="search" name="search" placeholder="Enter search term...">
+        </div>
+        <div class="todo-list"></div>
+        <form id="add-todo-form">
+            <label for="item">Add a new task:</label>
+            <input type="text" id="item" name="item" required>
+            <button type="submit">Add</button>
+        </form>
+    </div>
+</body>
+</html>

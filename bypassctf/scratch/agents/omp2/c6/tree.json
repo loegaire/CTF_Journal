@@ -1,0 +1,4081 @@
+{
+  "sha": "140632e520da365670d549abf719ac46398b00bf",
+  "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/140632e520da365670d549abf719ac46398b00bf",
+  "tree": [
+    {
+      "path": ".dockerignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3db8a9ca6b08345c518f6bc08104197d91523edb",
+      "size": 395,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3db8a9ca6b08345c518f6bc08104197d91523edb"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0dcfd078c30f0a2183ceb125669561bb5ae19805",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/0dcfd078c30f0a2183ceb125669561bb5ae19805"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e4a0c60bbe831af6b2e2776f21631c01bcefd5ee",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/e4a0c60bbe831af6b2e2776f21631c01bcefd5ee"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a60cf59d774776e9cbd56883958c836be4928aa4",
+      "size": 691,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a60cf59d774776e9cbd56883958c836be4928aa4"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbcbbe7d61558adde3cbfd0c7a63a67c27ed6d30",
+      "size": 595,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/bbcbbe7d61558adde3cbfd0c7a63a67c27ed6d30"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9ab58692fa3b898118d9465150cdc154bcca1c99",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/9ab58692fa3b898118d9465150cdc154bcca1c99"
+    },
+    {
+      "path": ".github/workflows/create_release_branch.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9c4e196bc79fbdc4b36ff1b0ff2bdf3c71e31d8",
+      "size": 2476,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e9c4e196bc79fbdc4b36ff1b0ff2bdf3c71e31d8"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8ed40110febe3cf4deae56ecc72353e558daefb",
+      "size": 1418,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e8ed40110febe3cf4deae56ecc72353e558daefb"
+    },
+    {
+      "path": ".github/workflows/tag_release.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68214c92362477aad53c4bb4a762a2dc8f20b934",
+      "size": 1458,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/68214c92362477aad53c4bb4a762a2dc8f20b934"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3984c7604ac5c74b153c6df44f7a2f408340188e",
+      "size": 611,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3984c7604ac5c74b153c6df44f7a2f408340188e"
+    },
+    {
+      "path": "BUILD_CONFIG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6efca2dbbc1731e3c033c53cb26d3589899516a5",
+      "size": 894,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6efca2dbbc1731e3c033c53cb26d3589899516a5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e98631876e1c314f026f51d32f45502f2406fa56",
+      "size": 36056,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e98631876e1c314f026f51d32f45502f2406fa56"
+    },
+    {
+      "path": "DEPRECATED.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53f6f7b536159988e4cfc5295dc77ea5e54d941f",
+      "size": 8104,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/53f6f7b536159988e4cfc5295dc77ea5e54d941f"
+    },
+    {
+      "path": "Dockerfile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fc8eb78c8e58abe9a089c222f330d717d90a7f8",
+      "size": 2000,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6fc8eb78c8e58abe9a089c222f330d717d90a7f8"
+    },
+    {
+      "path": "Dockerfile.base",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35015f233d76e84d1d9f4c45f7a8f94bfa4bde7c",
+      "size": 2044,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/35015f233d76e84d1d9f4c45f7a8f94bfa4bde7c"
+    },
+    {
+      "path": "LICENSE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78ae4c31c7c6f329b4b670cbe44aff6044e3cf38",
+      "size": 31913,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/78ae4c31c7c6f329b4b670cbe44aff6044e3cf38"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50c866a25dda213de62ef52976be77771e1a60f9",
+      "size": 3176,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/50c866a25dda213de62ef52976be77771e1a60f9"
+    },
+    {
+      "path": "ansible-collections",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3f888fd0d730bef29fa41222c90169bd5531542f",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/3f888fd0d730bef29fa41222c90169bd5531542f"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a2edbad4f6f95a69a3b2ece3762addcb324f95e2",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/a2edbad4f6f95a69a3b2ece3762addcb324f95e2"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10d57d4aaa462e9a376df1683739f2d0c5ec76f9",
+      "size": 526,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/10d57d4aaa462e9a376df1683739f2d0c5ec76f9"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/galaxy.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcd79a71c8d8be1d9f663309042437f029758ef7",
+      "size": 878,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/dcd79a71c8d8be1d9f663309042437f029758ef7"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/meta",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cd4c0aa793e785c4814c0a0079bf7b53dae48dd8",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/cd4c0aa793e785c4814c0a0079bf7b53dae48dd8"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/meta/runtime.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "706f669249c75e03725f4317099a590bc9e81205",
+      "size": 247,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/706f669249c75e03725f4317099a590bc9e81205"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/plugins",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c1de42b449f6e40897c48b50e277a23eb3efc681",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/c1de42b449f6e40897c48b50e277a23eb3efc681"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/plugins/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5e1276c9c76beda9b9b760bac56d52941a83fdc",
+      "size": 2941,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c5e1276c9c76beda9b9b760bac56d52941a83fdc"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/plugins/modules",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a16f0a3d153f6226fa08ed0a919817755ec2a8a3",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/a16f0a3d153f6226fa08ed0a919817755ec2a8a3"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/plugins/modules/af_datasource_excel.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98aec74bff7bf2a0c3999287b24978afe4fb6463",
+      "size": 4074,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/98aec74bff7bf2a0c3999287b24978afe4fb6463"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/plugins/modules/af_datasource_import.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecdc5e26edfa1066b242405df00a983cb9b45e27",
+      "size": 39973,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ecdc5e26edfa1066b242405df00a983cb9b45e27"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/plugins/modules/af_datasource_query_mysql.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91566b07da3da081727708519d6e624b902c69f8",
+      "size": 5474,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/91566b07da3da081727708519d6e624b902c69f8"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "47bb78c63234cc12d07d2c7d8587ade964fc587c",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/47bb78c63234cc12d07d2c7d8587ade964fc587c"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5ef619f1cf031078accf711c6c090c1f91f998db",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/5ef619f1cf031078accf711c6c090c1f91f998db"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e72bfddabc15be5718a7cc061ac10e47741d8219",
+      "size": 35148,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e72bfddabc15be5718a7cc061ac10e47741d8219"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed899e60b9f56d404802fc56d31c8df2bbdc4ac5",
+      "size": 937,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ed899e60b9f56d404802fc56d31c8df2bbdc4ac5"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/defaults",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cc7357726e52b9fa108e69ad9d8ad0e73f6a1663",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/cc7357726e52b9fa108e69ad9d8ad0e73f6a1663"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/defaults/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f48e520909deaaaf12838edfe13cdd38dc65d891",
+      "size": 44,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f48e520909deaaaf12838edfe13cdd38dc65d891"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/meta",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b68acb9d2dc7789589db3c008817b54a6fa6c76a",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/b68acb9d2dc7789589db3c008817b54a6fa6c76a"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/meta/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b6d9441a01994f644d9966c61e86d4904412e27",
+      "size": 300,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4b6d9441a01994f644d9966c61e86d4904412e27"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/tasks",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8c89c2eb088af38ea7d1c00a247e3deda158f232",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/8c89c2eb088af38ea7d1c00a247e3deda158f232"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/tasks/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7e511e78da2a9e3213daba2b5b1125877aa9f9f",
+      "size": 282,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a7e511e78da2a9e3213daba2b5b1125877aa9f9f"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bb21ce2b10929377e6b28920ad6d3e0ba60a7f57",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/bb21ce2b10929377e6b28920ad6d3e0ba60a7f57"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/tests/inventory",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d18580b3c364645735235c667c2a546e28c273bb",
+      "size": 9,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d18580b3c364645735235c667c2a546e28c273bb"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/tests/test.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "debe3ee98e0497ecaeb12d91101f100c692256a7",
+      "size": 105,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/debe3ee98e0497ecaeb12d91101f100c692256a7"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/vars",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "11031cd4b1c1db947a269a13542ec762ec4047bc",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/11031cd4b1c1db947a269a13542ec762ec4047bc"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_excel/vars/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51ab746c926232542de19137bcb686e4d457454a",
+      "size": 45,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/51ab746c926232542de19137bcb686e4d457454a"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8b93389fe1fec095ae3c1dc07b3d289d8bba574e",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/8b93389fe1fec095ae3c1dc07b3d289d8bba574e"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e72bfddabc15be5718a7cc061ac10e47741d8219",
+      "size": 35148,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e72bfddabc15be5718a7cc061ac10e47741d8219"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7258d740b6280ea12f3a92dd8d266e310490676e",
+      "size": 1186,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7258d740b6280ea12f3a92dd8d266e310490676e"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/defaults",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b35d9f98a4191cefd0ecbbeca07aaded8cc472c0",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/b35d9f98a4191cefd0ecbbeca07aaded8cc472c0"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/defaults/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23305fbfdf908fdc492bbaf1890464700a0d30a3",
+      "size": 195,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/23305fbfdf908fdc492bbaf1890464700a0d30a3"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/meta",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e054fdb5e06abac011aea46ef10b2ee81997e3ce",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/e054fdb5e06abac011aea46ef10b2ee81997e3ce"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/meta/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b763f772e5ce76aa7def0a9900befc87b1332234",
+      "size": 301,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b763f772e5ce76aa7def0a9900befc87b1332234"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/tasks",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7c57e2ba5b88b5bf1a186efd635ea7bde6e27f4e",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/7c57e2ba5b88b5bf1a186efd635ea7bde6e27f4e"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/tasks/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06bd20d1d23561b4fa6a731151e09615946b832f",
+      "size": 470,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/06bd20d1d23561b4fa6a731151e09615946b832f"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3916f78b944865cc9d240f916aa3aa63a61f73f6",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/3916f78b944865cc9d240f916aa3aa63a61f73f6"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/tests/inventory",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d18580b3c364645735235c667c2a546e28c273bb",
+      "size": 9,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d18580b3c364645735235c667c2a546e28c273bb"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/tests/test.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1733d3867952d3cf5ff885960e8cd5b9f663a65",
+      "size": 106,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e1733d3867952d3cf5ff885960e8cd5b9f663a65"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/vars",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8dfa627c96af190e9e255c3c0200e5ad1992bbd6",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/8dfa627c96af190e9e255c3c0200e5ad1992bbd6"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_import/vars/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52ef68912af277ef7022cc26be2aa70017956733",
+      "size": 40,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/52ef68912af277ef7022cc26be2aa70017956733"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1bd738f066d0cab27575dde2bfe5a47d620c8eb7",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/1bd738f066d0cab27575dde2bfe5a47d620c8eb7"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e72bfddabc15be5718a7cc061ac10e47741d8219",
+      "size": 35148,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e72bfddabc15be5718a7cc061ac10e47741d8219"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72e79015f6c9eb2ccbcbd2ed1386f7765e3e01f7",
+      "size": 1101,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/72e79015f6c9eb2ccbcbd2ed1386f7765e3e01f7"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/defaults",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ea226ec31023bd60420df8f835986df4f4641e31",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/ea226ec31023bd60420df8f835986df4f4641e31"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/defaults/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e60ae5038d694a996e5c2301230c5286cef4f441",
+      "size": 59,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e60ae5038d694a996e5c2301230c5286cef4f441"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/meta",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3cfe2ad0c419d062e7e3056672691d4cd642e85b",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/3cfe2ad0c419d062e7e3056672691d4cd642e85b"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/meta/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b28574d6193d091d82e472e0331b1c3bcea84e5",
+      "size": 305,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7b28574d6193d091d82e472e0331b1c3bcea84e5"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/tasks",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b6261f19978f08b7cda5c26668fe51a01642358d",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/b6261f19978f08b7cda5c26668fe51a01642358d"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/tasks/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e274d0290cce1094fd56c96d752f486763ba4fab",
+      "size": 300,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e274d0290cce1094fd56c96d752f486763ba4fab"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f74843516d6e3bafe0db4b6fd2e0976dd1204f5b",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/f74843516d6e3bafe0db4b6fd2e0976dd1204f5b"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/tests/inventory",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d18580b3c364645735235c667c2a546e28c273bb",
+      "size": 9,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d18580b3c364645735235c667c2a546e28c273bb"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/tests/test.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19dcbc70cf2ea23ee84b1d3f8a285e8ff2053daa",
+      "size": 111,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/19dcbc70cf2ea23ee84b1d3f8a285e8ff2053daa"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/vars",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "11031cd4b1c1db947a269a13542ec762ec4047bc",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/11031cd4b1c1db947a269a13542ec762ec4047bc"
+    },
+    {
+      "path": "ansible-collections/ansibleguy76.ansibleforms/roles/af_datasource_query_mysql/vars/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51ab746c926232542de19137bcb686e4d457454a",
+      "size": 45,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/51ab746c926232542de19137bcb686e4d457454a"
+    },
+    {
+      "path": "app_versions.gradle",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac8e87357b6dc4adca383aa8a5a177df202f617c",
+      "size": 53,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ac8e87357b6dc4adca383aa8a5a177df202f617c"
+    },
+    {
+      "path": "client",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ae0112497a5f543726eb11d782aaacae21368da0",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/ae0112497a5f543726eb11d782aaacae21368da0"
+    },
+    {
+      "path": "client/.editorconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7053c49a045c91bd8b3015c1cf3d1f6da21660d8",
+      "size": 121,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7053c49a045c91bd8b3015c1cf3d1f6da21660d8"
+    },
+    {
+      "path": "client/.eslintrc-auto-import.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9018fc6008eb740cc4611cc8117a74303c9381e2",
+      "size": 2028,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9018fc6008eb740cc4611cc8117a74303c9381e2"
+    },
+    {
+      "path": "client/.eslintrc.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e7e1b14351c760b2deb78c0bc974def265e44e7",
+      "size": 142,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6e7e1b14351c760b2deb78c0bc974def265e44e7"
+    },
+    {
+      "path": "client/.prettierrc.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f24db344e9d600fb8583b7f2ef0dcfa23b8c54a0",
+      "size": 31,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f24db344e9d600fb8583b7f2ef0dcfa23b8c54a0"
+    },
+    {
+      "path": "client/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef3c8ed74a2c59523480c204ce8692f13a36616d",
+      "size": 484,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ef3c8ed74a2c59523480c204ce8692f13a36616d"
+    },
+    {
+      "path": "client/jsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73b5967a2a22b36a1c81ad435c01cc77efa84ab9",
+      "size": 267,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/73b5967a2a22b36a1c81ad435c01cc77efa84ab9"
+    },
+    {
+      "path": "client/package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c9c77d62485a9aa1222c22902967d17c4f4a438",
+      "size": 182209,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/0c9c77d62485a9aa1222c22902967d17c4f4a438"
+    },
+    {
+      "path": "client/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9e2850ba25e49468e6ac8d9272292da47fac1da",
+      "size": 1724,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b9e2850ba25e49468e6ac8d9272292da47fac1da"
+    },
+    {
+      "path": "client/public",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b4320e08269ca693ad08ec331103d715b042f203",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/b4320e08269ca693ad08ec331103d715b042f203"
+    },
+    {
+      "path": "client/public/css",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7f599167fdac30c12ac4fcb5e1bf2082f2fed680",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/7f599167fdac30c12ac4fcb5e1bf2082f2fed680"
+    },
+    {
+      "path": "client/public/css/themes.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aff2339f1c5f2fbd3b97fd9232c42e78e43f5608",
+      "size": 16549,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/aff2339f1c5f2fbd3b97fd9232c42e78e43f5608"
+    },
+    {
+      "path": "client/public/favicon.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a38ad977296c416ee72bbdcf26f614bc62f23615",
+      "size": 2228,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a38ad977296c416ee72bbdcf26f614bc62f23615"
+    },
+    {
+      "path": "client/public/html",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1c34a2221b727fdf7f2ecab17cb17bcd5f790669",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/1c34a2221b727fdf7f2ecab17cb17bcd5f790669"
+    },
+    {
+      "path": "client/public/html/disclaimer.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a071a8027b74f7311e07b25eb4fc415c74a2b33",
+      "size": 703,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7a071a8027b74f7311e07b25eb4fc415c74a2b33"
+    },
+    {
+      "path": "client/public/img",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a1ed2eb3a0886f341f948b6731b7b6c3809d9560",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/a1ed2eb3a0886f341f948b6731b7b6c3809d9560"
+    },
+    {
+      "path": "client/public/img/login_background_color.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b6df39d70780dbae3d8af96c9c4fc550cfcacdb",
+      "size": 101221,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4b6df39d70780dbae3d8af96c9c4fc550cfcacdb"
+    },
+    {
+      "path": "client/public/img/login_background_dark.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b6df39d70780dbae3d8af96c9c4fc550cfcacdb",
+      "size": 101221,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4b6df39d70780dbae3d8af96c9c4fc550cfcacdb"
+    },
+    {
+      "path": "client/public/img/login_background_light.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f28202347e983ccbc717b4283d4e0cb53e59866",
+      "size": 118976,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3f28202347e983ccbc717b4283d4e0cb53e59866"
+    },
+    {
+      "path": "client/public/img/logo_color.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03c461742e70a19143fd9074bd0d43944691f7c2",
+      "size": 10417,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/03c461742e70a19143fd9074bd0d43944691f7c2"
+    },
+    {
+      "path": "client/public/img/logo_dark.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03c461742e70a19143fd9074bd0d43944691f7c2",
+      "size": 10417,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/03c461742e70a19143fd9074bd0d43944691f7c2"
+    },
+    {
+      "path": "client/public/img/logo_light.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f898fb7ff7fe191e52ca0ee7a94b3ba47030b4af",
+      "size": 10417,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f898fb7ff7fe191e52ca0ee7a94b3ba47030b4af"
+    },
+    {
+      "path": "client/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f4efb7488ea2a696aae7833c7b51f5666fba98b7",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/f4efb7488ea2a696aae7833c7b51f5666fba98b7"
+    },
+    {
+      "path": "client/src/App.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cc93a06efc9114f436268f27cd3e5d4e0d6f3c8",
+      "size": 5340,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3cc93a06efc9114f436268f27cd3e5d4e0d6f3c8"
+    },
+    {
+      "path": "client/src/assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0b8931a1f85db467876aa1aecc59eee578d71719",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/0b8931a1f85db467876aa1aecc59eee578d71719"
+    },
+    {
+      "path": "client/src/assets/icons",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a4456ce18a7a28a4ad653b5546d8b7cadb6ebe08",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/a4456ce18a7a28a4ad653b5546d8b7cadb6ebe08"
+    },
+    {
+      "path": "client/src/assets/icons/ansibleforms.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e356276179a351c9a4b05f6ee58912bb8b9b17f2",
+      "size": 2513,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e356276179a351c9a4b05f6ee58912bb8b9b17f2"
+    },
+    {
+      "path": "client/src/assets/icons/azure.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c8c9396ad5873de68cb7370fc564971721ccf65",
+      "size": 621,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9c8c9396ad5873de68cb7370fc564971721ccf65"
+    },
+    {
+      "path": "client/src/assets/icons/openid.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06c237cb80926382540a2a13eb91ded1e9b665ea",
+      "size": 466,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/06c237cb80926382540a2a13eb91ded1e9b665ea"
+    },
+    {
+      "path": "client/src/components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "99e701fad9e068e8dde1d926064a218d2dc37766",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/99e701fad9e068e8dde1d926064a218d2dc37766"
+    },
+    {
+      "path": "client/src/components/AceEditor.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1551e17189cc3b947cb11904487133ed2f9e8e76",
+      "size": 3446,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1551e17189cc3b947cb11904487133ed2f9e8e76"
+    },
+    {
+      "path": "client/src/components/App404.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4e9a7104e2b2ad192e185214d8b04647bbb3c33",
+      "size": 1492,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e4e9a7104e2b2ad192e185214d8b04647bbb3c33"
+    },
+    {
+      "path": "client/src/components/AppAdminMulti.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9be8dcdd1f67a2e6c2b4d69921c6abfa0ef8ff2e",
+      "size": 26891,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9be8dcdd1f67a2e6c2b4d69921c6abfa0ef8ff2e"
+    },
+    {
+      "path": "client/src/components/AppAdminSingle.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4fb32365068807bf215afab977edb4fcbfc7c5b",
+      "size": 7915,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d4fb32365068807bf215afab977edb4fcbfc7c5b"
+    },
+    {
+      "path": "client/src/components/AppAnsibleOutput.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4dacc0272df40687f8a1d2e74acf85bc34f056a",
+      "size": 5384,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b4dacc0272df40687f8a1d2e74acf85bc34f056a"
+    },
+    {
+      "path": "client/src/components/AppForm.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "835742c236014e8a04625b3bf471442d7b970316",
+      "size": 128405,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/835742c236014e8a04625b3bf471442d7b970316"
+    },
+    {
+      "path": "client/src/components/AppListField.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bb0e87b89ad797c9b134b44e1f6a55920e6c63a",
+      "size": 17564,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8bb0e87b89ad797c9b134b44e1f6a55920e6c63a"
+    },
+    {
+      "path": "client/src/components/AppMenuItem.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3e211b719ca50873f396f7f740e7129945850c8",
+      "size": 4868,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c3e211b719ca50873f396f7f740e7129945850c8"
+    },
+    {
+      "path": "client/src/components/AppNav.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7878a9afd4286e0496651ee0c3641dc92491075",
+      "size": 10569,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d7878a9afd4286e0496651ee0c3641dc92491075"
+    },
+    {
+      "path": "client/src/components/AppSettings.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "984485c5198bad533b632060e2c7ad5c890c3109",
+      "size": 1579,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/984485c5198bad533b632060e2c7ad5c890c3109"
+    },
+    {
+      "path": "client/src/components/AppSidebar.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21573852cfd2b105247848ea81b22200e447c059",
+      "size": 1823,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/21573852cfd2b105247848ea81b22200e447c059"
+    },
+    {
+      "path": "client/src/components/AppTableField.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcad22929438f3e40cc1c92dc3237818484f6a1c",
+      "size": 26222,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/dcad22929438f3e40cc1c92dc3237818484f6a1c"
+    },
+    {
+      "path": "client/src/components/BsAdminTable.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67d3970c3a4cfe4b74e3f4fc75f041ccda490740",
+      "size": 9139,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/67d3970c3a4cfe4b74e3f4fc75f041ccda490740"
+    },
+    {
+      "path": "client/src/components/BsButton.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a10a619c1a95c35dde8a63774ddc0d080084c35",
+      "size": 2828,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/0a10a619c1a95c35dde8a63774ddc0d080084c35"
+    },
+    {
+      "path": "client/src/components/BsCheckbox.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35c584da29e5b549757cd79ff4c60ac55ce72105",
+      "size": 2910,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/35c584da29e5b549757cd79ff4c60ac55ce72105"
+    },
+    {
+      "path": "client/src/components/BsDateTime.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd24d74b031614e2dbc60e6928b558795477e75a",
+      "size": 19244,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/dd24d74b031614e2dbc60e6928b558795477e75a"
+    },
+    {
+      "path": "client/src/components/BsDivider.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87ac7eeeda915ead536cae054d0b0164707dc7a6",
+      "size": 3326,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/87ac7eeeda915ead536cae054d0b0164707dc7a6"
+    },
+    {
+      "path": "client/src/components/BsDropdownButton.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "241eca65599fdde5e08e28fd2c5162ddd7cb7222",
+      "size": 4343,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/241eca65599fdde5e08e28fd2c5162ddd7cb7222"
+    },
+    {
+      "path": "client/src/components/BsInput.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dde7185d0cdc6896f91094b98a53d614f8445bb2",
+      "size": 15035,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/dde7185d0cdc6896f91094b98a53d614f8445bb2"
+    },
+    {
+      "path": "client/src/components/BsInputCheckboxRaw.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6b8493d4d34f15898a381c804ca03c75d410178",
+      "size": 2046,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b6b8493d4d34f15898a381c804ca03c75d410178"
+    },
+    {
+      "path": "client/src/components/BsInputFileRaw.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d51722e0f988e5ce700204adffd39f36a9b191d5",
+      "size": 3055,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d51722e0f988e5ce700204adffd39f36a9b191d5"
+    },
+    {
+      "path": "client/src/components/BsInputForForm.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a1caa34260ac28d94805a8aed600965447355cf",
+      "size": 7956,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/5a1caa34260ac28d94805a8aed600965447355cf"
+    },
+    {
+      "path": "client/src/components/BsInputRadiobuttonRaw.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "421e1b3ba81686c4fd41e738f0c5f9652e198279",
+      "size": 2291,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/421e1b3ba81686c4fd41e738f0c5f9652e198279"
+    },
+    {
+      "path": "client/src/components/BsInputRaw.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40116a9e9b2a10a46beb9731b2e139977a7c0c71",
+      "size": 2680,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/40116a9e9b2a10a46beb9731b2e139977a7c0c71"
+    },
+    {
+      "path": "client/src/components/BsInputSelectAdvanced.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be088b4d68fad563a7a2992d8d043032fd8095df",
+      "size": 19042,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/be088b4d68fad563a7a2992d8d043032fd8095df"
+    },
+    {
+      "path": "client/src/components/BsInputSelectAdvanced2.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afb8d802b81f6257088149b4a9b34fc26aa8f2d0",
+      "size": 10425,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/afb8d802b81f6257088149b4a9b34fc26aa8f2d0"
+    },
+    {
+      "path": "client/src/components/BsInputSelectAdvancedTable.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2981e29183d368c6686d3880a5234907c8b4d5e0",
+      "size": 16837,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2981e29183d368c6686d3880a5234907c8b4d5e0"
+    },
+    {
+      "path": "client/src/components/BsInputSelectAdvancedTable2.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee1e2161a9a3beb6d72910dfd93a005ff3c08b55",
+      "size": 9959,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ee1e2161a9a3beb6d72910dfd93a005ff3c08b55"
+    },
+    {
+      "path": "client/src/components/BsInputSelectRaw.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4451f5407512d99e8fe5f3ce2e41f85b450f386e",
+      "size": 2666,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4451f5407512d99e8fe5f3ce2e41f85b450f386e"
+    },
+    {
+      "path": "client/src/components/BsInputTextAreaRaw.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "916242308bce9d1f1f5c530a667b2b9c99fdf76d",
+      "size": 1086,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/916242308bce9d1f1f5c530a667b2b9c99fdf76d"
+    },
+    {
+      "path": "client/src/components/BsLog.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0af4e6879db2977343f3a9d25300b352586940a",
+      "size": 794,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f0af4e6879db2977343f3a9d25300b352586940a"
+    },
+    {
+      "path": "client/src/components/BsModal.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1d098fb2cfd4332661afdf04ae3e0bc413ca284",
+      "size": 1959,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a1d098fb2cfd4332661afdf04ae3e0bc413ca284"
+    },
+    {
+      "path": "client/src/components/BsNavBar.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1656b833f15705e1195c6a801cc54edc25507959",
+      "size": 1959,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1656b833f15705e1195c6a801cc54edc25507959"
+    },
+    {
+      "path": "client/src/components/BsNavDivider.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c3d1361ac50d2d4078fc64764ceddbb1322b161",
+      "size": 580,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1c3d1361ac50d2d4078fc64764ceddbb1322b161"
+    },
+    {
+      "path": "client/src/components/BsNavItem.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4f837baefbb5aec695752e17c0d9ce4ccd5af68",
+      "size": 1064,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f4f837baefbb5aec695752e17c0d9ce4ccd5af68"
+    },
+    {
+      "path": "client/src/components/BsNavLink.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fd25e41166b94b11669a2564290cfdba21455eb",
+      "size": 1371,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9fd25e41166b94b11669a2564290cfdba21455eb"
+    },
+    {
+      "path": "client/src/components/BsNavMenu.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6e50ff6c698f32e97aa78741c845e1464848bd2",
+      "size": 2285,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a6e50ff6c698f32e97aa78741c845e1464848bd2"
+    },
+    {
+      "path": "client/src/components/BsOffCanvas.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a61f37bf70f3bb8015045e95441ac104b2da6ab1",
+      "size": 2646,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a61f37bf70f3bb8015045e95441ac104b2da6ab1"
+    },
+    {
+      "path": "client/src/components/BsPagination.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "319d05bceb32bf25ed56b54c84fcaece4a4875dd",
+      "size": 5788,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/319d05bceb32bf25ed56b54c84fcaece4a4875dd"
+    },
+    {
+      "path": "client/src/components/BsRadiobutton.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d58d3a1ec661e51fcfd5b7b815e354073039600a",
+      "size": 2989,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d58d3a1ec661e51fcfd5b7b815e354073039600a"
+    },
+    {
+      "path": "client/src/components/BsSidebar.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4b432f0e5124e6f8bed65a9b271292b635a6291",
+      "size": 2221,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b4b432f0e5124e6f8bed65a9b271292b635a6291"
+    },
+    {
+      "path": "client/src/components/BsSshKey.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9130392d251620bcc06c9f96b0c20799041d1336",
+      "size": 1727,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9130392d251620bcc06c9f96b0c20799041d1336"
+    },
+    {
+      "path": "client/src/components/BsTab.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e37b5e7c7a4047ff2eb19cbadf3154d520a31d87",
+      "size": 2878,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e37b5e7c7a4047ff2eb19cbadf3154d520a31d87"
+    },
+    {
+      "path": "client/src/components/BsTabs.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b826a1cc15bb61f2f1af021637af4dc4bfea9afa",
+      "size": 4326,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b826a1cc15bb61f2f1af021637af4dc4bfea9afa"
+    },
+    {
+      "path": "client/src/components/BsThemeSwitcher.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d177758c1cd88a8a15ba7a3f66dc923b42cdf53c",
+      "size": 2112,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d177758c1cd88a8a15ba7a3f66dc923b42cdf53c"
+    },
+    {
+      "path": "client/src/components/BsYamlEditor.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8aec936205ddfd45c24a17369568acef492dd77",
+      "size": 6293,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d8aec936205ddfd45c24a17369568acef492dd77"
+    },
+    {
+      "path": "client/src/components/FaIcon.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dc84a2f8f074433bcbe0c9032d217bd86f7c07f",
+      "size": 5135,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/5dc84a2f8f074433bcbe0c9032d217bd86f7c07f"
+    },
+    {
+      "path": "client/src/components/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1dc92f5e1fbc7f055a256fcf4e0822b076cf843",
+      "size": 903,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d1dc92f5e1fbc7f055a256fcf4e0822b076cf843"
+    },
+    {
+      "path": "client/src/config",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9f3766a0b1c43f950779f5457a9fad94115d2bcc",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/9f3766a0b1c43f950779f5457a9fad94115d2bcc"
+    },
+    {
+      "path": "client/src/config/settings.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "360e2cd55f0dd352016f1613232e5f3e45ba090f",
+      "size": 24369,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/360e2cd55f0dd352016f1613232e5f3e45ba090f"
+    },
+    {
+      "path": "client/src/directives",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "21a81535e6d08f6827b7910079ea064deb179938",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/21a81535e6d08f6827b7910079ea064deb179938"
+    },
+    {
+      "path": "client/src/directives/clickOutside.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60efecc7205dfac4f45ef6ed1fc13f0fed4d85d5",
+      "size": 661,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/60efecc7205dfac4f45ef6ed1fc13f0fed4d85d5"
+    },
+    {
+      "path": "client/src/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cc6a86ed403772109b89256123479e2c6a4d3dba",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/cc6a86ed403772109b89256123479e2c6a4d3dba"
+    },
+    {
+      "path": "client/src/lib/AnsiParse.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bd8e9555227ede8f2953885978529163d27294c",
+      "size": 5226,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6bd8e9555227ede8f2953885978529163d27294c"
+    },
+    {
+      "path": "client/src/lib/Backup.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a97601c7bd7f21da2cc26b05ce77e7b2b30f2c8",
+      "size": 1393,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8a97601c7bd7f21da2cc26b05ce77e7b2b30f2c8"
+    },
+    {
+      "path": "client/src/lib/Form.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fb1fb2a599f4f11905ced11817e1a81242ade67",
+      "size": 3163,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9fb1fb2a599f4f11905ced11817e1a81242ade67"
+    },
+    {
+      "path": "client/src/lib/Helpers.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55d5e54cb3bb6a132fb0ec6c926b8129ea573e65",
+      "size": 22421,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/55d5e54cb3bb6a132fb0ec6c926b8129ea573e65"
+    },
+    {
+      "path": "client/src/lib/Highlight.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ce5f83cc6c5901994e8c1bd9aac0a63cbfa5326",
+      "size": 434,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2ce5f83cc6c5901994e8c1bd9aac0a63cbfa5326"
+    },
+    {
+      "path": "client/src/lib/Lock.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "512144f27557e25cd2bba80b76d05464bb877fad",
+      "size": 1385,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/512144f27557e25cd2bba80b76d05464bb877fad"
+    },
+    {
+      "path": "client/src/lib/Navigate.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcee74197e12efc6aca6d5f7a9769cce12b4eb37",
+      "size": 2686,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/bcee74197e12efc6aca6d5f7a9769cce12b4eb37"
+    },
+    {
+      "path": "client/src/lib/Profile.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1cf1905f855265f37a384e8650c203e2a5719bc",
+      "size": 399,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f1cf1905f855265f37a384e8650c203e2a5719bc"
+    },
+    {
+      "path": "client/src/lib/State.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85d1fffadd376247654e41d440e6e07560bf2c7b",
+      "size": 3017,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/85d1fffadd376247654e41d440e6e07560bf2c7b"
+    },
+    {
+      "path": "client/src/lib/Theme.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "305548c277def2031cd2a6b5e240658a56431f36",
+      "size": 932,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/305548c277def2031cd2a6b5e240658a56431f36"
+    },
+    {
+      "path": "client/src/lib/TokenStorage.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d11b7b5d8c9890aae064a50a8fb99a39f8e185d",
+      "size": 2169,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3d11b7b5d8c9890aae064a50a8fb99a39f8e185d"
+    },
+    {
+      "path": "client/src/main.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9665c4de5d902d7451b3333fb6b39fec8bb7e531",
+      "size": 300,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9665c4de5d902d7451b3333fb6b39fec8bb7e531"
+    },
+    {
+      "path": "client/src/pages",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7b1dc08f4828d271cf937b88cf51cf9d970930b8",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/7b1dc08f4828d271cf937b88cf51cf9d970930b8"
+    },
+    {
+      "path": "client/src/pages/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "341536c2ff48b94296a204b0efa81283bab94e7a",
+      "size": 248,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/341536c2ff48b94296a204b0efa81283bab94e7a"
+    },
+    {
+      "path": "client/src/pages/admin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b6106065c351197a5313bd661e5973bc989a282f",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/b6106065c351197a5313bd661e5973bc989a282f"
+    },
+    {
+      "path": "client/src/pages/admin/aap.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c64f3914d532103b4cc9f4a11fa4dac8196945c",
+      "size": 1467,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8c64f3914d532103b4cc9f4a11fa4dac8196945c"
+    },
+    {
+      "path": "client/src/pages/admin/backups.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af7115e628b824769a75116b72344a6fd9d47bf0",
+      "size": 6421,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/af7115e628b824769a75116b72344a6fd9d47bf0"
+    },
+    {
+      "path": "client/src/pages/admin/credentials.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b786c03825125c9afb8fcf84e82ced81ac15ad28",
+      "size": 1399,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b786c03825125c9afb8fcf84e82ced81ac15ad28"
+    },
+    {
+      "path": "client/src/pages/admin/dataSchemas.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4180c5e1264e26c1f1f25ebbd19e933d9f8230ec",
+      "size": 1561,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4180c5e1264e26c1f1f25ebbd19e933d9f8230ec"
+    },
+    {
+      "path": "client/src/pages/admin/datasources.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ca1be0ece56833e83fcfa0429a4592c5febcdfb",
+      "size": 1559,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9ca1be0ece56833e83fcfa0429a4592c5febcdfb"
+    },
+    {
+      "path": "client/src/pages/admin/groups.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2823b6ed746e5b96940ae0cbae06d24bbc811674",
+      "size": 594,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2823b6ed746e5b96940ae0cbae06d24bbc811674"
+    },
+    {
+      "path": "client/src/pages/admin/knownHosts.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fdaa1f398967f8da8287337c63c5a71bf54cd0b",
+      "size": 1008,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4fdaa1f398967f8da8287337c63c5a71bf54cd0b"
+    },
+    {
+      "path": "client/src/pages/admin/ldap.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9abb9333b3b5917e8ac6d94458034d1ae341b425",
+      "size": 3502,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9abb9333b3b5917e8ac6d94458034d1ae341b425"
+    },
+    {
+      "path": "client/src/pages/admin/mailSettings.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c764fa8a2a5931df68c03388cb2bf0db9d1d3791",
+      "size": 1934,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c764fa8a2a5931df68c03388cb2bf0db9d1d3791"
+    },
+    {
+      "path": "client/src/pages/admin/oauth2.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdcc82cae3152542fbc111a54bd5f78771b078da",
+      "size": 4165,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/cdcc82cae3152542fbc111a54bd5f78771b078da"
+    },
+    {
+      "path": "client/src/pages/admin/repositories.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "259e54c9b6bcfa2331fcc57e67dd50b990cc65b2",
+      "size": 1885,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/259e54c9b6bcfa2331fcc57e67dd50b990cc65b2"
+    },
+    {
+      "path": "client/src/pages/admin/schedules.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a15fc6107ccec186b7e3567274bce24138805fc7",
+      "size": 1546,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a15fc6107ccec186b7e3567274bce24138805fc7"
+    },
+    {
+      "path": "client/src/pages/admin/settings.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0640b9980e8a82772e6a57a5c703620b640b738a",
+      "size": 3541,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/0640b9980e8a82772e6a57a5c703620b640b738a"
+    },
+    {
+      "path": "client/src/pages/admin/ssh.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1186c1b8a69d6ee69291af1648e924afe7d3abd4",
+      "size": 576,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1186c1b8a69d6ee69291af1648e924afe7d3abd4"
+    },
+    {
+      "path": "client/src/pages/admin/stored-jobs.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e31a1e175a8e5b8a18a386111a6719540357f4c3",
+      "size": 3757,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e31a1e175a8e5b8a18a386111a6719540357f4c3"
+    },
+    {
+      "path": "client/src/pages/admin/users.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b17b9e67265210fac97a10cdc76f328c18ed48a4",
+      "size": 512,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b17b9e67265210fac97a10cdc76f328c18ed48a4"
+    },
+    {
+      "path": "client/src/pages/api-docs.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd536b51bf99f6c73ce3f842ed06def7951d51f3",
+      "size": 2099,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/fd536b51bf99f6c73ce3f842ed06def7951d51f3"
+    },
+    {
+      "path": "client/src/pages/change-password.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "693175e7228a8328c3d700e7567cd6a8d1330d6e",
+      "size": 6947,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/693175e7228a8328c3d700e7567cd6a8d1330d6e"
+    },
+    {
+      "path": "client/src/pages/designer.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f9bde8266630b53b34675249c9bf2b67cbe0633",
+      "size": 21938,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7f9bde8266630b53b34675249c9bf2b67cbe0633"
+    },
+    {
+      "path": "client/src/pages/error.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5f918659fc81f3ecec19f6573cd278cbf53d417",
+      "size": 2210,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c5f918659fc81f3ecec19f6573cd278cbf53d417"
+    },
+    {
+      "path": "client/src/pages/form.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0819dada9857f3ac97419e23bdaf832b2b0f89ce",
+      "size": 47224,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/0819dada9857f3ac97419e23bdaf832b2b0f89ce"
+    },
+    {
+      "path": "client/src/pages/index.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46007a82ab8f5f629097c902d073c776bc79807a",
+      "size": 12066,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/46007a82ab8f5f629097c902d073c776bc79807a"
+    },
+    {
+      "path": "client/src/pages/jobs.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98529e88e1d63a046a48ecac12593952362662f1",
+      "size": 33659,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/98529e88e1d63a046a48ecac12593952362662f1"
+    },
+    {
+      "path": "client/src/pages/login.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ad3b67c90a2f288d3a97029eecddf6f4efa6eb0",
+      "size": 8023,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9ad3b67c90a2f288d3a97029eecddf6f4efa6eb0"
+    },
+    {
+      "path": "client/src/pages/logout.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cca203d76f3ab79f03ce349a8b1bbd0842a9f30",
+      "size": 2336,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6cca203d76f3ab79f03ce349a8b1bbd0842a9f30"
+    },
+    {
+      "path": "client/src/pages/logs.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38a55524550a3b123a99abdf03f6c30b880d510f",
+      "size": 3734,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/38a55524550a3b123a99abdf03f6c30b880d510f"
+    },
+    {
+      "path": "client/src/pages/schema.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be78f67be597d300faeb979b2185788b4d099437",
+      "size": 4692,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/be78f67be597d300faeb979b2185788b4d099437"
+    },
+    {
+      "path": "client/src/pages/unknown.vue",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ac3f9f94aab4fe07f8f99818c58688c36732aeb",
+      "size": 177,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1ac3f9f94aab4fe07f8f99818c58688c36732aeb"
+    },
+    {
+      "path": "client/src/plugins",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e61a91331b1d41167f74ec8b866c8d4925b2c0d1",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/e61a91331b1d41167f74ec8b866c8d4925b2c0d1"
+    },
+    {
+      "path": "client/src/plugins/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62201c7cfc06ac25dbef5fa4f844f5ca71a82b91",
+      "size": 153,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/62201c7cfc06ac25dbef5fa4f844f5ca71a82b91"
+    },
+    {
+      "path": "client/src/plugins/icons.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a03b22b9502b72c96018277371bb0b75e82355e",
+      "size": 5892,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3a03b22b9502b72c96018277371bb0b75e82355e"
+    },
+    {
+      "path": "client/src/plugins/index.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "699406e8e5123d3a7e1b7c2b9d53cf44cdf22a91",
+      "size": 1915,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/699406e8e5123d3a7e1b7c2b9d53cf44cdf22a91"
+    },
+    {
+      "path": "client/src/router",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "26773788a1abe6d3f36570f7aec5042b8e3f1b7f",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/26773788a1abe6d3f36570f7aec5042b8e3f1b7f"
+    },
+    {
+      "path": "client/src/router/index.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58cfa8d12384fb992f061bf043b251b6c4506701",
+      "size": 5273,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/58cfa8d12384fb992f061bf043b251b6c4506701"
+    },
+    {
+      "path": "client/src/stores",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf763eaf5f6ace4b8f0b5b2af312bfb9fa137150",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/cf763eaf5f6ace4b8f0b5b2af312bfb9fa137150"
+    },
+    {
+      "path": "client/src/stores/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54f8e03b6952672a3bec161daef6570e0ffeb61f",
+      "size": 198,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/54f8e03b6952672a3bec161daef6570e0ffeb61f"
+    },
+    {
+      "path": "client/src/stores/app.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8660160c0b1625b761502ad5b820942359fcb836",
+      "size": 691,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8660160c0b1625b761502ad5b820942359fcb836"
+    },
+    {
+      "path": "client/src/stores/index.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "153625250dfe9dcc5e617279d735f109443b5556",
+      "size": 79,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/153625250dfe9dcc5e617279d735f109443b5556"
+    },
+    {
+      "path": "client/src/styles",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "01c1fd7aa2bab03fa9d2ee9f53deca120b96f1e6",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/01c1fd7aa2bab03fa9d2ee9f53deca120b96f1e6"
+    },
+    {
+      "path": "client/src/styles/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea861794d628ad93067341255f49adbf43a41cab",
+      "size": 75,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ea861794d628ad93067341255f49adbf43a41cab"
+    },
+    {
+      "path": "client/src/styles/_sonner.scss",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23f781134196f8905d186e7c4166bfe4e979a766",
+      "size": 3452,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/23f781134196f8905d186e7c4166bfe4e979a766"
+    },
+    {
+      "path": "client/src/styles/ace-editor.scss",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2830bb76d9d8d8ce4d6ed6af1ecc097da30009de",
+      "size": 171,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2830bb76d9d8d8ce4d6ed6af1ecc097da30009de"
+    },
+    {
+      "path": "client/src/styles/bootstrap-override.scss",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1dd280b1232a96fec434b5fc10eed0253b1133d3",
+      "size": 2747,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1dd280b1232a96fec434b5fc10eed0253b1133d3"
+    },
+    {
+      "path": "client/src/styles/highlight.scss",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b04f8f9564521263f96569bec3151a12c34ad4cf",
+      "size": 1310,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b04f8f9564521263f96569bec3151a12c34ad4cf"
+    },
+    {
+      "path": "client/src/styles/inputGroup.scss",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f3b6b310643e57b083c740028b0f6e0fbb3af54",
+      "size": 286,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/0f3b6b310643e57b083c740028b0f6e0fbb3af54"
+    },
+    {
+      "path": "client/src/styles/popper.scss",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3627c56af471e8340d77c4ee6770944db7d3b81b",
+      "size": 367,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3627c56af471e8340d77c4ee6770944db7d3b81b"
+    },
+    {
+      "path": "client/src/styles/settings.scss",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "faaae6b88e19e8633a66c56548e7e98b2ab993c7",
+      "size": 549,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/faaae6b88e19e8633a66c56548e7e98b2ab993c7"
+    },
+    {
+      "path": "client/src/styles/textColors.scss",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fe7e680457ab8d8e5834e6849c72977f8497b6d",
+      "size": 14550,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3fe7e680457ab8d8e5834e6849c72977f8497b6d"
+    },
+    {
+      "path": "client/src/styles/variables.scss",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d784d230b8ce0bc1531f95d40a8bc2eb3f4b31d4",
+      "size": 643,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d784d230b8ce0bc1531f95d40a8bc2eb3f4b31d4"
+    },
+    {
+      "path": "client/vite.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72e94b0dc978e52c9473a2f990305c677f4166cd",
+      "size": 1840,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/72e94b0dc978e52c9473a2f990305c677f4166cd"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1c3e6f4edbc47298064b8a2f81e2129bb073d807",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/1c3e6f4edbc47298064b8a2f81e2129bb073d807"
+    },
+    {
+      "path": "docs/404.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5843917ecc980666b568392f9a631a7c27b555b",
+      "size": 1295,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f5843917ecc980666b568392f9a631a7c27b555b"
+    },
+    {
+      "path": "docs/CNAME",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35f788951265ed9bf3bebd917d1940f133aedb14",
+      "size": 17,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/35f788951265ed9bf3bebd917d1940f133aedb14"
+    },
+    {
+      "path": "docs/Gemfile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0b1da42196a9a298daa4a7fc26d07c01af4f823",
+      "size": 721,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c0b1da42196a9a298daa4a7fc26d07c01af4f823"
+    },
+    {
+      "path": "docs/Gemfile.lock",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e34f99ce4ac14b786fb99246ec869fb0c0313231",
+      "size": 7700,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e34f99ce4ac14b786fb99246ec869fb0c0313231"
+    },
+    {
+      "path": "docs/_config.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcd2cd22e46e7e94b3382c3fd4529b4ba86cc990",
+      "size": 1624,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/fcd2cd22e46e7e94b3382c3fd4529b4ba86cc990"
+    },
+    {
+      "path": "docs/_data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "65ff98b1ecb3e0f1363236d4bc6c35bb3d96ea04",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/65ff98b1ecb3e0f1363236d4bc6c35bb3d96ea04"
+    },
+    {
+      "path": "docs/_data/help.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4f20d21fce45bbb54afaa2bc32070b76175e5c2",
+      "size": 249712,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c4f20d21fce45bbb54afaa2bc32070b76175e5c2"
+    },
+    {
+      "path": "docs/_includes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d7aafb9ad49c0a732c057fdde2093963d45dbaf5",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/d7aafb9ad49c0a732c057fdde2093963d45dbaf5"
+    },
+    {
+      "path": "docs/_includes/head_custom.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e444264932f448b759176502496b6fd31ff2d28",
+      "size": 812,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6e444264932f448b759176502496b6fd31ff2d28"
+    },
+    {
+      "path": "docs/assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cbf7ab59d9d6bb84338fada9cc21d8e8fb6bf496",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/cbf7ab59d9d6bb84338fada9cc21d8e8fb6bf496"
+    },
+    {
+      "path": "docs/assets/css",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "96cf8e99e363bf886d2c0fa31796dd8e8d3bb906",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/96cf8e99e363bf886d2c0fa31796dd8e8d3bb906"
+    },
+    {
+      "path": "docs/assets/css/custom.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e033b298dacd32a637eb3fa594762fe83cfc54c",
+      "size": 5134,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4e033b298dacd32a637eb3fa594762fe83cfc54c"
+    },
+    {
+      "path": "docs/assets/css/data-tables.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84aa894780fc14d9ca334f7580b4d4b774e6d2a7",
+      "size": 1287,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/84aa894780fc14d9ca334f7580b4d4b774e6d2a7"
+    },
+    {
+      "path": "docs/assets/css/right-toc.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d674987acfb461d74816e7905af27495d49bda7d",
+      "size": 3152,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d674987acfb461d74816e7905af27495d49bda7d"
+    },
+    {
+      "path": "docs/assets/css/theme-toggle.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c41d5249830998b5537a22e30020e88ef39a39a",
+      "size": 1066,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/5c41d5249830998b5537a22e30020e88ef39a39a"
+    },
+    {
+      "path": "docs/assets/files",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c582dc13ceec0b13004aa4c217230bf2ab631e77",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/c582dc13ceec0b13004aa4c217230bf2ab631e77"
+    },
+    {
+      "path": "docs/assets/files/docker and ansibleforms.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5bfb8f784657aadd124a84d7954b9d8dcb32656",
+      "size": 411954,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d5bfb8f784657aadd124a84d7954b9d8dcb32656"
+    },
+    {
+      "path": "docs/assets/images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ef6bc10afb0f60077bfdf1245954f77d753babf2",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/ef6bc10afb0f60077bfdf1245954f77d753babf2"
+    },
+    {
+      "path": "docs/assets/images/logo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91268b830340d159ac618b212f7cb8c0cbbbf6c4",
+      "size": 32210,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/91268b830340d159ac618b212f7cb8c0cbbbf6c4"
+    },
+    {
+      "path": "docs/assets/js",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cc831b2628bf9672a5dedd269ad7928b139b7ef8",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/cc831b2628bf9672a5dedd269ad7928b139b7ef8"
+    },
+    {
+      "path": "docs/assets/js/right-toc.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cbb88cea86952790e4041a4ffbd5ce8608a87fd",
+      "size": 14501,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4cbb88cea86952790e4041a4ffbd5ce8608a87fd"
+    },
+    {
+      "path": "docs/assets/js/theme-toggle.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66cab50cb7d9c7b52fb41bfc4f16c4967a2a5644",
+      "size": 2732,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/66cab50cb7d9c7b52fb41bfc4f16c4967a2a5644"
+    },
+    {
+      "path": "docs/assets/screenshots",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "061b931e900b9b6b870aa70af6c03b2cbf0d295b",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/061b931e900b9b6b870aa70af6c03b2cbf0d295b"
+    },
+    {
+      "path": "docs/assets/screenshots/about-me.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56179156c0eeb23430b03c4b38796c465cefe5bb",
+      "size": 135300,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/56179156c0eeb23430b03c4b38796c465cefe5bb"
+    },
+    {
+      "path": "docs/assets/screenshots/backups.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "092ad51a9ff3d9588b6446831e3df125df6407fe",
+      "size": 127272,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/092ad51a9ff3d9588b6446831e3df125df6407fe"
+    },
+    {
+      "path": "docs/assets/screenshots/credentials.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "826aec425d5d0c67b9591954e3ddeb39685a8145",
+      "size": 87051,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/826aec425d5d0c67b9591954e3ddeb39685a8145"
+    },
+    {
+      "path": "docs/assets/screenshots/darkmode.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d00fe5dc2b24464214614757c6fe0697d7f6880e",
+      "size": 221467,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d00fe5dc2b24464214614757c6fe0697d7f6880e"
+    },
+    {
+      "path": "docs/assets/screenshots/dashboard.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1eb7b76436d9249217ecf51e2415483865eff723",
+      "size": 222651,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1eb7b76436d9249217ecf51e2415483865eff723"
+    },
+    {
+      "path": "docs/assets/screenshots/designer.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfd766204400bb909e3c3afd0b54dbe0e726e973",
+      "size": 234663,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/dfd766204400bb909e3c3afd0b54dbe0e726e973"
+    },
+    {
+      "path": "docs/assets/screenshots/form-json.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52c2d22f1bab59573cfea85cbdd1b0dba28753ad",
+      "size": 152664,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/52c2d22f1bab59573cfea85cbdd1b0dba28753ad"
+    },
+    {
+      "path": "docs/assets/screenshots/form.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b1a4bca36950cde0b14c77ddd6a549d49ce99bb",
+      "size": 141706,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7b1a4bca36950cde0b14c77ddd6a549d49ce99bb"
+    },
+    {
+      "path": "docs/assets/screenshots/git-edit.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e41ac9e30632bbc9f3329a1911b9e4091a5f9c5",
+      "size": 97589,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6e41ac9e30632bbc9f3329a1911b9e4091a5f9c5"
+    },
+    {
+      "path": "docs/assets/screenshots/git.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb093141c80c1890c268531a1dc3ba00566591fd",
+      "size": 92279,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/cb093141c80c1890c268531a1dc3ba00566591fd"
+    },
+    {
+      "path": "docs/assets/screenshots/job-log.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc21378d95bec9a211cd2bf5ce63898201655186",
+      "size": 155681,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/cc21378d95bec9a211cd2bf5ce63898201655186"
+    },
+    {
+      "path": "docs/assets/screenshots/job-output.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "722c40bd93dd9178ca55a85c5d1b7a21cc493b56",
+      "size": 138649,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/722c40bd93dd9178ca55a85c5d1b7a21cc493b56"
+    },
+    {
+      "path": "docs/assets/screenshots/ldap-test-output.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1ea8e9837441690fc9b636d96b65f081214bfd2",
+      "size": 142019,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e1ea8e9837441690fc9b636d96b65f081214bfd2"
+    },
+    {
+      "path": "docs/assets/screenshots/ldap-test.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa282041605391bc161ba86ffd262157cdf01e5c",
+      "size": 103560,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/aa282041605391bc161ba86ffd262157cdf01e5c"
+    },
+    {
+      "path": "docs/assets/screenshots/ldap.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e4d7135d0a3846d334149226d54da28d23d56d7",
+      "size": 140811,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2e4d7135d0a3846d334149226d54da28d23d56d7"
+    },
+    {
+      "path": "docs/assets/screenshots/login.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c60c8338ab5f7854bd8af7c9868f16927a9e748a",
+      "size": 95146,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c60c8338ab5f7854bd8af7c9868f16927a9e748a"
+    },
+    {
+      "path": "docs/assets/screenshots/logs.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18c28aa44877e8d00fc2643e960b0e2ab3605f0b",
+      "size": 336637,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/18c28aa44877e8d00fc2643e960b0e2ab3605f0b"
+    },
+    {
+      "path": "docs/assets/screenshots/multistep.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baab3ff4a980c64b0fad70088d325adf2a491381",
+      "size": 187878,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/baab3ff4a980c64b0fad70088d325adf2a491381"
+    },
+    {
+      "path": "docs/assets/screenshots/restore.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bce740bf244a1be772573b293bc1fbb2d0616c4",
+      "size": 115100,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7bce740bf244a1be772573b293bc1fbb2d0616c4"
+    },
+    {
+      "path": "docs/assets/screenshots/run.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0858dd6acb0aa869464dc5aced780910456ccc5",
+      "size": 167642,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b0858dd6acb0aa869464dc5aced780910456ccc5"
+    },
+    {
+      "path": "docs/assets/screenshots/schedules.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daf736003aa8d18ec441bbbc627341e246d3fb56",
+      "size": 85892,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/daf736003aa8d18ec441bbbc627341e246d3fb56"
+    },
+    {
+      "path": "docs/assets/screenshots/settings.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54ed89d041f23b57475eb26e5e8ebf5cd0d13b30",
+      "size": 159468,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/54ed89d041f23b57475eb26e5e8ebf5cd0d13b30"
+    },
+    {
+      "path": "docs/assets/screenshots/swagger.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37c8bc8fd46b216505f3df6c6350ec715f483483",
+      "size": 134166,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/37c8bc8fd46b216505f3df6c6350ec715f483483"
+    },
+    {
+      "path": "docs/changelog.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d335f732ca7838994e92013cb31fcd7fb0e99dc",
+      "size": 282,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1d335f732ca7838994e92013cb31fcd7fb0e99dc"
+    },
+    {
+      "path": "docs/config.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cebd63bfe6d361470491ba90fe8330c3d3d48ab2",
+      "size": 8382,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/cebd63bfe6d361470491ba90fe8330c3d3d48ab2"
+    },
+    {
+      "path": "docs/customization.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27e3cf537bb20549c8287bdb500426b16956996e",
+      "size": 2597,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/27e3cf537bb20549c8287bdb500426b16956996e"
+    },
+    {
+      "path": "docs/expressions.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a16f2f80c5d29ace24f6a4ef9e2a196b61c641e",
+      "size": 18022,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3a16f2f80c5d29ace24f6a4ef9e2a196b61c641e"
+    },
+    {
+      "path": "docs/faq.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15f0375850d98980bf4c5a39ac46b597a55a48f2",
+      "size": 37248,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/15f0375850d98980bf4c5a39ac46b597a55a48f2"
+    },
+    {
+      "path": "docs/favicon.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96af4e6ce0f56a7a7e36db0d59f07bc9437e27f5",
+      "size": 2603,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/96af4e6ce0f56a7a7e36db0d59f07bc9437e27f5"
+    },
+    {
+      "path": "docs/formfields",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f48b3771765f3a83ef0e4e8f715129e2ab5b1c55",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/f48b3771765f3a83ef0e4e8f715129e2ab5b1c55"
+    },
+    {
+      "path": "docs/formfields/checkbox.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b9683e28de660fe045596835b0521c5ce2f9811",
+      "size": 3483,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/0b9683e28de660fe045596835b0521c5ce2f9811"
+    },
+    {
+      "path": "docs/formfields/datetime.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d28dd3dee4ca5b37b6b4175c24038c3b0198e06e",
+      "size": 3487,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d28dd3dee4ca5b37b6b4175c24038c3b0198e06e"
+    },
+    {
+      "path": "docs/formfields/enum.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90cc19d943be7e9e2463ac3c5a9bfc34c12084b0",
+      "size": 3480,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/90cc19d943be7e9e2463ac3c5a9bfc34c12084b0"
+    },
+    {
+      "path": "docs/formfields/expression.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c21d0130907433e8b39781b4d5bb621b71c7c248",
+      "size": 3528,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c21d0130907433e8b39781b4d5bb621b71c7c248"
+    },
+    {
+      "path": "docs/formfields/file.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9bdc8383b873bcf8cfeed33dfa7b16aa570e003",
+      "size": 3449,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d9bdc8383b873bcf8cfeed33dfa7b16aa570e003"
+    },
+    {
+      "path": "docs/formfields/html.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc9aa5a08b929a23d6ee658cce047e11bd9ab17e",
+      "size": 3463,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/fc9aa5a08b929a23d6ee658cce047e11bd9ab17e"
+    },
+    {
+      "path": "docs/formfields/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d76cc3bd9f7e7f98aad9566c3db942b89dbc9482",
+      "size": 1601,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d76cc3bd9f7e7f98aad9566c3db942b89dbc9482"
+    },
+    {
+      "path": "docs/formfields/list.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e11f71ca977f489b3df4fd14362d541253074ae6",
+      "size": 8293,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e11f71ca977f489b3df4fd14362d541253074ae6"
+    },
+    {
+      "path": "docs/formfields/number.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "508fd5df43624f998bf76195fa061a033cb0c28a",
+      "size": 3457,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/508fd5df43624f998bf76195fa061a033cb0c28a"
+    },
+    {
+      "path": "docs/formfields/password.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81d2a6c7091eef5e814237a2d5e2dcf0067c8087",
+      "size": 3470,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/81d2a6c7091eef5e814237a2d5e2dcf0067c8087"
+    },
+    {
+      "path": "docs/formfields/radio.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7423cc2f2cc08065631fa96bed49a9f1fc13f654",
+      "size": 3468,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7423cc2f2cc08065631fa96bed49a9f1fc13f654"
+    },
+    {
+      "path": "docs/formfields/table.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96ffda6ef83e4274fcfb972010d3fb3254a64219",
+      "size": 3824,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/96ffda6ef83e4274fcfb972010d3fb3254a64219"
+    },
+    {
+      "path": "docs/formfields/text.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbacad392af2de5c563af83ba7e123cc772e40f4",
+      "size": 3459,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/dbacad392af2de5c563af83ba7e123cc772e40f4"
+    },
+    {
+      "path": "docs/formfields/textarea.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96521b8e736524d9ce748f258516655d7abe4622",
+      "size": 3481,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/96521b8e736524d9ce748f258516655d7abe4622"
+    },
+    {
+      "path": "docs/formfields/yaml.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ee250deebe480140eb4d05fc31f7c8b78d5308e",
+      "size": 5063,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2ee250deebe480140eb4d05fc31f7c8b78d5308e"
+    },
+    {
+      "path": "docs/forms",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c3b4a19b377d0570cdf72aa7fa28fb22dfbe7bbf",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/c3b4a19b377d0570cdf72aa7fa28fb22dfbe7bbf"
+    },
+    {
+      "path": "docs/forms/ansible.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bb823959a8cd271e995659f4d1fca614fdeeaa9",
+      "size": 2965,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3bb823959a8cd271e995659f4d1fca614fdeeaa9"
+    },
+    {
+      "path": "docs/forms/approval.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63c6ddef75f13246de1125e5df20cccd980d35e9",
+      "size": 1539,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/63c6ddef75f13246de1125e5df20cccd980d35e9"
+    },
+    {
+      "path": "docs/forms/awx.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39ff65557913459f55e2cf3473ebf06799b950b8",
+      "size": 2907,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/39ff65557913459f55e2cf3473ebf06799b950b8"
+    },
+    {
+      "path": "docs/forms/common.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d508acb37badbfd5b29542435343d2c6c47b2866",
+      "size": 2722,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d508acb37badbfd5b29542435343d2c6c47b2866"
+    },
+    {
+      "path": "docs/forms/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c776dd52562f22d13e73919312a521aa9b18640",
+      "size": 2026,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9c776dd52562f22d13e73919312a521aa9b18640"
+    },
+    {
+      "path": "docs/forms/job-status-action.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef51d42ef19f6d7a8044e95961e2d1b543bd98a8",
+      "size": 1893,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ef51d42ef19f6d7a8044e95961e2d1b543bd98a8"
+    },
+    {
+      "path": "docs/forms/multistep.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef135db5d029f49d8af86eda7fd77f4e294abe34",
+      "size": 5434,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ef135db5d029f49d8af86eda7fd77f4e294abe34"
+    },
+    {
+      "path": "docs/forms/notifications.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a57bcdebc2c2cdcdd1e31bdb2a12bc83116eeb1e",
+      "size": 2281,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a57bcdebc2c2cdcdd1e31bdb2a12bc83116eeb1e"
+    },
+    {
+      "path": "docs/forms/subform.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2209340b9880f74c4d9462833795249a579ac206",
+      "size": 1339,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2209340b9880f74c4d9462833795249a579ac206"
+    },
+    {
+      "path": "docs/gui.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b16f986d03d86c76a08afbd0ba1afda3597da9d7",
+      "size": 3364,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b16f986d03d86c76a08afbd0ba1afda3597da9d7"
+    },
+    {
+      "path": "docs/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32b7ccff99a682483124f2ce339fdfa9dce253a8",
+      "size": 7351,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/32b7ccff99a682483124f2ce339fdfa9dce253a8"
+    },
+    {
+      "path": "docs/installation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5019aa0e2d818df65194a51903a7d19ac48a624",
+      "size": 15867,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f5019aa0e2d818df65194a51903a7d19ac48a624"
+    },
+    {
+      "path": "docs/tablefields",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8d6eb3cf37c1bffbdd390c5177047f878716ca9f",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/8d6eb3cf37c1bffbdd390c5177047f878716ca9f"
+    },
+    {
+      "path": "docs/tablefields/checkbox.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d18dc5238ef32ec11bc25d15247d2d22ab07ada",
+      "size": 3781,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8d18dc5238ef32ec11bc25d15247d2d22ab07ada"
+    },
+    {
+      "path": "docs/tablefields/datetime.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "788baa80be321e605eed1a12f13af8d6c17197fe",
+      "size": 3800,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/788baa80be321e605eed1a12f13af8d6c17197fe"
+    },
+    {
+      "path": "docs/tablefields/enum.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab1831c4c478fad601591fbc652bc5c12e0570ac",
+      "size": 3772,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ab1831c4c478fad601591fbc652bc5c12e0570ac"
+    },
+    {
+      "path": "docs/tablefields/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efcb2ef28e616d07431fe1d0a1ccd9e9321a30bd",
+      "size": 1989,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/efcb2ef28e616d07431fe1d0a1ccd9e9321a30bd"
+    },
+    {
+      "path": "docs/tablefields/number.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5080c2936c81453a72718ddce8468cb8d9b5d14d",
+      "size": 3770,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/5080c2936c81453a72718ddce8468cb8d9b5d14d"
+    },
+    {
+      "path": "docs/tablefields/password.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "662f56a68fa65a9fa4f0a9c5e72788c0b574e56e",
+      "size": 3754,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/662f56a68fa65a9fa4f0a9c5e72788c0b574e56e"
+    },
+    {
+      "path": "docs/tablefields/text.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d21c38ea5ea9adf41a284e2067d208e0e334a7ea",
+      "size": 3762,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d21c38ea5ea9adf41a284e2067d208e0e334a7ea"
+    },
+    {
+      "path": "docs/tablefields/textarea.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4c53adfe693c632e2f213aad79f4188387e2ef8",
+      "size": 3652,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b4c53adfe693c632e2f213aad79f4188387e2ef8"
+    },
+    {
+      "path": "generate-build-info.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d1aa306db3ace4afa1486fb2aca7aaa018735438",
+      "size": 1178,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d1aa306db3ace4afa1486fb2aca7aaa018735438"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2065c264fd64ccdf0e2d7484c05e4f91eaf4626",
+      "size": 441,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b2065c264fd64ccdf0e2d7484c05e4f91eaf4626"
+    },
+    {
+      "path": "publish-base.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8dacf3044e3974429b38aaefd4e8afa1753fe8ec",
+      "size": 979,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8dacf3044e3974429b38aaefd4e8afa1753fe8ec"
+    },
+    {
+      "path": "publish-local.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "50d4eacd1c6f64bae80107402b956db3c7692d30",
+      "size": 1720,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/50d4eacd1c6f64bae80107402b956db3c7692d30"
+    },
+    {
+      "path": "publish-rc.post.sh.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55205fb2550c8a3c5ff84aa31a9e650e71ae365f",
+      "size": 619,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/55205fb2550c8a3c5ff84aa31a9e650e71ae365f"
+    },
+    {
+      "path": "publish-rc.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ee315db1ccbc8868ababf850696ea5f5ab8446b0",
+      "size": 2072,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ee315db1ccbc8868ababf850696ea5f5ab8446b0"
+    },
+    {
+      "path": "publish.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3822e5a4452e9c2e6b72b79e59d16b2c1c8edcbb",
+      "size": 1772,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3822e5a4452e9c2e6b72b79e59d16b2c1c8edcbb"
+    },
+    {
+      "path": "server",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c0472a7973d9a12f0fed427c73be85a020bd3dea",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/c0472a7973d9a12f0fed427c73be85a020bd3dea"
+    },
+    {
+      "path": "server/.env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17f2ae1ecd7036b8b4dcfc2fc4d79ba86d1ac3f1",
+      "size": 1083,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/17f2ae1ecd7036b8b4dcfc2fc4d79ba86d1ac3f1"
+    },
+    {
+      "path": "server/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4123255a3ce131d7a7f0a41468ee651e1459dc2",
+      "size": 989,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a4123255a3ce131d7a7f0a41468ee651e1459dc2"
+    },
+    {
+      "path": "server/ansible.cfg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1381fc803d5cafcb8666f64ec79984f4586f0c3",
+      "size": 153,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c1381fc803d5cafcb8666f64ec79984f4586f0c3"
+    },
+    {
+      "path": "server/config",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9a4f4f5b23e04df4326fadb2ab4784e418032b1c",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/9a4f4f5b23e04df4326fadb2ab4784e418032b1c"
+    },
+    {
+      "path": "server/config/ansible.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d078db84f524905d25471e751a5c8ec41fda8d54",
+      "size": 296,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d078db84f524905d25471e751a5c8ec41fda8d54"
+    },
+    {
+      "path": "server/config/app.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d27c5d8e4b9cee5ceeb07a462236613804cf0f0e",
+      "size": 3896,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d27c5d8e4b9cee5ceeb07a462236613804cf0f0e"
+    },
+    {
+      "path": "server/config/auth.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b56e19ec17fbaa7b3bdd8cbfaa00f08a9964ea58",
+      "size": 688,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b56e19ec17fbaa7b3bdd8cbfaa00f08a9964ea58"
+    },
+    {
+      "path": "server/config/crud.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68a1d7c27e84419626089555c4d47fb91618e068",
+      "size": 6027,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/68a1d7c27e84419626089555c4d47fb91618e068"
+    },
+    {
+      "path": "server/config/db.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c971c85bb86fea999eea34b43f111e61e3820a6",
+      "size": 800,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4c971c85bb86fea999eea34b43f111e61e3820a6"
+    },
+    {
+      "path": "server/config/https.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d959beeae57860e01d2e8f825c764cfb3b2c4db0",
+      "size": 2304,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d959beeae57860e01d2e8f825c764cfb3b2c4db0"
+    },
+    {
+      "path": "server/config/log.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1782be7be495329e77812a3d8f9ad9aa6cce1568",
+      "size": 1140,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1782be7be495329e77812a3d8f9ad9aa6cce1568"
+    },
+    {
+      "path": "server/index.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40e61ff8be6ae4393a327e1ec2800c2adb776bf1",
+      "size": 2064,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/40e61ff8be6ae4393a327e1ec2800c2adb776bf1"
+    },
+    {
+      "path": "server/package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41c9aaea77e120f69c6b4fe21d3fcdf67124d59e",
+      "size": 240699,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/41c9aaea77e120f69c6b4fe21d3fcdf67124d59e"
+    },
+    {
+      "path": "server/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd1c97c0c4e54e6ea06e7801d07ab301af6ed34d",
+      "size": 2418,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/dd1c97c0c4e54e6ea06e7801d07ab301af6ed34d"
+    },
+    {
+      "path": "server/schema",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "33a667706df0def9940abb6ab398e2a2478c0a48",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/33a667706df0def9940abb6ab398e2a2478c0a48"
+    },
+    {
+      "path": "server/schema/base_schema.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10cecdd613d8a4db1ad16ff9d6cbf903970982e0",
+      "size": 3850,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/10cecdd613d8a4db1ad16ff9d6cbf903970982e0"
+    },
+    {
+      "path": "server/schema/build-public-schema.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d508dd9dacb8b404d96dde8da2154c593d901094",
+      "size": 3347,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d508dd9dacb8b404d96dde8da2154c593d901094"
+    },
+    {
+      "path": "server/schema/form_schema.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f431dbb46a06f108f60324648b4f134d6d062b5",
+      "size": 64221,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8f431dbb46a06f108f60324648b4f134d6d062b5"
+    },
+    {
+      "path": "server/schema/public",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cce54eff3e8add9c5d88191e246a7f9f4be26821",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/cce54eff3e8add9c5d88191e246a7f9f4be26821"
+    },
+    {
+      "path": "server/schema/public/form_schema.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c755795d07167b02d151eaa8ede648c908fc9de6",
+      "size": 280114,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c755795d07167b02d151eaa8ede648c908fc9de6"
+    },
+    {
+      "path": "server/schema/public/forms_schema.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c03964a3c732bebe5d71dbf7cbbc456bd8202c84",
+      "size": 144982,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c03964a3c732bebe5d71dbf7cbbc456bd8202c84"
+    },
+    {
+      "path": "server/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7943bb98205e20e20f15097ad679dd6fb3cd39e8",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/7943bb98205e20e20f15097ad679dd6fb3cd39e8"
+    },
+    {
+      "path": "server/src/app.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6fbe5cc299b189100ac2a34d088557ac45f5255",
+      "size": 10126,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f6fbe5cc299b189100ac2a34d088557ac45f5255"
+    },
+    {
+      "path": "server/src/auth",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5856a9f1b08cd66f71f1b81bbd89c70ad3b36d1d",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/5856a9f1b08cd66f71f1b81bbd89c70ad3b36d1d"
+    },
+    {
+      "path": "server/src/auth/auth_azuread.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51a555e8df9c0c6c924b51f38700df1362f726dc",
+      "size": 2003,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/51a555e8df9c0c6c924b51f38700df1362f726dc"
+    },
+    {
+      "path": "server/src/auth/auth_basic.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57c38d093d410b768e449a4ed699fea8e3fdf8ab",
+      "size": 2611,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/57c38d093d410b768e449a4ed699fea8e3fdf8ab"
+    },
+    {
+      "path": "server/src/auth/auth_jwt.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2783c0fed8bdc952d7c161d713f69d85819ca3e6",
+      "size": 689,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2783c0fed8bdc952d7c161d713f69d85819ca3e6"
+    },
+    {
+      "path": "server/src/auth/auth_oidc.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d62bc21104876d29d0872c407e20366a9052d02",
+      "size": 2889,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8d62bc21104876d29d0872c407e20366a9052d02"
+    },
+    {
+      "path": "server/src/controllers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b1c4a82151558bf9d6c5d376449fab63d81cb44e",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/b1c4a82151558bf9d6c5d376449fab63d81cb44e"
+    },
+    {
+      "path": "server/src/controllers/v1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "98e04b1f66fc0c23dd22070b2b9fa7c4d70016b4",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/98e04b1f66fc0c23dd22070b2b9fa7c4d70016b4"
+    },
+    {
+      "path": "server/src/controllers/v1/config.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "338a59bc68c9051ee40d735d1ab98e447cb6a965",
+      "size": 7192,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/338a59bc68c9051ee40d735d1ab98e447cb6a965"
+    },
+    {
+      "path": "server/src/controllers/v1/credential.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f03ef72397e9bc59d95d64950a19a066c344679",
+      "size": 4218,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8f03ef72397e9bc59d95d64950a19a066c344679"
+    },
+    {
+      "path": "server/src/controllers/v1/datasource.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63fce39da6fadb126c74d103ed2cb9bcf937350c",
+      "size": 4475,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/63fce39da6fadb126c74d103ed2cb9bcf937350c"
+    },
+    {
+      "path": "server/src/controllers/v1/datasourceSchema.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bcae747589e875952e568c01cd866fdec9d24a2",
+      "size": 2918,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1bcae747589e875952e568c01cd866fdec9d24a2"
+    },
+    {
+      "path": "server/src/controllers/v1/expression.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f69a9a92bfc0533a9aea3a99431d093aa23ce94b",
+      "size": 1180,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f69a9a92bfc0533a9aea3a99431d093aa23ce94b"
+    },
+    {
+      "path": "server/src/controllers/v1/group.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecdc04cb4f3bc1d82aa190290937180d2f1e67f5",
+      "size": 2620,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ecdc04cb4f3bc1d82aa190290937180d2f1e67f5"
+    },
+    {
+      "path": "server/src/controllers/v1/help.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4dc5ce7d2529a758c197283067267147fa04675",
+      "size": 381,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a4dc5ce7d2529a758c197283067267147fa04675"
+    },
+    {
+      "path": "server/src/controllers/v1/job.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e48f77df730ad814d30d67503324f8a8ba95bdf3",
+      "size": 7227,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e48f77df730ad814d30d67503324f8a8ba95bdf3"
+    },
+    {
+      "path": "server/src/controllers/v1/log.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57e5df76d009ce6d81e5a32a3c6be53e9cd527c8",
+      "size": 446,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/57e5df76d009ce6d81e5a32a3c6be53e9cd527c8"
+    },
+    {
+      "path": "server/src/controllers/v1/login.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf482a22d9a9a2e2597ddfc8e2e2391ee0bdaf3e",
+      "size": 13003,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/cf482a22d9a9a2e2597ddfc8e2e2391ee0bdaf3e"
+    },
+    {
+      "path": "server/src/controllers/v1/query.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e51010039873072c8653ae0d0ee819599d9bec35",
+      "size": 1077,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e51010039873072c8653ae0d0ee819599d9bec35"
+    },
+    {
+      "path": "server/src/controllers/v1/repository.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74084d14293bac022c4ee8bd25563bd9ee5ce607",
+      "size": 3000,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/74084d14293bac022c4ee8bd25563bd9ee5ce607"
+    },
+    {
+      "path": "server/src/controllers/v1/settings.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "442d0856673791f4658f5f004e41d25491cd17a8",
+      "size": 2387,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/442d0856673791f4658f5f004e41d25491cd17a8"
+    },
+    {
+      "path": "server/src/controllers/v1/ssh.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fbcfeb7ec88083da7ba711bb40fbe2b75840388",
+      "size": 905,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7fbcfeb7ec88083da7ba711bb40fbe2b75840388"
+    },
+    {
+      "path": "server/src/controllers/v1/token.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a123b241994bb74054352e791294c07fa5bf6d95",
+      "size": 2569,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a123b241994bb74054352e791294c07fa5bf6d95"
+    },
+    {
+      "path": "server/src/controllers/v1/upload.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77c9774a760852d5c8a064d8930b5c114af0d431",
+      "size": 946,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/77c9774a760852d5c8a064d8930b5c114af0d431"
+    },
+    {
+      "path": "server/src/controllers/v1/user.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d092a3fe7f5a62bce75c0105f1f9767f5f299a3f",
+      "size": 4157,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d092a3fe7f5a62bce75c0105f1f9767f5f299a3f"
+    },
+    {
+      "path": "server/src/controllers/v2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9bc30bf5df1f71915610a1f1c0a3515d194568c8",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/9bc30bf5df1f71915610a1f1c0a3515d194568c8"
+    },
+    {
+      "path": "server/src/controllers/v2/awx.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e95d73415a6caaacb59eb1310441254f71fe604",
+      "size": 2437,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7e95d73415a6caaacb59eb1310441254f71fe604"
+    },
+    {
+      "path": "server/src/controllers/v2/backup.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a831a2d4d6d1962e4272cb58057624b3ac347fc2",
+      "size": 1716,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a831a2d4d6d1962e4272cb58057624b3ac347fc2"
+    },
+    {
+      "path": "server/src/controllers/v2/config.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a82c5b9606716e46849b0d4ba61c9fb4940d19a1",
+      "size": 7075,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a82c5b9606716e46849b0d4ba61c9fb4940d19a1"
+    },
+    {
+      "path": "server/src/controllers/v2/credential.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae5a75a5011c86e6a5f977caff7673a2fe7eeb32",
+      "size": 3126,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ae5a75a5011c86e6a5f977caff7673a2fe7eeb32"
+    },
+    {
+      "path": "server/src/controllers/v2/expression.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ab61b134a00277cbc23e60ddeb3a73eaa3603af",
+      "size": 1029,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1ab61b134a00277cbc23e60ddeb3a73eaa3603af"
+    },
+    {
+      "path": "server/src/controllers/v2/group.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "277fdbeca61086923361fcfeaee9619310ff3cf4",
+      "size": 2406,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/277fdbeca61086923361fcfeaee9619310ff3cf4"
+    },
+    {
+      "path": "server/src/controllers/v2/help.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e781f25a17b92d7294f24d18906828d2ff24234",
+      "size": 397,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8e781f25a17b92d7294f24d18906828d2ff24234"
+    },
+    {
+      "path": "server/src/controllers/v2/job.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90f6f717bf2dec5fc5900fb92f708788280d4aa9",
+      "size": 8668,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/90f6f717bf2dec5fc5900fb92f708788280d4aa9"
+    },
+    {
+      "path": "server/src/controllers/v2/knownhosts.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4272dbe773f48717dec4229d1a328439105e619",
+      "size": 1594,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a4272dbe773f48717dec4229d1a328439105e619"
+    },
+    {
+      "path": "server/src/controllers/v2/ldap.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4b7d98784eabc6e640ba65f486c77dc16b6c40c",
+      "size": 2130,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d4b7d98784eabc6e640ba65f486c77dc16b6c40c"
+    },
+    {
+      "path": "server/src/controllers/v2/lock.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b38f2d81380154e333a05ab0709fcd3cf320254",
+      "size": 955,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6b38f2d81380154e333a05ab0709fcd3cf320254"
+    },
+    {
+      "path": "server/src/controllers/v2/log.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c429935ce72510008046f92b87ff8c59b556867b",
+      "size": 644,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c429935ce72510008046f92b87ff8c59b556867b"
+    },
+    {
+      "path": "server/src/controllers/v2/login.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a188669110ae85607c140a397332bc480f7b305",
+      "size": 13239,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6a188669110ae85607c140a397332bc480f7b305"
+    },
+    {
+      "path": "server/src/controllers/v2/oauth2.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "467b1df16ca1d125d91ccfcda98c60fea4769dbb",
+      "size": 2618,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/467b1df16ca1d125d91ccfcda98c60fea4769dbb"
+    },
+    {
+      "path": "server/src/controllers/v2/query.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42b496f703dd99e770b7d2f3dea14439e3104b23",
+      "size": 1057,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/42b496f703dd99e770b7d2f3dea14439e3104b23"
+    },
+    {
+      "path": "server/src/controllers/v2/repository.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03d580e335e2581b527c43abb062d3ba1cf97b2d",
+      "size": 3948,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/03d580e335e2581b527c43abb062d3ba1cf97b2d"
+    },
+    {
+      "path": "server/src/controllers/v2/schedule.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "235864f5aa1bc83a598a4b4757808dc8d73e6f8b",
+      "size": 2962,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/235864f5aa1bc83a598a4b4757808dc8d73e6f8b"
+    },
+    {
+      "path": "server/src/controllers/v2/schema.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49ce6660b637700dfcecd3b1c32eee5b5bc989e5",
+      "size": 755,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/49ce6660b637700dfcecd3b1c32eee5b5bc989e5"
+    },
+    {
+      "path": "server/src/controllers/v2/settings.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09e180161a6ce28509d067e9857688ea097d36c1",
+      "size": 2373,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/09e180161a6ce28509d067e9857688ea097d36c1"
+    },
+    {
+      "path": "server/src/controllers/v2/ssh.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a64bfc06d9807b833b2302f2f521dcb222367ac",
+      "size": 914,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2a64bfc06d9807b833b2302f2f521dcb222367ac"
+    },
+    {
+      "path": "server/src/controllers/v2/stored-jobs.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fa3332d978cd02f16b4f990b9a3506470c8cfeb",
+      "size": 3675,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7fa3332d978cd02f16b4f990b9a3506470c8cfeb"
+    },
+    {
+      "path": "server/src/controllers/v2/token.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed2af8242b15f4c46c3d2fd7bd5f63891dff7193",
+      "size": 2294,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ed2af8242b15f4c46c3d2fd7bd5f63891dff7193"
+    },
+    {
+      "path": "server/src/controllers/v2/upload.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f603cfdce44b70754f98585d0d605fc56bc01fd",
+      "size": 926,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1f603cfdce44b70754f98585d0d605fc56bc01fd"
+    },
+    {
+      "path": "server/src/controllers/v2/user.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0b045d921cb5bcbfd1085dee5db8124eb89eabd",
+      "size": 3817,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f0b045d921cb5bcbfd1085dee5db8124eb89eabd"
+    },
+    {
+      "path": "server/src/controllers/v2/version.controller.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18a3dc342cc66352632b9611725fae010ec22017",
+      "size": 995,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/18a3dc342cc66352632b9611725fae010ec22017"
+    },
+    {
+      "path": "server/src/db",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "78cb3098bd8e88465590db0bcf01be29525a932d",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/78cb3098bd8e88465590db0bcf01be29525a932d"
+    },
+    {
+      "path": "server/src/db/create_datasource_schemas_table.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b473b883cb94cc388f920b3a09b564f0111f98fd",
+      "size": 465,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b473b883cb94cc388f920b3a09b564f0111f98fd"
+    },
+    {
+      "path": "server/src/db/create_datasource_table.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e7ae9c5390de5fae8bd37cce52d79b98bab5ab8",
+      "size": 611,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3e7ae9c5390de5fae8bd37cce52d79b98bab5ab8"
+    },
+    {
+      "path": "server/src/db/create_oauth2_providers_table.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3354bbcb37465b884aa89949ff8d23771f774214",
+      "size": 842,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3354bbcb37465b884aa89949ff8d23771f774214"
+    },
+    {
+      "path": "server/src/db/create_repositories_table.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8459ace9e76042446769a270e32bc3e76528dce0",
+      "size": 754,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8459ace9e76042446769a270e32bc3e76528dce0"
+    },
+    {
+      "path": "server/src/db/create_schedule_table.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c330df4c401860bc70d24aa8dba0fa59e10fa952",
+      "size": 656,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c330df4c401860bc70d24aa8dba0fa59e10fa952"
+    },
+    {
+      "path": "server/src/db/create_schema_and_tables.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66563ed70463e9fa63bf13287513b9502f20f118",
+      "size": 9496,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/66563ed70463e9fa63bf13287513b9502f20f118"
+    },
+    {
+      "path": "server/src/db/create_settings_table.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ecd3ff46bcf22faf6d6cafd24a40120298bd0ee",
+      "size": 450,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9ecd3ff46bcf22faf6d6cafd24a40120298bd0ee"
+    },
+    {
+      "path": "server/src/db/create_staging_table.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92eb1e2efa6ba8781912371fa6ad26961f78f519",
+      "size": 343,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/92eb1e2efa6ba8781912371fa6ad26961f78f519"
+    },
+    {
+      "path": "server/src/db/create_stored_jobs_table.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "104b6c6ab25b95d8dc264342bea4529c8d2bb646",
+      "size": 504,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/104b6c6ab25b95d8dc264342bea4529c8d2bb646"
+    },
+    {
+      "path": "server/src/functions",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ed7c87fa8882077ed8f7a2d54c350d1aa089ada6",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/ed7c87fa8882077ed8f7a2d54c350d1aa089ada6"
+    },
+    {
+      "path": "server/src/functions/custom.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca251f071a4aba1f8f58e56818b8337616c7ca10",
+      "size": 473,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ca251f071a4aba1f8f58e56818b8337616c7ca10"
+    },
+    {
+      "path": "server/src/functions/default.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7914178fcb811009c50585ca38bb47616125c8fe",
+      "size": 17390,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7914178fcb811009c50585ca38bb47616125c8fe"
+    },
+    {
+      "path": "server/src/functions/jq.custom.definitions",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "server/src/functions/jq.definitions",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c871a990217727e317e19c440f453d1f9f9c2ee3",
+      "size": 229,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c871a990217727e317e19c440f453d1f9f9c2ee3"
+    },
+    {
+      "path": "server/src/init",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5776c4d5895667040f5191bce8bc546c8dcaca0b",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/5776c4d5895667040f5191bce8bc546c8dcaca0b"
+    },
+    {
+      "path": "server/src/init/index.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a05df693357d3c76f2f8c9bcb446e1971cce9ac8",
+      "size": 10370,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a05df693357d3c76f2f8c9bcb446e1971cce9ac8"
+    },
+    {
+      "path": "server/src/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "310ef0858cd562eccaf0d21b2cc405b77f05b0d2",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/310ef0858cd562eccaf0d21b2cc405b77f05b0d2"
+    },
+    {
+      "path": "server/src/lib/cmd.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d873c307e85210760af188ce0af66cc500091ed",
+      "size": 3362,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4d873c307e85210760af188ce0af66cc500091ed"
+    },
+    {
+      "path": "server/src/lib/common.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b92ed53932ef5d2c602d8dbef36a1c448fc2720",
+      "size": 9660,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6b92ed53932ef5d2c602d8dbef36a1c448fc2720"
+    },
+    {
+      "path": "server/src/lib/crypto.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7ed50a3bc1525cc7494c7a7c4765648380f0fc8",
+      "size": 1908,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d7ed50a3bc1525cc7494c7a7c4765648380f0fc8"
+    },
+    {
+      "path": "server/src/lib/errors.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce06acfd4a8d62521a25f929067d07af4b5008fa",
+      "size": 1578,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ce06acfd4a8d62521a25f929067d07af4b5008fa"
+    },
+    {
+      "path": "server/src/lib/ip.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25aa3035222d3753b574faff22d43a664d8dd082",
+      "size": 9333,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/25aa3035222d3753b574faff22d43a664d8dd082"
+    },
+    {
+      "path": "server/src/lib/logger.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ec75286990b27162a24d8d14d2f0930847493ac",
+      "size": 2546,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7ec75286990b27162a24d8d14d2f0930847493ac"
+    },
+    {
+      "path": "server/src/lib/middleware.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa0ed02d4fbec84a461733ab38e3bd571d694f79",
+      "size": 2821,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/aa0ed02d4fbec84a461733ab38e3bd571d694f79"
+    },
+    {
+      "path": "server/src/lib/mongodb.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62abcdac2ebe639c2b1aa0503d5fc1902d88d468",
+      "size": 1293,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/62abcdac2ebe639c2b1aa0503d5fc1902d88d468"
+    },
+    {
+      "path": "server/src/lib/mssql.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64be89585844549eddfd1c19bf87e591ea1850f6",
+      "size": 1148,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/64be89585844549eddfd1c19bf87e591ea1850f6"
+    },
+    {
+      "path": "server/src/lib/mysql.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1033d8e64426eac753fbb946014cadc8ae26eb6a",
+      "size": 1578,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1033d8e64426eac753fbb946014cadc8ae26eb6a"
+    },
+    {
+      "path": "server/src/lib/oracle.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b94a3e83ccaaf9d6fb06ba1e88d74bbd14de35b",
+      "size": 1031,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6b94a3e83ccaaf9d6fb06ba1e88d74bbd14de35b"
+    },
+    {
+      "path": "server/src/lib/postgres.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b42c2e442f401d547822ca4ceca85f17d8be704",
+      "size": 957,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2b42c2e442f401d547822ca4ceca85f17d8be704"
+    },
+    {
+      "path": "server/src/lib/ssh-keygen.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "436128684ea22e32b38f99e2ff54f2bb0377b7c8",
+      "size": 5093,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/436128684ea22e32b38f99e2ff54f2bb0377b7c8"
+    },
+    {
+      "path": "server/src/load-env.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09bf190f2abec2e71fbcbbd5b6446ef989afafb1",
+      "size": 779,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/09bf190f2abec2e71fbcbbd5b6446ef989afafb1"
+    },
+    {
+      "path": "server/src/models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f71679615f605bd9203da83a535e9d4bebbd8993",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/f71679615f605bd9203da83a535e9d4bebbd8993"
+    },
+    {
+      "path": "server/src/models/ajvErrorParser.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95a738c13de4e5dbf2a2ee019b3d7eccfc3488b4",
+      "size": 2587,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/95a738c13de4e5dbf2a2ee019b3d7eccfc3488b4"
+    },
+    {
+      "path": "server/src/models/awx.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b6d4f2c883ac338af086994311e4447bc9a8dd3",
+      "size": 2976,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2b6d4f2c883ac338af086994311e4447bc9a8dd3"
+    },
+    {
+      "path": "server/src/models/azureAd.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af1a9d3daa2b1acc748672dc8f4a58f613cdc003",
+      "size": 1434,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/af1a9d3daa2b1acc748672dc8f4a58f613cdc003"
+    },
+    {
+      "path": "server/src/models/backup.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbe8a2eeacde2be15ce6755271d13978cd547807",
+      "size": 10775,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/bbe8a2eeacde2be15ce6755271d13978cd547807"
+    },
+    {
+      "path": "server/src/models/credential.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98a37ae6bf83646cb729f1dd38b55bb1ddbdd495",
+      "size": 4765,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/98a37ae6bf83646cb729f1dd38b55bb1ddbdd495"
+    },
+    {
+      "path": "server/src/models/credential.model.v2.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "799353fa9e401862496f8ed413af7c85b66fba41",
+      "size": 2378,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/799353fa9e401862496f8ed413af7c85b66fba41"
+    },
+    {
+      "path": "server/src/models/crud.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12a5c2136fbb237c09ebca7c189895529a56e4bd",
+      "size": 7967,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/12a5c2136fbb237c09ebca7c189895529a56e4bd"
+    },
+    {
+      "path": "server/src/models/datasource.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a1c7df6937d228dc13865d48b1b4986aede971d",
+      "size": 3394,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6a1c7df6937d228dc13865d48b1b4986aede971d"
+    },
+    {
+      "path": "server/src/models/datasourceSchema.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b63ec7cb00b3716bd1e559a7b794ec37f470a247",
+      "size": 8641,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b63ec7cb00b3716bd1e559a7b794ec37f470a247"
+    },
+    {
+      "path": "server/src/models/db.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ee85ec2a2a34cf8acd53b06737284d7703f6319",
+      "size": 1173,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2ee85ec2a2a34cf8acd53b06737284d7703f6319"
+    },
+    {
+      "path": "server/src/models/expression.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d07e4a7ec00e500b3cd9d1f243a09c6bb336cfe7",
+      "size": 2205,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/d07e4a7ec00e500b3cd9d1f243a09c6bb336cfe7"
+    },
+    {
+      "path": "server/src/models/form.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e763190b41dc1e1570d630ef57a3e46e5ae08e68",
+      "size": 36380,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e763190b41dc1e1570d630ef57a3e46e5ae08e68"
+    },
+    {
+      "path": "server/src/models/group.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97b95ed791283d2ffc12de5275bdd0a6bed53f1d",
+      "size": 1199,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/97b95ed791283d2ffc12de5275bdd0a6bed53f1d"
+    },
+    {
+      "path": "server/src/models/help.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3eb7c39300a029710235f055e5f73e91d5a50721",
+      "size": 702,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3eb7c39300a029710235f055e5f73e91d5a50721"
+    },
+    {
+      "path": "server/src/models/job.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efda5692c9ab2c1ed77789f3dd7c20120d6d3df0",
+      "size": 81560,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/efda5692c9ab2c1ed77789f3dd7c20120d6d3df0"
+    },
+    {
+      "path": "server/src/models/knownhosts.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "667d83c897a29c8b00e86365a464a40fc6d7e9da",
+      "size": 2929,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/667d83c897a29c8b00e86365a464a40fc6d7e9da"
+    },
+    {
+      "path": "server/src/models/ldap.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce1f3dbd4f1c37061733b334860ee6579fdf0e2b",
+      "size": 5965,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/ce1f3dbd4f1c37061733b334860ee6579fdf0e2b"
+    },
+    {
+      "path": "server/src/models/lock.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13df8766c90b89e5df0996ed8b8776974894041b",
+      "size": 2524,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/13df8766c90b89e5df0996ed8b8776974894041b"
+    },
+    {
+      "path": "server/src/models/log.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2c4041faf0b9b0916b477ad8ce2ae9dd8618b6a",
+      "size": 669,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f2c4041faf0b9b0916b477ad8ce2ae9dd8618b6a"
+    },
+    {
+      "path": "server/src/models/oauth2.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d56a7bf1234381d08da6ec197bc58b41249ae5d",
+      "size": 1356,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7d56a7bf1234381d08da6ec197bc58b41249ae5d"
+    },
+    {
+      "path": "server/src/models/oidc.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e3a206275c86ead3cd6e1c2514cd9fb19e1b774",
+      "size": 1450,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/0e3a206275c86ead3cd6e1c2514cd9fb19e1b774"
+    },
+    {
+      "path": "server/src/models/query.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "567011ec747eb1f94210bf8737688eb594599bc8",
+      "size": 3114,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/567011ec747eb1f94210bf8737688eb594599bc8"
+    },
+    {
+      "path": "server/src/models/repo.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9233c84a0eab2bc91719543700a476bf3dce8365",
+      "size": 4287,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/9233c84a0eab2bc91719543700a476bf3dce8365"
+    },
+    {
+      "path": "server/src/models/repository.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96c9dfc6c33944581ddab23e25b3f5a9d13fff90",
+      "size": 11112,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/96c9dfc6c33944581ddab23e25b3f5a9d13fff90"
+    },
+    {
+      "path": "server/src/models/repository.model.js.backup",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d31ea2c328e87d0a3cb76d4b788a1727a9a12bf",
+      "size": 11819,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/5d31ea2c328e87d0a3cb76d4b788a1727a9a12bf"
+    },
+    {
+      "path": "server/src/models/restResult.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f7ca83ded6b7ae6c1cd901fc69d29e1ef55a09c",
+      "size": 429,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7f7ca83ded6b7ae6c1cd901fc69d29e1ef55a09c"
+    },
+    {
+      "path": "server/src/models/restResult.model.v2.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08237545dd904613d36ceb69bb113f75e85c4bc5",
+      "size": 461,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/08237545dd904613d36ceb69bb113f75e85c4bc5"
+    },
+    {
+      "path": "server/src/models/schedule.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a096c918ea6c6a66ff4ff800f0d14b44e278498f",
+      "size": 3632,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a096c918ea6c6a66ff4ff800f0d14b44e278498f"
+    },
+    {
+      "path": "server/src/models/schema.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdd1354455c49731524566245b849535b20876fe",
+      "size": 24510,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/cdd1354455c49731524566245b849535b20876fe"
+    },
+    {
+      "path": "server/src/models/settings.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "512e7d5030883d718ce492e9214cd63b3734b9d1",
+      "size": 6104,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/512e7d5030883d718ce492e9214cd63b3734b9d1"
+    },
+    {
+      "path": "server/src/models/ssh.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0181b3e3e8208f96651a9bc71a82e9d5c392517f",
+      "size": 2363,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/0181b3e3e8208f96651a9bc71a82e9d5c392517f"
+    },
+    {
+      "path": "server/src/models/token.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b8566edced383dfb8301f4f2a815524d5dd68ec",
+      "size": 1821,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2b8566edced383dfb8301f4f2a815524d5dd68ec"
+    },
+    {
+      "path": "server/src/models/user.model.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ae5dc0349e43e123ef59b8e322620e92d62ef44",
+      "size": 10623,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/0ae5dc0349e43e123ef59b8e322620e92d62ef44"
+    },
+    {
+      "path": "server/src/routes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9ecc338f7570237ef60c07ef68deea076d8e5f72",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/9ecc338f7570237ef60c07ef68deea076d8e5f72"
+    },
+    {
+      "path": "server/src/routes/v1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b630d1ea369748a7fe9a1230e19058dca40a95e8",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/b630d1ea369748a7fe9a1230e19058dca40a95e8"
+    },
+    {
+      "path": "server/src/routes/v1/config.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99d64e4ec89f67572b910ba558cf0d2ec78a81e5",
+      "size": 962,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/99d64e4ec89f67572b910ba558cf0d2ec78a81e5"
+    },
+    {
+      "path": "server/src/routes/v1/credential.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59c11559be7c094d78ead3d2020bcc02b1af1986",
+      "size": 626,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/59c11559be7c094d78ead3d2020bcc02b1af1986"
+    },
+    {
+      "path": "server/src/routes/v1/datasource.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "738d6384fe349fa3ba8d5248ed0db8bbdb116b7b",
+      "size": 663,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/738d6384fe349fa3ba8d5248ed0db8bbdb116b7b"
+    },
+    {
+      "path": "server/src/routes/v1/datasourceSchema.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f2935b3d3f74d5a8bad2eee1bffba8a137b54e7",
+      "size": 745,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/5f2935b3d3f74d5a8bad2eee1bffba8a137b54e7"
+    },
+    {
+      "path": "server/src/routes/v1/expression.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bdbdee4761804bebbcbc9ce2c2a2e49b92215dc",
+      "size": 252,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8bdbdee4761804bebbcbc9ce2c2a2e49b92215dc"
+    },
+    {
+      "path": "server/src/routes/v1/group.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7598ed3b46edc18b9323b0dd116699be99f6958b",
+      "size": 509,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/7598ed3b46edc18b9323b0dd116699be99f6958b"
+    },
+    {
+      "path": "server/src/routes/v1/help.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a17f3b51dc0c91200e8986b12785bfaadd8bb0c",
+      "size": 220,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6a17f3b51dc0c91200e8986b12785bfaadd8bb0c"
+    },
+    {
+      "path": "server/src/routes/v1/job.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f4da4080903c6ad1755fe15f450ee1d20b44239",
+      "size": 1004,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/4f4da4080903c6ad1755fe15f450ee1d20b44239"
+    },
+    {
+      "path": "server/src/routes/v1/log.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a371c283cb76691426dca1e0991bbc7a4f7f97c",
+      "size": 278,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1a371c283cb76691426dca1e0991bbc7a4f7f97c"
+    },
+    {
+      "path": "server/src/routes/v1/login.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c7197e89eb1e6e2885e46ea43b4fe4f0b801128",
+      "size": 969,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1c7197e89eb1e6e2885e46ea43b4fe4f0b801128"
+    },
+    {
+      "path": "server/src/routes/v1/profile.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84c628828ed3d8fe5f04e22160ab42b37e9a4f74",
+      "size": 282,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/84c628828ed3d8fe5f04e22160ab42b37e9a4f74"
+    },
+    {
+      "path": "server/src/routes/v1/query.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2d6e37a7d3e086d2d3cb38eed00435d1c69a325",
+      "size": 226,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/f2d6e37a7d3e086d2d3cb38eed00435d1c69a325"
+    },
+    {
+      "path": "server/src/routes/v1/repository.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c848e83ec54417443c80c3c273c9183902f41ec1",
+      "size": 837,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c848e83ec54417443c80c3c273c9183902f41ec1"
+    },
+    {
+      "path": "server/src/routes/v1/settings.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "044c84639a0a4309f7d224605011d05776f2bbfd",
+      "size": 476,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/044c84639a0a4309f7d224605011d05776f2bbfd"
+    },
+    {
+      "path": "server/src/routes/v1/ssh.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a71d06d9509b0b4d7c8fa46deba8fd99a38cf754",
+      "size": 304,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a71d06d9509b0b4d7c8fa46deba8fd99a38cf754"
+    },
+    {
+      "path": "server/src/routes/v1/token.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62b524102647224f09cc2fe8538c258c96dd1ac5",
+      "size": 220,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/62b524102647224f09cc2fe8538c258c96dd1ac5"
+    },
+    {
+      "path": "server/src/routes/v1/user.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84e7dd38409a2d37baf34c655ced09a8be361c21",
+      "size": 503,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/84e7dd38409a2d37baf34c655ced09a8be361c21"
+    },
+    {
+      "path": "server/src/routes/v2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4f8649f768b6502620c2aa73c4513886cd388105",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/4f8649f768b6502620c2aa73c4513886cd388105"
+    },
+    {
+      "path": "server/src/routes/v2/app.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80f9f5180be1d33a787803ee86f6da2083c24114",
+      "size": 301,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/80f9f5180be1d33a787803ee86f6da2083c24114"
+    },
+    {
+      "path": "server/src/routes/v2/awx.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d3565139a5f27bfc925d2167d38e4d1801eddad",
+      "size": 572,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/2d3565139a5f27bfc925d2167d38e4d1801eddad"
+    },
+    {
+      "path": "server/src/routes/v2/backup.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c396392cf8e7690986e1c4b5853341b8787b04f0",
+      "size": 820,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c396392cf8e7690986e1c4b5853341b8787b04f0"
+    },
+    {
+      "path": "server/src/routes/v2/config.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b0cf22ede135094f78d222315d14025759bca1f",
+      "size": 962,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/0b0cf22ede135094f78d222315d14025759bca1f"
+    },
+    {
+      "path": "server/src/routes/v2/credential.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83234fcf13d52a49ee5bd4fda5bcec6a5d3538d9",
+      "size": 626,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/83234fcf13d52a49ee5bd4fda5bcec6a5d3538d9"
+    },
+    {
+      "path": "server/src/routes/v2/expression.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc06c9227d4fa5e59de184642b536e20e93728ca",
+      "size": 252,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/bc06c9227d4fa5e59de184642b536e20e93728ca"
+    },
+    {
+      "path": "server/src/routes/v2/group.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c57037deafa139af43cc3280d74a109b0602edf2",
+      "size": 509,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c57037deafa139af43cc3280d74a109b0602edf2"
+    },
+    {
+      "path": "server/src/routes/v2/help.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c79d5a30aa1e04cfc08863461e3017a7586d7de2",
+      "size": 212,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c79d5a30aa1e04cfc08863461e3017a7586d7de2"
+    },
+    {
+      "path": "server/src/routes/v2/job.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3afb20531b7c36ef3d92c5ac02a957fcef17bb10",
+      "size": 1079,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3afb20531b7c36ef3d92c5ac02a957fcef17bb10"
+    },
+    {
+      "path": "server/src/routes/v2/knownhosts.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88cd53db46191e4db545120ba4f96ed63f39aa81",
+      "size": 333,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/88cd53db46191e4db545120ba4f96ed63f39aa81"
+    },
+    {
+      "path": "server/src/routes/v2/ldap.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd7e1af6debba7f9aeada55e9e5b45b44d1fba60",
+      "size": 324,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/cd7e1af6debba7f9aeada55e9e5b45b44d1fba60"
+    },
+    {
+      "path": "server/src/routes/v2/lock.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ec052890691dc68a212e01c0167474d066df004",
+      "size": 304,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3ec052890691dc68a212e01c0167474d066df004"
+    },
+    {
+      "path": "server/src/routes/v2/log.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28876c9795bf18112683a958f2897d9ca63176d8",
+      "size": 278,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/28876c9795bf18112683a958f2897d9ca63176d8"
+    },
+    {
+      "path": "server/src/routes/v2/login.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20566b28d832e3357bd6952a329e05ed0a09ccdb",
+      "size": 969,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/20566b28d832e3357bd6952a329e05ed0a09ccdb"
+    },
+    {
+      "path": "server/src/routes/v2/oauth2.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "612e90a4ee60acb2605a427adc8c34225ac1d1d6",
+      "size": 584,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/612e90a4ee60acb2605a427adc8c34225ac1d1d6"
+    },
+    {
+      "path": "server/src/routes/v2/profile.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49af7d044712118a2c2a83ce516e973e581f9357",
+      "size": 282,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/49af7d044712118a2c2a83ce516e973e581f9357"
+    },
+    {
+      "path": "server/src/routes/v2/query.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6a5f9421248358d84c27bddaf480a144403ea57",
+      "size": 226,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/b6a5f9421248358d84c27bddaf480a144403ea57"
+    },
+    {
+      "path": "server/src/routes/v2/repository.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "570294d4d11037c554f41a6aac3b53771085f59f",
+      "size": 837,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/570294d4d11037c554f41a6aac3b53771085f59f"
+    },
+    {
+      "path": "server/src/routes/v2/schedule.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b7251efb5dc9a86da7b72707f3896495f565906",
+      "size": 629,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/6b7251efb5dc9a86da7b72707f3896495f565906"
+    },
+    {
+      "path": "server/src/routes/v2/schema.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1f31679b95d5e98d6bc0641d6214e2c35dc8429",
+      "size": 310,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e1f31679b95d5e98d6bc0641d6214e2c35dc8429"
+    },
+    {
+      "path": "server/src/routes/v2/settings.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56834f80b40af4ffb5299c93626a6fc7946e831f",
+      "size": 476,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/56834f80b40af4ffb5299c93626a6fc7946e831f"
+    },
+    {
+      "path": "server/src/routes/v2/ssh.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "422a3167dfcdffc1b9db535a390cd57fb983e4c8",
+      "size": 304,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/422a3167dfcdffc1b9db535a390cd57fb983e4c8"
+    },
+    {
+      "path": "server/src/routes/v2/stored-jobs.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5e8184cfd4fbad6fbf65fd5f231f38822fba9f2",
+      "size": 595,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/c5e8184cfd4fbad6fbf65fd5f231f38822fba9f2"
+    },
+    {
+      "path": "server/src/routes/v2/token.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84c161b248bab10fc4af985bd22d0be5bac97faa",
+      "size": 220,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/84c161b248bab10fc4af985bd22d0be5bac97faa"
+    },
+    {
+      "path": "server/src/routes/v2/user.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9b1dedc00f74cfbdd0c493d33d4c34fd16ba552",
+      "size": 503,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/a9b1dedc00f74cfbdd0c493d33d4c34fd16ba552"
+    },
+    {
+      "path": "server/src/routes/v2/version.routes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e41dc8acba7028b3c03a4de996d848ad4b0562e0",
+      "size": 229,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/e41dc8acba7028b3c03a4de996d848ad4b0562e0"
+    },
+    {
+      "path": "server/src/services",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4a2f347f51a717a4fb6725b282b8f6b0ecfe73d8",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/4a2f347f51a717a4fb6725b282b8f6b0ecfe73d8"
+    },
+    {
+      "path": "server/src/services/cron.service.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33591a0e5fced46c64c1d54647645d64e77c9673",
+      "size": 15243,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/33591a0e5fced46c64c1d54647645d64e77c9673"
+    },
+    {
+      "path": "server/src/swagger_v1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3efab1e377abc57bd57152d605bbe6c99b0d56b3",
+      "size": 108531,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3efab1e377abc57bd57152d605bbe6c99b0d56b3"
+    },
+    {
+      "path": "server/src/swagger_v2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24486b3503e1e376e6481198521e063af2c7f230",
+      "size": 59944,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/24486b3503e1e376e6481198521e063af2c7f230"
+    },
+    {
+      "path": "server/src/templates",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d96555c2c28561347e8ad70479c396e2d3853f50",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/d96555c2c28561347e8ad70479c396e2d3853f50"
+    },
+    {
+      "path": "server/src/templates/approval.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa5043309bce48e2c6a994a6ba73cac82730cea9",
+      "size": 14301,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/fa5043309bce48e2c6a994a6ba73cac82730cea9"
+    },
+    {
+      "path": "server/src/templates/jobevent.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d11fda3ea399b8c6180014c2f9b7fe0f5697e9e",
+      "size": 15203,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8d11fda3ea399b8c6180014c2f9b7fe0f5697e9e"
+    },
+    {
+      "path": "server/src/templates/jobstatus.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf9b22f363435ee96bf4a3eeee24af84eed93baa",
+      "size": 15187,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/cf9b22f363435ee96bf4a3eeee24af84eed93baa"
+    },
+    {
+      "path": "server/templates",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7b45155f00cefc12bf1886a5a45973df5619377d",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/7b45155f00cefc12bf1886a5a45973df5619377d"
+    },
+    {
+      "path": "server/templates/cert.pem.template",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d7f51c6bbdfda930af20bedede12745abf3418f",
+      "size": 1354,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/1d7f51c6bbdfda930af20bedede12745abf3418f"
+    },
+    {
+      "path": "server/templates/config.yaml.template",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c12859cbffec766e215da171d2558d8f04adf23",
+      "size": 439,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/3c12859cbffec766e215da171d2558d8f04adf23"
+    },
+    {
+      "path": "server/templates/forms.template",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b616670f5c7f552fa78a0c0029768b6054fe521a",
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/trees/b616670f5c7f552fa78a0c0029768b6054fe521a"
+    },
+    {
+      "path": "server/templates/forms.template/examples.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8acaa78e3a899f48b1170018214bb4c42e0fdf45",
+      "size": 267,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/8acaa78e3a899f48b1170018214bb4c42e0fdf45"
+    },
+    {
+      "path": "server/templates/key.pem.template",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93f34acd2d53736d1331a68f01fac3e9677923d3",
+      "size": 1704,
+      "url": "https://api.github.com/repos/ansibleforms/ansibleforms/git/blobs/93f34acd2d53736d1331a68f01fac3e9677923d3"
+    }
+  ],
+  "truncated": false
+}

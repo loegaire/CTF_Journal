@@ -1,0 +1,1 @@
+{"id":"A05","record":"Spectral register","specification":"These are the traces of M^k for k=1..12, where M is a 12\u00d712 matrix over F65537 with twelve distinct eigenvalues in [1,19999]. Return eigenvalues sorted numerically.","observations":{"p":65537,"traces":[63915,43282,12755,33389,57201,49336,18770,34949,46947,45614,50326,27380]}}

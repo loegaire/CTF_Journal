@@ -1,0 +1,141 @@
+{
+ "archive_sha256": "a877c93d076eeac77fb2c92cda8314fbe09d8307c3ceb247c134f2c6ffb701ad",
+ "size": 491,
+ "calibration": [
+  {
+   "nibble": 11,
+   "samples": [
+    99,
+    100,
+    101
+   ]
+  },
+  {
+   "nibble": 6,
+   "samples": [
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "nibble": 7,
+   "samples": [
+    175,
+    176,
+    177
+   ]
+  },
+  {
+   "nibble": 15,
+   "samples": [
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "nibble": 0,
+   "samples": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "nibble": 14,
+   "samples": [
+    231,
+    232,
+    233
+   ]
+  },
+  {
+   "nibble": 2,
+   "samples": [
+    155,
+    156,
+    157
+   ]
+  },
+  {
+   "nibble": 9,
+   "samples": [
+    223,
+    224,
+    225
+   ]
+  },
+  {
+   "nibble": 1,
+   "samples": [
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "nibble": 3,
+   "samples": [
+    139,
+    140,
+    141
+   ]
+  },
+  {
+   "nibble": 8,
+   "samples": [
+    219,
+    220,
+    221
+   ]
+  },
+  {
+   "nibble": 4,
+   "samples": [
+    131,
+    132,
+    133
+   ]
+  },
+  {
+   "nibble": 5,
+   "samples": [
+    187,
+    188,
+    189
+   ]
+  },
+  {
+   "nibble": 13,
+   "samples": [
+    215,
+    216,
+    217
+   ]
+  },
+  {
+   "nibble": 10,
+   "samples": [
+    115,
+    116,
+    117
+   ]
+  },
+  {
+   "nibble": 12,
+   "samples": [
+    39,
+    40,
+    41
+   ]
+  }
+ ],
+ "row_left_shifts": [
+  261,
+  86,
+  168
+ ],
+ "width": 400,
+ "height": 3
+}

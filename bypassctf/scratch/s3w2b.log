@@ -1,0 +1,424 @@
+{
+ "text": "Enter game text | Rule 28 | Show Morse Reference | Rule 27 | Rule 26 | Rule 25 | Rule 24 | Rule 23 | Rule 22 | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z | Sacrificed permanently: N & R | Rule 21 | Open target video | Rule 20 | Rule 19 | Rule 18 | Rule 17 | Rule 16 | Rule 15 | Rule 14 | CENTRO | Rule 13 | Rule 12 | Rule 11 | ? | ? | ? | ? | ? | Play NYT Wordle | Synced with today's NYT Wordle | Rule 10 | Rule 9 | Rule 8 | Rule 7 | Rule 6 | Rule 5 | Rule 4 | Rule 3 | Rule 2 | Rule 1",
+ "value": "131--00:46---#c1d2df-9996-https://www.youtube.com/watch?v=xvFZjo5PgG0&t=4s-Qxf7#\u20beJulyHeVeVIIPxxhkj guilt\ud83c\udf16 italy\ud83d\udc1b\ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83c\udfcb\ufe0f\u200d\u2642\ufe0fi love jasuskixd",
+ "rules": [
+  {
+   "id": "Rule 28",
+   "passed": false,
+   "body": "Rule 28 | Show Morse Reference",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 27",
+   "passed": true,
+   "body": "Rule 27",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 26",
+   "passed": true,
+   "body": "Rule 26",
+   "imgs": [
+    "rule-prompt-img",
+    "clock-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 25",
+   "passed": true,
+   "body": "Rule 25",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 24",
+   "passed": true,
+   "body": "Rule 24",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 23",
+   "passed": true,
+   "body": "Rule 23",
+   "imgs": [
+    "rule-prompt-img",
+    "hex-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 22",
+   "passed": true,
+   "body": "Rule 22 | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z | Sacrificed permanently: N & R",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 21",
+   "passed": true,
+   "body": "Rule 21 | Open target video",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 20",
+   "passed": true,
+   "body": "Rule 20",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 19",
+   "passed": true,
+   "body": "Rule 19",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 18",
+   "passed": true,
+   "body": "Rule 18",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 17",
+   "passed": true,
+   "body": "Rule 17",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 16",
+   "passed": true,
+   "body": "Rule 16",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 15",
+   "passed": true,
+   "body": "Rule 15",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 14",
+   "passed": true,
+   "body": "Rule 14 | CENTRO",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 13",
+   "passed": true,
+   "body": "Rule 13",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 12",
+   "passed": true,
+   "body": "Rule 12",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 11",
+   "passed": true,
+   "body": "Rule 11 | ? | ? | ? | ? | ? | Play NYT Wordle | Synced with today's NYT Wordle",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 10",
+   "passed": true,
+   "body": "Rule 10",
+   "imgs": [
+    "rule-prompt-img",
+    "captcha-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 9",
+   "passed": true,
+   "body": "Rule 9",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 8",
+   "passed": true,
+   "body": "Rule 8",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 7",
+   "passed": true,
+   "body": "Rule 7",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 6",
+   "passed": true,
+   "body": "Rule 6",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 5",
+   "passed": true,
+   "body": "Rule 5",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 4",
+   "passed": true,
+   "body": "Rule 4",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 3",
+   "passed": true,
+   "body": "Rule 3",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 2",
+   "passed": true,
+   "body": "Rule 2",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 1",
+   "passed": true,
+   "body": "Rule 1",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  }
+ ],
+ "buttons": [
+  {
+   "t": "Show Morse Reference",
+   "cls": "pill-copy-btn",
+   "disabled": false
+  },
+  {
+   "t": "A",
+   "cls": "sacrifice-key ",
+   "disabled": true
+  },
+  {
+   "t": "B",
+   "cls": "sacrifice-key ",
+   "disabled": true
+  },
+  {
+   "t": "C",
+   "cls": "
+SAVED: [{"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_02_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_03_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_04_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_05_clock-img.png", "cls": "clock-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_06_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_07_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_08_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_09_hex-img.png", "cls": "hex-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_10_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_11_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_12_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_13_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_14_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_15_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_16_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_17_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_18_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_19_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_20_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_21_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_22_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_24_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_25_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_26_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_27_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_28_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_29_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_30_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_31_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_46_32_rule-prompt-img.png", "cls": "rule-prompt-img"}]
+[20:25:05] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:25:05] UNHANDLED rule — waiting
+[20:25:12] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:25:12] UNHANDLED rule — waiting
+[20:25:19] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:25:19] UNHANDLED rule — waiting
+[20:25:26] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:25:26] UNHANDLED rule — waiting
+[20:25:34] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:25:34] UNHANDLED rule — waiting
+[20:25:41] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:25:41] UNHANDLED rule — waiting
+[20:25:48] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:25:48] UNHANDLED rule — waiting
+[20:25:55] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:25:55] UNHANDLED rule — waiting
+[20:26:03] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:26:03] UNHANDLED rule — waiting
+[20:26:10] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:26:10] UNHANDLED rule — waiting
+[20:26:17] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:26:17] UNHANDLED rule — waiting
+[20:26:24] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:26:24] UNHANDLED rule — waiting
+[20:26:32] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:26:32] UNHANDLED rule — waiting
+[20:26:39] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:26:39] UNHANDLED rule — waiting
+[20:26:46] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:26:46] UNHANDLED rule — waiting
+[20:26:53] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:26:53] UNHANDLED rule — waiting
+[20:27:01] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:27:01] UNHANDLED rule — waiting
+[20:27:08] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:27:08] UNHANDLED rule — waiting
+[20:27:15] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:27:15] UNHANDLED rule — waiting
+[20:27:22] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:27:22] UNHANDLED rule — waiting
+[20:27:30] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:27:30] UNHANDLED rule — waiting
+[20:27:37] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:27:37] UNHANDLED rule — waiting
+[20:27:44] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:27:44] UNHANDLED rule — waiting
+[20:27:51] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:27:51] UNHANDLED rule — waiting
+[20:27:58] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:27:58] UNHANDLED rule — waiting
+[20:28:06] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:28:06] UNHANDLED rule — waiting
+[20:28:13] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:28:13] UNHANDLED rule — waiting
+[20:28:20] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:28:20] UNHANDLED rule — waiting
+[20:28:27] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:28:27] UNHANDLED rule — waiting
+[20:28:35] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:28:35] UNHANDLED rule — waiting
+[20:28:42] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:28:42] UNHANDLED rule — waiting
+[20:28:49] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:28:49] UNHANDLED rule — waiting
+[20:28:56] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:28:56] UNHANDLED rule — waiting
+[20:29:04] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:29:04] UNHANDLED rule — waiting
+[20:29:11] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:29:11] UNHANDLED rule — waiting
+[20:29:18] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:29:18] UNHANDLED rule — waiting
+[20:29:25] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:29:25] UNHANDLED rule — waiting
+[20:29:33] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:29:33] UNHANDLED rule — waiting
+[20:29:40] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:29:40] UNHANDLED rule — waiting
+[20:29:47] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:29:47] UNHANDLED rule — waiting
+[20:29:54] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:29:54] UNHANDLED rule — waiting
+[20:30:02] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:30:02] UNHANDLED rule — waiting
+[20:30:09] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:30:09] UNHANDLED rule — waiting
+[20:30:16] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:30:16] UNHANDLED rule — waiting
+[20:30:23] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:30:23] UNHANDLED rule — waiting
+[20:30:31] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:30:31] UNHANDLED rule — waiting
+[20:30:38] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:30:38] UNHANDLED rule — waiting
+[20:30:45] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:30:45] UNHANDLED rule — waiting
+[20:30:52] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:30:52] UNHANDLED rule — waiting
+[20:31:00] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:31:00] UNHANDLED rule — waiting
+[20:31:07] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:31:07] UNHANDLED rule — waiting
+[20:31:14] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:31:14] UNHANDLED rule — waiting
+[20:31:21] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:31:21] UNHANDLED rule — waiting
+[20:31:28] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:31:28] UNHANDLED rule — waiting
+[20:31:36] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:31:36] UNHANDLED rule — waiting
+[20:31:43] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:31:43] UNHANDLED rule — waiting
+[20:31:50] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:31:50] UNHANDLED rule — waiting
+[20:31:58] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:31:58] UNHANDLED rule — waiting
+[20:32:05] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:32:05] UNHANDLED rule — waiting
+[20:32:12] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:32:12] UNHANDLED rule — waiting
+[20:32:19] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:32:19] UNHANDLED rule — waiting
+[20:32:27] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:32:27] UNHANDLED rule — waiting
+[20:32:34] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:32:34] UNHANDLED rule — waiting
+[20:32:41] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:32:41] UNHANDLED rule — waiting
+[20:32:48] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:32:48] UNHANDLED rule — waiting
+[20:32:55] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:32:55] UNHANDLED rule — waiting
+[20:33:03] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:33:03] UNHANDLED rule — waiting
+[20:33:10] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:33:10] UNHANDLED rule — waiting
+[20:33:17] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:33:17] UNHANDLED rule — waiting
+[20:33:24] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:33:24] UNHANDLED rule — waiting
+[20:33:32] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:33:32] UNHANDLED rule — waiting
+[20:33:39] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:33:39] UNHANDLED rule — waiting

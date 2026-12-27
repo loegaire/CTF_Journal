@@ -1,0 +1,30 @@
+SystemUptimeMs: 17877
+Process: unknown
+Build: google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.043/12960925:userdebug/dev-keys
+System-App: true
+Uptime-Millis: 17871
+Loop-Violation-Number: 3
+Duration-Millis: 5
+
+android.os.strictmode.DiskWriteViolation
+	at android.os.StrictMode$AndroidBlockGuardPolicy.onWriteToDisk(StrictMode.java:1639)
+	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:272)
+	at libcore.io.IoBridge.open(IoBridge.java:560)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:259)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:208)
+	at android.util.AtomicFile.startWrite(AtomicFile.java:150)
+	at android.util.AtomicFile.startWrite(AtomicFile.java:126)
+	at com.android.server.input.PersistentDataStore$Injector.startWrite(PersistentDataStore.java:603)
+	at com.android.server.input.PersistentDataStore.save(PersistentDataStore.java:272)
+	at com.android.server.input.PersistentDataStore.saveIfNeeded(PersistentDataStore.java:97)
+	at com.android.server.input.KeyboardLayoutManager.onInputDeviceChangedInternal(KeyboardLayoutManager.java:250)
+	at com.android.server.input.KeyboardLayoutManager.onInputDeviceAdded(KeyboardLayoutManager.java:177)
+	at com.android.server.input.KeyboardLayoutManager.handleMessage(KeyboardLayoutManager.java:1023)
+	at com.android.server.input.KeyboardLayoutManager.$r8$lambda$y-LzIDNoOFY2WLN0_gSck9p-JRA(KeyboardLayoutManager.java:0)
+	at com.android.server.input.KeyboardLayoutManager$$ExternalSyntheticLambda4.handleMessage(R8$$SyntheticClass:0)
+	at android.os.Handler.dispatchMessage(Handler.java:103)
+	at android.os.Looper.loopOnce(Looper.java:232)
+	at android.os.Looper.loop(Looper.java:317)
+	at android.os.HandlerThread.run(HandlerThread.java:85)
+	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+

@@ -1,0 +1,528 @@
+{
+ "text": "Enter game text | Rule 28 | Show Morse Reference | Rule 27 | Rule 26 | Rule 25 | Rule 24 | Rule 23 | Rule 22 | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z | Sacrificed permanently: N & R | Rule 21 | Open target video | Rule 20 | Rule 19 | Rule 18 | Rule 17 | Rule 16 | Rule 15 | Rule 14 | CENTRO | Rule 13 | Rule 12 | Rule 11 | ? | ? | ? | ? | ? | Play NYT Wordle | Synced with today's NYT Wordle | Rule 10 | Rule 9 | Rule 8 | Rule 7 | Rule 6 | Rule 5 | Rule 4 | Rule 3 | Rule 2 | Rule 1",
+ "value": "131--00:46---#c1d2df-9996-https://www.youtube.com/watch?v=xvFZjo5PgG0&t=4s-Qxf7#\u20beJulyHeVeVIIPxxhkj guilt\ud83c\udf16 italy\ud83d\udc1b\ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83c\udfcb\ufe0f\u200d\u2642\ufe0fi love jasuskixd",
+ "rules": [
+  {
+   "id": "Rule 28",
+   "passed": false,
+   "body": "Rule 28 | Show Morse Reference",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 27",
+   "passed": true,
+   "body": "Rule 27",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 26",
+   "passed": true,
+   "body": "Rule 26",
+   "imgs": [
+    "rule-prompt-img",
+    "clock-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 25",
+   "passed": true,
+   "body": "Rule 25",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 24",
+   "passed": true,
+   "body": "Rule 24",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 23",
+   "passed": true,
+   "body": "Rule 23",
+   "imgs": [
+    "rule-prompt-img",
+    "hex-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 22",
+   "passed": true,
+   "body": "Rule 22 | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z | Sacrificed permanently: N & R",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 21",
+   "passed": true,
+   "body": "Rule 21 | Open target video",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 20",
+   "passed": true,
+   "body": "Rule 20",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 19",
+   "passed": true,
+   "body": "Rule 19",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 18",
+   "passed": true,
+   "body": "Rule 18",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 17",
+   "passed": true,
+   "body": "Rule 17",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 16",
+   "passed": true,
+   "body": "Rule 16",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 15",
+   "passed": true,
+   "body": "Rule 15",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 14",
+   "passed": true,
+   "body": "Rule 14 | CENTRO",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 13",
+   "passed": true,
+   "body": "Rule 13",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 12",
+   "passed": true,
+   "body": "Rule 12",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 11",
+   "passed": true,
+   "body": "Rule 11 | ? | ? | ? | ? | ? | Play NYT Wordle | Synced with today's NYT Wordle",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 10",
+   "passed": true,
+   "body": "Rule 10",
+   "imgs": [
+    "rule-prompt-img",
+    "captcha-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 9",
+   "passed": true,
+   "body": "Rule 9",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 8",
+   "passed": true,
+   "body": "Rule 8",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 7",
+   "passed": true,
+   "body": "Rule 7",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 6",
+   "passed": true,
+   "body": "Rule 6",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 5",
+   "passed": true,
+   "body": "Rule 5",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 4",
+   "passed": true,
+   "body": "Rule 4",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 3",
+   "passed": true,
+   "body": "Rule 3",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 2",
+   "passed": true,
+   "body": "Rule 2",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 1",
+   "passed": true,
+   "body": "Rule 1",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  }
+ ],
+ "buttons": [
+  {
+   "t": "Show Morse Reference",
+   "cls": "pill-copy-btn",
+   "disabled": false
+  },
+  {
+   "t": "A",
+   "cls": "sacrifice-key ",
+   "disabled": true
+  },
+  {
+   "t": "B",
+   "cls": "sacrifice-key ",
+   "disabled": true
+  },
+  {
+   "t": "C",
+   "cls": "
+SAVED: [{"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_02_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_03_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_04_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_05_clock-img.png", "cls": "clock-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_06_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_07_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_08_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_09_hex-img.png", "cls": "hex-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_10_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_11_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_12_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_13_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_14_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_15_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_16_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_17_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_18_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_19_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_20_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_21_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_22_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_24_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_25_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_26_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_27_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_28_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_29_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_30_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_31_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_45_32_rule-prompt-img.png", "cls": "rule-prompt-img"}]
+[20:44:59] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:00] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:00] rule attempt failed
+[20:45:02] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:02] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:02] rule attempt failed
+[20:45:04] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:04] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:04] rule attempt failed
+[20:45:05] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:06] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:06] rule attempt failed
+[20:45:07] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:08] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:08] rule attempt failed
+[20:45:09] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:10] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:10] rule attempt failed
+[20:45:11] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:12] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:12] rule attempt failed
+[20:45:13] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:13] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:13] rule attempt failed
+[20:45:15] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:15] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:15] rule attempt failed
+[20:45:16] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:17] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:17] rule attempt failed
+[20:45:18] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:19] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:19] rule attempt failed
+[20:45:20] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:21] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:21] rule attempt failed
+[20:45:22] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:23] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:23] rule attempt failed
+[20:45:24] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:25] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:25] rule attempt failed
+[20:45:26] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:26] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:26] rule attempt failed
+[20:45:28] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:28] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:28] rule attempt failed
+[20:45:29] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:30] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:30] rule attempt failed
+[20:45:31] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:32] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:32] rule attempt failed
+[20:45:33] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:34] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:34] rule attempt failed
+[20:45:35] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:36] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:36] rule attempt failed
+[20:45:37] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:38] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:38] rule attempt failed
+[20:45:39] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:40] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:40] rule attempt failed
+[20:45:41] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:42] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:42] rule attempt failed
+[20:45:43] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:44] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:44] rule attempt failed
+[20:45:45] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:45] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:45] rule attempt failed
+[20:45:47] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:47] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:47] rule attempt failed
+[20:45:48] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:49] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:49] rule attempt failed
+[20:45:50] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:51] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:51] rule attempt failed
+[20:45:52] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:53] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:53] rule attempt failed
+[20:45:54] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:55] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:55] rule attempt failed
+[20:45:56] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:56] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:56] rule attempt failed
+[20:45:58] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:45:58] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:45:58] rule attempt failed
+[20:46:00] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:00] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:00] rule attempt failed
+[20:46:01] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:02] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:02] rule attempt failed
+[20:46:03] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:04] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:04] rule attempt failed
+[20:46:05] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:06] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:06] rule attempt failed
+[20:46:07] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:08] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:08] rule attempt failed
+[20:46:09] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:10] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:10] rule attempt failed
+[20:46:11] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:12] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:12] rule attempt failed
+[20:46:13] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:14] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:14] rule attempt failed
+[20:46:15] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:15] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:15] rule attempt failed
+[20:46:17] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:17] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:17] rule attempt failed
+[20:46:19] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:19] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:19] rule attempt failed
+[20:46:20] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:21] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:21] rule attempt failed
+[20:46:22] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:23] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:23] rule attempt failed
+[20:46:24] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:25] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:25] rule attempt failed
+[20:46:26] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:26] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:26] rule attempt failed
+[20:46:28] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:28] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:28] rule attempt failed
+[20:46:29] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:30] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:30] rule attempt failed
+[20:46:31] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:32] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:32] rule attempt failed
+[20:46:33] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:34] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:34] rule attempt failed
+[20:46:35] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:36] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:36] rule attempt failed
+[20:46:37] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:38] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:38] rule attempt failed
+[20:46:39] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:40] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:40] rule attempt failed
+[20:46:41] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:41] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:41] rule attempt failed
+[20:46:43] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:43] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:43] rule attempt failed
+[20:46:45] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:45] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:45] rule attempt failed
+[20:46:46] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:47] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:47] rule attempt failed
+[20:46:48] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:49] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:49] rule attempt failed
+[20:46:50] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:51] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:51] rule attempt failed
+[20:46:52] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:52] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:52] rule attempt failed
+[20:46:54] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:54] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:54] rule attempt failed
+[20:46:55] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:56] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:56] rule attempt failed
+[20:46:57] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:46:58] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:46:58] rule attempt failed
+[20:46:59] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:47:00] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:47:00] rule attempt failed
+[20:47:01] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:47:02] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:47:02] rule attempt failed
+[20:47:03] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:47:03] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:47:03] rule attempt failed
+[20:47:05] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:47:05] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:47:05] rule attempt failed
+[20:47:07] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:47:07] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:47:07] rule attempt failed
+[20:47:09] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:47:09] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:47:09] rule attempt failed
+[20:47:10] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:47:11] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:47:11] rule attempt failed
+[20:47:12] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:47:13] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:47:13] rule attempt failed
+[20:47:14] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+[20:47:15] morse decoded: ATTTTTTTTTMTTTTT?T
+[20:47:15] rule attempt failed
+[20:47:16] Rule 28: 'Listen to the Morse code audio and include the 4-letter word.'
+Traceback (most recent call last):
+  File "/home/thinh/ctf/bypassctf/scratch/s3w2.py", line 479, in <module>
+    asyncio.run(main(int(sys.argv[1]) if len(sys.argv) > 1 else 50))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/thinh/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/asyncio/runners.py", line 205, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/home/thinh/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/asyncio/runners.py", line 128, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/thinh/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/asyncio/base_events.py", line 720, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/thinh/ctf/bypassctf/scratch/s3w2.py", line 463, in main
+    r = await handle_rule(page, ta, num, instr, val)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/thinh/ctf/bypassctf/scratch/s3w2.py", line 240, in handle_rule
+    word = decode_morse_wav(fn)
+  File "/home/thinh/ctf/bypassctf/scratch/s3w2.py", line 177, in decode_morse_wav
+    w = wave.open(path, 'rb')
+  File "/home/thinh/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/wave.py", line 661, in open
+    return Wave_read(f)
+  File "/home/thinh/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/wave.py", line 286, in __init__
+    self.initfp(f)
+    ~~~~~~~~~~~^^^
+  File "/home/thinh/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/wave.py", line 253, in initfp
+    raise Error('file does not start with RIFF id')
+wave.Error: file does not start with RIFF id

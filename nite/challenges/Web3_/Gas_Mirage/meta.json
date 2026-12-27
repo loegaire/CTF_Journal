@@ -1,0 +1,16 @@
+{
+  "id": 41,
+  "name": "Gas Mirage",
+  "category": "Web3",
+  "value": 50,
+  "description": "The meter never lies...........Or does it?<br>\nA machine of 283 bytes.<br>\nSomewhere between input and execution lies a path that was never meant to be found by a mere mortal.<br>\nFind the offering it accepts: a single transaction, its calldata and its gas limit.<br>\nThe machine must succeed, its inner voice must return, and its outer shell must reach STOP.<br>\n\n<p style=\"color: #ffcc00;\">Author: Phoenix</p>\n",
+  "connection_info": null,
+  "files": [
+    "/files/5a0d3acead8e4bd4783f8fe487c7ca49/handout.zip?token=eyJ1c2VyX2lkIjoyMDIwLCJ0ZWFtX2lkIjo1NTYsImZpbGVfaWQiOjIzfQ.axvumw.bO4H9sHCd1MLdvKuTPh8Mgg7CHk"
+  ],
+  "tags": [
+    "Web3"
+  ],
+  "hints": [],
+  "solves": 90
+}

@@ -1,0 +1,14 @@
+{
+  "id": 24,
+  "name": "rosetta iii",
+  "category": "DFIR",
+  "value": 368,
+  "description": "The automount exploit delivered a second application bundle alongside the encryption payload. Once executed, the implant performed reconnaissance, exfiltrated encrypted data, established persistence and hijacked DNS resolution, but not every persistence mechanism on the system is what it appears to be. Reverse engineer this and analyze. Find:<br>\n\n<ul>\n  <li>AES key used to encrypt exfiltrated data</li>\n  <li>Full path of the file used to hijack DNS resolution</li>\n  <li>Exfiltration endpoint (IP:port)</li>\n  <li>Actual creation time of the timestompped app bundle</li>\n  <li>LaunchAgent label of the decoy persistence mechanism</li>\n</ul>\n\nFlag format: <code>nite{key_SOME/EXAMPLE/Path/1_IP:port_epoch_decoyLabel}</code><br>\n\nExample: <code>nite{SomeExfilKeyHere1234567890!!_/x/y/z_10.0.0.1:1337_1700000000_coom.aapl.fakeservice}</code><br>\n\n<p style=\"color: #ffcc00;\">Author: pin3apple07</p>\n",
+  "connection_info": null,
+  "files": [],
+  "tags": [
+    "DFIR"
+  ],
+  "hints": [],
+  "solves": 16
+}

@@ -1,0 +1,19 @@
+paths 44142 workers 48
+progress 3000/44142 51.3s hits=0 errs=0
+progress 6000/44142 115.8s hits=0 errs=7
+progress 9000/44142 203.5s hits=0 errs=12
+progress 12000/44142 304.6s hits=0 errs=15
+progress 15000/44142 405.3s hits=0 errs=22
+progress 18000/44142 575.0s hits=0 errs=31
+progress 21000/44142 783.2s hits=0 errs=44
+progress 24000/44142 894.3s hits=0 errs=47
+progress 27000/44142 1062.7s hits=0 errs=52
+HIT 405 /api/login b'<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>\n'
+progress 30000/44142 1283.3s hits=1 errs=71
+progress 33000/44142 1478.9s hits=1 errs=74
+HIT 405 /api/probe b'<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>\n'
+HIT 405 /api/register b'<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>\n'
+progress 36000/44142 1684.6s hits=3 errs=81
+progress 39000/44142 1796.1s hits=3 errs=82
+progress 42000/44142 1889.7s hits=3 errs=83
+DONE 44142 hits 3 errs 86 in 1987.5

@@ -1,0 +1,31 @@
+{
+ "record": "Differential Stream",
+ "specification": "The archival transport used independently stored binary frames. Header layout (big-endian) is sequence:u16, previous plaintext CRC32:u32, payload length:u16, plaintext CRC32:u32. The first previous CRC is zero. Each stored byte is plaintext byte XOR the previous plaintext byte (initially zero per frame), XOR `(parent_crc XOR sequence*41)&255`. Discard corrupted replicas using stated lengths and CRCs; require consecutive sequence and parent links, then verify terminal CRC and archive digest.\n\nCanonical answer: the 48 ASCII bytes at zero-based offset 256 in the reconstructed stream.",
+ "observations": [
+  {
+   "name": "blocks/21e1d19f07f5.dat",
+   "base64": "AAAAAAAAAbUfKHpr2+hEpWC1qpvM+JD3KcCIsvBAz+mJ2iN9OmtLQWltOsInacIP1n+atUcfbXWJZGDTyRhioRvLQqTS2Y57/QOFiNP/pU+I2qmUIknPnJZivQ3gRXkDijLxnk/8JNFf15fnDajQMfltbZqntGtYvfTy/TTbfGtPRKqG2sYZbeVNpT4a9S7ZSSs0u009RNKH+K9PjnZ3eo79zTvFEXbJ7ulkXqxKZr5KRbCkSUe8M7jZrEJd7VFtSIWOePGA0ObNiuD7Il3t+No8NWDdlvxpWUGWmWrpm7QMiUIwycVrbmpNb9eJRaWBdqOV0+m8mol+pV4P17qJT5S7QcEGB/ULRbWox3MaZ3gTFQ4ABHJ4Gh5+AW8JFxYEGwMUDxELeAJyAg8ZA2d/BB0QAREeGg5ue39oFSYZeBNP7rq1apuHp0wyrHmKNL1x1bHZqwnA/okFmEYV3LaowWuz6SOjNblXtVM1DiS1ilUrfBYvGc+OMgkYjhws+m2zdFlatITJufZuHSOJz0noKDJixP8LLp0iFX0278a3aiNDcnfa9Oe0+boTy61cGPBWYYPoRW1JrdYOFSHA17eIkcA="
+  },
+  {
+   "name": "blocks/64f327236a81.dat",
+   "base64": "AAEfKHprAGZEUlV+BlxSScayNcYc4PjsPZElSTL6QM6oqVytGrx1yCgrLAv8LJtbX84uvSeLhy3QA4cWYIDKo2jn"
+  },
+  {
+   "name": "blocks/71ae46a956e9.dat",
+   "base64": "AAEfKHprADZEUlV+BlxSScayNcYc4PjsPZElSTL6QM6oqVytGrx1yCgrLAv8LJtbX84uvSfPhy3QA4cWYIDKo2jn"
+  },
+  {
+   "name": "blocks/b7c416f8db2b.dat",
+   "base64": "AAEfKHprAGZEUlV+BlxSScayNcYc4PjsPZElSTL6QM6oqVytGrx1yCgrLAv8LJtbX84uvSfPhy3QA4cWYIDKo2jn"
+  },
+  {
+   "name": "card.json",
+   "json": {
+    "archive_sha256": "4de068640d748ee285c7569055751b7f6d822020aac97a131bdcf6d8be441a04",
+    "size": 491,
+    "block_bytes": 437,
+    "terminal_crc": 1146246526
+   }
+  }
+ ]
+}

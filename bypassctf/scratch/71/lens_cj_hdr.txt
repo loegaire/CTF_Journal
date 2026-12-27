@@ -1,0 +1,35 @@
+HTTP/2 200 
+content-type: text/html; charset=UTF-8
+strict-transport-security: max-age=31536000
+content-security-policy: object-src 'none';base-uri 'self';script-src 'nonce-tp2HLU3SY-ipjvBK1hkDdw' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/cdt1
+cross-origin-opener-policy: same-origin-allow-popups; report-to="gws"
+report-to: {"group":"gws","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/gws/cdt1"}]}
+accept-ch: Sec-CH-Prefers-Color-Scheme
+accept-ch: Downlink
+accept-ch: RTT
+accept-ch: Sec-CH-UA-Form-Factors
+accept-ch: Sec-CH-UA-Platform
+accept-ch: Sec-CH-UA-Platform-Version
+accept-ch: Sec-CH-UA-Full-Version
+accept-ch: Sec-CH-UA-Arch
+accept-ch: Sec-CH-UA-Model
+accept-ch: Sec-CH-UA-Bitness
+accept-ch: Sec-CH-UA-Full-Version-List
+accept-ch: Sec-CH-UA-WoW64
+x-content-type-options: nosniff
+permissions-policy: unload=()
+p3p: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+date: Sun, 27 Dec 2026 09:18:19 GMT
+server: gws
+x-xss-protection: 0
+x-frame-options: SAMEORIGIN
+expires: Sun, 27 Dec 2026 09:18:19 GMT
+cache-control: private
+set-cookie: __Secure-STRP=ABNhA6hSFC8E85YygS3sX3jnUubkzQg4rzkuVYTcQrx8GNcA-F73VfQBdKO2GVYufyk_rJxYjXKvRjwiyxFM1H1hwWXSH1L0Fw; expires=Sun, 27-Dec-2026 09:23:19 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=strict
+set-cookie: SEARCH_SAMESITE=CgQIzqIB; expires=Fri, 25-Jun-2027 09:18:19 GMT; path=/; domain=.google.com; SameSite=strict
+set-cookie: AEC=Aaa9EJqINYg-C9x9qfax7kPgP72x9McsFyb7PDGRi4xiGhhSO9bmSYIzN6c; expires=Fri, 25-Jun-2027 09:18:19 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax
+set-cookie: NID=Cu8BCAESoQEBktb8T8A_GdP3zvrodD2GvfpI1Ir4u0hw58GKM7O3lXqWzsKa8Xxv1AobKR92tsh2HExjllcIxbvLGyJxPqUbUloAjY-7g32x4F9Xq8XLs34LtF4PDyR5Y7_C-gClp-Wn2jOgQkSwhByAgwSCDEDbFUiSmG9x3IQREdeKf_qmHnXjBfA9l9BwF37ROEpVjwCNeqfjs_BAFJHUqh-A_76uuSgBMkUBRtaOH_z3aXuVDZHfoLYV6eGTDXAXQu04nyaQIBn44XybjbZ9knfAV-4B4V2t7rR_xl_nvMWaBZm2iOEECvqsX4n62g4; expires=Mon, 28-Jun-2027 09:18:18 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+accept-ranges: none
+vary: Accept-Encoding
+

@@ -1,0 +1,1 @@
+{"id":"A35","record":"Sparse moment ledger","specification":"A measure on F1009 has exactly seven distinct support points with nonzero weights. Given moments m[k]=sum_j w_j*x_j^k for k=0..13, return sorted [support,weight] pairs.","observations":{"p":1009,"moments":[894,625,952,708,42,555,950,596,112,429,134,710,139,967],"support_size":7}}

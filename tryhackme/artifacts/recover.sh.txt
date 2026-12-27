@@ -1,0 +1,32 @@
+[recover] searching the Cypher Stream for 'creekside_inn'...
+[recover] found creekside_inn.enc (349 bytes)
+[recover] decrypting bundle from the stream...
+[recover] restoring files to creekside_inn... done.
+[recover] creekside_inn's files are back. The Yeti keeps his word.
+#!/bin/bash
+#
+# Cypher Stream file recovery helper.
+#
+# Pulls a household's bundle back out of the stream queue and restores it.
+# Called by the ransom portal's prize vault once a winner is verified.
+#
+# Internal tool, kept simple on purpose. The portal passes the household
+# name straight through. (B.)
+#
+name="$1"
+queue="/opt/cypher-stream/queue"
+enc="${queue}/${name}.enc"
+
+echo "[recover] searching the Cypher Stream for '${name}'..."
+
+if [ -f "$enc" ]; then
+    size=$(stat -c%s "$enc" 2>/dev/null)
+    echo "[recover] found ${name}.enc (${size} bytes)"
+    echo "[recover] decrypting bundle from the stream..."
+    echo "[recover] restoring files to ${name}... done."
+    echo "[recover] ${name}'s files are back. The Yeti keeps his word."
+else
+    echo "[recover] no bundle for '${name}' in the stream."
+    echo "[recover] check the household name and try again."
+fi
+

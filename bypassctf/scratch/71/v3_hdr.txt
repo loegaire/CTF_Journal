@@ -1,0 +1,24 @@
+HTTP/2 303 
+content-type: application/binary
+vary: Origin
+x-frame-options: DENY
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: Mon, 01 Jan 1990 00:00:00 GMT
+date: Sun, 27 Dec 2026 09:28:14 GMT
+location: https://www.google.com/search?vsrid=CKaT0ejmnun2qQEQAhgBIiRmYzNlMzMzMi0xMGRmLTQ0ZWMtOWYwMy1iMmI3OTliZmQ0MTUyggEiAnNkKAFCdAoubGZlLWR1bW15OjdkMTUyNjg3LWFjYjEtNGIzYS04NTM5LTAzMTdjMWY4MWQ3ZRJCCkAvYm5zL3NkL2Jvcmcvc2QvYm5zL2xlbnMtZnJvbnRlbmQtYXBpL3Byb2QubGVucy1mcm9udGVuZC1hcGkvMTA5WgQKAnNkOK-coumi85gD&vsint=CAIqDAoCCAcSAggKGAEgATojChYNAAAAPxUAAAA_HQAAgD8lAACAPzABEOkMGP4EJQAAgD8&udm=26&lns_mode=un&source=lns.web.ukn&vsdim=1641,638&gsessionid=A2xcrX5DWFdZ_N72h51Mn295nKYIZ1aDPlE6yhrczgj4V2NHGRxeZA&lsessionid=ciDzRInf2A8oUeF1TioNRdYw3VbhWTzhyb4hsW7oTjH33JWviha2hw&lns_surface=26&lns_vfs=e&hl=en
+p3p: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+permissions-policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+cross-origin-opener-policy: same-origin
+accept-ch: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+content-security-policy: require-trusted-types-for 'script';report-uri /_/LensWebStandaloneUi/cspreport
+content-security-policy: script-src 'report-sample' 'nonce-AbWLbmgY_gt2KkHc8oWRmg' 'unsafe-inline';object-src 'none';base-uri 'self';report-uri /_/LensWebStandaloneUi/cspreport;worker-src 'self'
+content-security-policy: script-src 'unsafe-inline' 'unsafe-eval' blob: data: 'self' https://apis.google.com https://ssl.gstatic.com https://www.google.com https://www.googletagmanager.com https://www.gstatic.com https://www.google-analytics.com https://www.googleapis.com/appsmarket/v2/installedApps/;report-uri /_/LensWebStandaloneUi/cspreport/allowlist
+content-security-policy-report-only: script-src 'unsafe-inline' 'unsafe-eval' blob: data: https://translate.google.com/translate_a/element.js https://www.gstatic.com/_/mss/boq-one-google/_/ https://www.gstatic.com/og/_/js/ https://apis.google.com/js/api.js https://apis.google.com/js/client.js https://www.googletagmanager.com/gtag/js https://www.google-analytics.com/analytics.js https://www.googletagmanager.com/gtag/destination https://www.gstatic.com/_/mss/boq-lens/_/js/k=boq-lens.LensWebStandaloneUi.en.TZKj4cf8Aow.2018.O/ https://apis.google.com/_/scs/abc-static/_/js/ https://translate.googleapis.com/_/translate_http/_/js/;report-uri /_/LensWebStandaloneUi/cspreport/fine-allowlist
+server: ESF
+content-length: 0
+x-xss-protection: 0
+x-content-type-options: nosniff
+set-cookie: NID=CuQBCAESlgEBktb8T0mGGYtkZhQRrEObG7nYIPrppWFgttkaiJQtyD04otc4SFWnBHeXZ2DxZcKD51VXxvRCcwgRZ7o9O0l512PQKmFmHrCn0R6VKx16_kI98wZvZBmqsZJ_geo8PtdOmF1ZIWGpq9e2F6K1_GaduyAnyGS94RWQSAov9QxonXq6QeUJGeydX9FHz4_miRnfLHT7y9EoATJFAUbWjh_XUhxqiOe3IY0QzCLo301SAlfQynrhpbgn2u89cRPyZx682oLkhacuSsJgLhiQnwncSHVxgeXGmP2PC0-uxy4I; expires=Mon, 28-Jun-2027 09:28:13 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+

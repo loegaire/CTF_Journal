@@ -1,0 +1,4 @@
+paths 8824 workers 24
+progress 3000/8824 136.9s hits=0 errs=3
+progress 6000/8824 309.6s hits=0 errs=9
+DONE 8824 hits 0 errs 1116 in 417.1

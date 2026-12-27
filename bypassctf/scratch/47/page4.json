@@ -1,0 +1,482 @@
+{
+ "note": 4,
+ "description": "The arithmetic bench lost its modulus register. Every correct register test `[a,b,c,result]` satisfies result=(a*b+c) mod an unknown prime in the stated interval; five records are false. Tag calibration gives `(x,tag)` for an unknown invertible affine relabeling of field evaluation points; three pairs are false. Each mirror row contains two unordered polynomial evaluations at the relabeled point. Both polynomials have the indicated degree and distinct leading coefficients. Every corrupted pair has both an incorrect symmetric sum and product modulo the field. Recover the bench calibration, both polynomials and the actual x values of bad rows.\n\nCanonical answer: `prime,gain,bias|` then lexicographically smaller constant-first coefficient vector, `|`, larger vector, `|`, bad evaluation points sorted numerically, comma-separated within vectors.",
+ "evidence": [
+  {
+   "name": "bench.json",
+   "json": {
+    "register_tests": [
+     [
+      240659,
+      202194,
+      7919,
+      55520
+     ],
+     [
+      99677,
+      245586,
+      6478,
+      6927
+     ],
+     [
+      214931,
+      106522,
+      9311,
+      4591
+     ],
+     [
+      205647,
+      154300,
+      39,
+      35438
+     ],
+     [
+      244923,
+      172199,
+      1854,
+      36868
+     ],
+     [
+      169391,
+      143169,
+      1114,
+      43979
+     ],
+     [
+      120987,
+      236173,
+      260,
+      38713
+     ],
+     [
+      126880,
+      142876,
+      9342,
+      62221
+     ],
+     [
+      218087,
+      144268,
+      6260,
+      1541
+     ],
+     [
+      159191,
+      205127,
+      2956,
+      27236
+     ],
+     [
+      135472,
+      241425,
+      498,
+      7694
+     ],
+     [
+      102056,
+      63814,
+      7874,
+      51211
+     ],
+     [
+      246560,
+      247247,
+      5540,
+      59471
+     ],
+     [
+      138699,
+      81327,
+      3032,
+      59315
+     ],
+     [
+      122606,
+      198669,
+      6487,
+      55317
+     ],
+     [
+      206370,
+      192764,
+      5496,
+      46573
+     ],
+     [
+      154072,
+      131586,
+      9167,
+      24177
+     ],
+     [
+      248085,
+      151110,
+      6630,
+      19597
+     ],
+     [
+      202163,
+      78869,
+      2826,
+      3014
+     ],
+     [
+      206588,
+      205002,
+      4630,
+      2643
+     ],
+     [
+      159003,
+      105004,
+      7586,
+      29426
+     ]
+    ],
+    "register_faults": 5,
+    "tag_calibration": [
+     [
+      27681,
+      5390
+     ],
+     [
+      21872,
+      21876
+     ],
+     [
+      3636,
+      10646
+     ],
+     [
+      11206,
+      896
+     ],
+     [
+      21590,
+      50117
+     ],
+     [
+      56634,
+      63161
+     ],
+     [
+      58773,
+      19290
+     ],
+     [
+      47425,
+      47577
+     ],
+     [
+      27312,
+      63266
+     ],
+     [
+      32943,
+      54455
+     ],
+     [
+      61815,
+      60990
+     ],
+     [
+      64156,
+      49750
+     ],
+     [
+      65241,
+      19176
+     ],
+     [
+      15673,
+      37077
+     ],
+     [
+      50372,
+      57980
+     ]
+    ],
+    "tag_faults": 3,
+    "prime_interval": [
+     65000,
+     66000
+    ]
+   }
+  },
+  {
+   "name": "mirrors.json",
+   "json": {
+    "rows": [
+     {
+      "tag": 48865,
+      "pair": [
+       29057,
+       47941
+      ]
+     },
+     {
+      "tag": 59055,
+      "pair": [
+       18245,
+       61785
+      ]
+     },
+     {
+      "tag": 15622,
+      "pair": [
+       64064,
+       64994
+      ]
+     },
+     {
+      "tag": 60968,
+      "pair": [
+       32845,
+       24403
+      ]
+     },
+     {
+      "tag": 16785,
+      "pair": [
+       22970,
+       14400
+      ]
+     },
+     {
+      "tag": 28665,
+      "pair": [
+       16235,
+       21530
+      ]
+     },
+     {
+      "tag": 15245,
+      "pair": [
+       53166,
+       62160
+      ]
+     },
+     {
+      "tag": 56979,
+      "pair": [
+       33908,
+       30926
+      ]
+     },
+     {
+      "tag": 13189,
+      "pair": [
+       52254,
+       56301
+      ]
+     },
+     {
+      "tag": 8083,
+      "pair": [
+       36681,
+       58456
+      ]
+     },
+     {
+      "tag": 15684,
+      "pair": [
+       42129,
+       48847
+      ]
+     },
+     {
+      "tag": 61555,
+      "pair": [
+       4156,
+       45101
+      ]
+     },
+     {
+      "tag": 59610,
+      "pair": [
+       37292,
+       35588
+      ]
+     },
+     {
+      "tag": 41749,
+      "pair": [
+       53820,
+       11024
+      ]
+     },
+     {
+      "tag": 30739,
+      "pair": [
+       11704,
+       17735
+      ]
+     },
+     {
+      "tag": 17344,
+      "pair": [
+       56018,
+       45609
+      ]
+     },
+     {
+      "tag": 50379,
+      "pair": [
+       49531,
+       3169
+      ]
+     },
+     {
+      "tag": 59896,
+      "pair": [
+       28982,
+       22697
+      ]
+     },
+     {
+      "tag": 59782,
+      "pair": [
+       11731,
+       14591
+      ]
+     },
+     {
+      "tag": 43099,
+      "pair": [
+       15834,
+       50011
+      ]
+     },
+     {
+      "tag": 47401,
+      "pair": [
+       54355,
+       24233
+      ]
+     },
+     {
+      "tag": 45904,
+      "pair": [
+       52442,
+       18766
+      ]
+     },
+     {
+      "tag": 19357,
+      "pair": [
+       46180,
+       21521
+      ]
+     },
+     {
+      "tag": 33059,
+      "pair": [
+       24159,
+       17360
+      ]
+     },
+     {
+      "tag": 58208,
+      "pair": [
+       11345,
+       15632
+      ]
+     },
+     {
+      "tag": 19368,
+      "pair": [
+       57639,
+       43937
+      ]
+     },
+     {
+      "tag": 25314,
+      "pair": [
+       37157,
+       24305
+      ]
+     },
+     {
+      "tag": 1340,
+      "pair": [
+       35128,
+       33276
+      ]
+     },
+     {
+      "tag": 45399,
+      "pair": [
+       1523,
+       26100
+      ]
+     },
+     {
+      "tag": 26225,
+      "pair": [
+       7116,
+       35756
+      ]
+     },
+     {
+      "tag": 22376,
+      "pair": [
+       65442,
+       11789
+      ]
+     },
+     {
+      "tag": 52217,
+      "pair": [
+       48226,
+       21334
+      ]
+     },
+     {
+      "tag": 7794,
+      "pair": [
+       12457,
+       11346
+      ]
+     },
+     {
+      "tag": 39556,
+      "pair": [
+       52830,
+       19332
+      ]
+     },
+     {
+      "tag": 16958,
+      "pair": [
+       60088,
+       41466
+      ]
+     },
+     {
+      "tag": 26235,
+      "pair": [
+       35650,
+       51670
+      ]
+     },
+     {
+      "tag": 40791,
+      "pair": [
+       55518,
+       60049
+      ]
+     },
+     {
+      "tag": 50132,
+      "pair": [
+       59341,
+       49545
+      ]
+     }
+    ],
+    "degree": 8,
+    "corrupted_pairs": 8
+   }
+  }
+ ]
+}

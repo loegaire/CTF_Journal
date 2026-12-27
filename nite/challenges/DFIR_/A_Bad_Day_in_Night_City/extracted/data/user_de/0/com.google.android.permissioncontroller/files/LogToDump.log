@@ -1,0 +1,20 @@
+1796126294585 PermissionEventCleanupJobService:i No existing job, scheduling a new one 
+1796126294598 PermissionStorageTimeChangeReceiver:d systemTimeSnapshot set to 1796126294598 
+1796126294598 PermissionStorageTimeChangeReceiver:d realtimeSnapshot set to 26806 
+1796126299978 PermissionEventCleanupJobService:i onStartJob 
+1796126299981 BasePermissionEventStorage:d 0 old permission events removed 
+1796129936570 PermissionEventCleanupJobService:i Job already scheduled. 
+1796129936592 PermissionStorageTimeChangeReceiver:d systemTimeSnapshot set to 1796129936592 
+1796129936592 PermissionStorageTimeChangeReceiver:d realtimeSnapshot set to 3668799 
+1796131366548 PermissionEventCleanupJobService:i Job already scheduled. 
+1796131366549 PermissionStorageTimeChangeReceiver:d Time changed by 157 seconds 
+1796131366550 PermissionStorageTimeChangeReceiver:d systemTimeSnapshot set to 1796131366549 
+1796131366550 PermissionStorageTimeChangeReceiver:d realtimeSnapshot set to 4940760 
+1796131371708 PermissionStorageTimeChangeReceiver:d systemTimeSnapshot set to 1796131371708 
+1796131371709 PermissionStorageTimeChangeReceiver:d realtimeSnapshot set to 4945919 
+1796132074998 PermissionEventCleanupJobService:i Job already scheduled. 
+1796132075004 PermissionStorageTimeChangeReceiver:d systemTimeSnapshot set to 1796132075004 
+1796132075004 PermissionStorageTimeChangeReceiver:d realtimeSnapshot set to 5649215 
+1796132417206 PermissionEventCleanupJobService:i Job already scheduled. 
+1796132417208 PermissionStorageTimeChangeReceiver:d systemTimeSnapshot set to 1796132417208 
+1796132417208 PermissionStorageTimeChangeReceiver:d realtimeSnapshot set to 5991419 

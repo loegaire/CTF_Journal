@@ -1,0 +1,16 @@
+paths 43490 workers 48
+progress 3000/43490 40.1s hits=0 errs=1
+progress 6000/43490 115.7s hits=0 errs=8
+progress 9000/43490 190.8s hits=0 errs=13
+progress 12000/43490 249.9s hits=0 errs=15
+progress 15000/43490 331.6s hits=0 errs=17
+progress 18000/43490 412.8s hits=0 errs=23
+progress 21000/43490 501.0s hits=0 errs=26
+progress 24000/43490 579.3s hits=0 errs=28
+progress 27000/43490 659.6s hits=0 errs=31
+progress 30000/43490 759.9s hits=0 errs=36
+progress 33000/43490 857.7s hits=0 errs=39
+progress 36000/43490 952.8s hits=0 errs=44
+progress 39000/43490 1050.7s hits=0 errs=46
+progress 42000/43490 1138.0s hits=0 errs=51
+DONE 43490 hits 0 errs 52 in 1195.1

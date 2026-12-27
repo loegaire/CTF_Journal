@@ -1,0 +1,1 @@
+{"id":"A11","record":"Common monic factor","specification":"Find the monic greatest common divisor of the two constant-first polynomials over F257. Return constant-first coefficients.","observations":{"p":257,"A":[88,152,56,219,247,18,72,194,253,25,206,8,225,220,83],"B":[66,210,95,36,119,215,93,235,112,84,123,53,199,3,177,117]}}

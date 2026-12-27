@@ -1,0 +1,494 @@
+{
+ "text": "Enter game text | Rule 9 | Rule 8 | Rule 7 | Rule 6 | Rule 5 | Rule 4 | Rule 3 | Rule 2 | Rule 1",
+ "value": "goSanityCheck2026\u20b8\u20be9999993JunePreacher",
+ "rules": [
+  {
+   "id": "Rule 9",
+   "passed": false,
+   "body": "Rule 9",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 8",
+   "passed": true,
+   "body": "Rule 8",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 7",
+   "passed": true,
+   "body": "Rule 7",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 6",
+   "passed": true,
+   "body": "Rule 6",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 5",
+   "passed": true,
+   "body": "Rule 5",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 4",
+   "passed": true,
+   "body": "Rule 4",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 3",
+   "passed": true,
+   "body": "Rule 3",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 2",
+   "passed": true,
+   "body": "Rule 2",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  },
+  {
+   "id": "Rule 1",
+   "passed": true,
+   "body": "Rule 1",
+   "imgs": [
+    "rule-prompt-img"
+   ],
+   "selects": []
+  }
+ ],
+ "buttons": [],
+ "inputs": [
+  {
+   "id": "entry",
+   "cls": "password-input",
+   "value": "goSanityCheck2026\u20b8\u20be9999993JunePreacher"
+  }
+ ],
+ "svgs": 0,
+ "signTexts": []
+}
+SAVED: [{"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_02_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_03_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_04_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_05_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_06_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_07_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_08_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_09_rule-prompt-img.png", "cls": "rule-prompt-img"}, {"file": "/home/thinh/ctf/bypassctf/scratch/s3rules/s_48_10_rule-prompt-img.png", "cls": "rule-prompt-img"}]
+[22:18:20] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:18:20] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:18:20] action err: 'Keyboard' object has no attribute 'insertText'
+[22:18:24] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:18:24] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:18:24] action err: 'Keyboard' object has no attribute 'insertText'
+[22:18:28] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:18:28] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:18:28] action err: 'Keyboard' object has no attribute 'insertText'
+[22:18:32] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:18:32] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:18:32] action err: 'Keyboard' object has no attribute 'insertText'
+[22:18:36] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:18:36] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:18:36] action err: 'Keyboard' object has no attribute 'insertText'
+[22:18:40] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:18:40] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:18:40] action err: 'Keyboard' object has no attribute 'insertText'
+[22:18:44] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:18:44] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:18:44] action err: 'Keyboard' object has no attribute 'insertText'
+[22:18:48] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:18:48] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:18:48] action err: 'Keyboard' object has no attribute 'insertText'
+[22:18:52] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:18:52] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:18:52] action err: 'Keyboard' object has no attribute 'insertText'
+[22:18:56] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:18:56] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:18:56] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:00] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:00] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:00] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:04] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:04] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:04] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:08] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:08] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:08] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:12] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:12] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:12] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:16] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:16] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:16] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:20] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:20] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:20] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:24] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:24] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:24] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:28] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:28] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:28] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:32] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:32] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:32] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:36] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:36] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:36] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:40] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:40] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:40] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:44] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:44] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:44] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:48] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:48] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:48] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:52] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:52] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:52] action err: 'Keyboard' object has no attribute 'insertText'
+[22:19:56] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:19:56] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:19:56] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:00] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:00] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:00] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:04] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:04] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:04] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:08] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:08] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:08] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:12] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:12] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:12] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:16] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:16] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:16] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:20] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:20] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:20] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:24] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:24] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:24] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:28] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:28] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:28] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:32] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:32] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:32] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:36] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:36] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:36] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:40] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:40] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:40] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:44] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:44] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:44] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:48] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:48] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:48] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:52] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:52] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:52] action err: 'Keyboard' object has no attribute 'insertText'
+[22:20:56] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:20:56] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:20:56] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:00] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:00] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:00] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:04] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:04] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:04] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:08] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:08] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:08] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:12] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:12] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:12] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:16] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:16] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:16] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:20] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:20] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:20] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:24] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:24] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:24] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:28] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:28] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:28] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:32] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:32] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:32] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:36] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:36] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:36] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:40] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:40] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:40] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:44] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:44] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:44] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:48] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:48] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:48] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:52] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:52] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:52] action err: 'Keyboard' object has no attribute 'insertText'
+[22:21:56] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:21:56] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:21:56] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:00] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:00] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:00] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:04] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:04] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:04] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:08] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:08] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:08] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:12] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:12] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:12] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:16] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:16] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:16] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:20] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:20] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:20] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:24] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:24] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:24] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:28] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:28] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:28] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:32] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:32] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:32] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:36] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:36] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:36] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:40] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:40] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:40] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:44] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:44] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:44] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:48] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:48] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:48] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:52] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:52] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:52] action err: 'Keyboard' object has no attribute 'insertText'
+[22:22:56] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:22:56] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:22:56] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:01] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:01] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:01] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:05] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:05] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:05] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:09] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:09] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:09] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:13] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:13] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:13] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:17] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:17] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:17] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:21] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:21] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:21] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:25] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:25] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:25] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:29] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:29] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:29] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:33] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:33] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:33] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:37] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:37] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:37] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:41] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:41] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:41] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:45] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:45] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:45] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:49] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:49] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:49] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:53] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:53] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:53] action err: 'Keyboard' object has no attribute 'insertText'
+[22:23:57] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:23:57] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:23:57] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:01] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:01] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:01] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:05] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:05] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:05] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:09] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:09] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:09] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:13] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:13] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:13] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:17] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:17] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:17] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:21] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:21] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:21] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:25] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:25] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:25] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:29] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:29] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:29] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:33] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:33] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:33] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:37] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:37] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:37] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:41] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:41] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:41] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:45] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:45] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:45] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:49] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:49] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:49] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:53] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:53] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:53] action err: 'Keyboard' object has no attribute 'insertText'
+[22:24:57] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:24:57] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:24:57] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:01] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:01] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:01] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:05] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:05] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:05] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:09] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:09] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:09] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:13] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:13] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:13] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:17] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:17] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:17] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:21] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:21] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:21] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:25] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:25] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:25] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:29] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:29] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:29] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:33] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:33] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:33] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:37] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:37] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:37] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:41] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:41] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:41] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:45] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:45] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:45] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:49] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:49] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:49] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:53] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:53] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:53] action err: 'Keyboard' object has no attribute 'insertText'
+[22:25:57] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:25:57] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:25:57] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:01] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:01] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:01] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:05] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:05] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:05] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:09] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:09] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:09] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:13] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:13] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:13] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:17] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:17] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:17] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:21] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:21] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:21] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:25] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:25] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:25] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:29] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:29] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:29] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:33] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:33] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:33] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:37] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:37] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:37] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:41] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:41] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:41] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:45] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:45] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:45] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:49] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:49] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:49] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:53] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:53] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:53] action err: 'Keyboard' object has no attribute 'insertText'
+[22:26:57] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:26:57] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:26:57] action err: 'Keyboard' object has no attribute 'insertText'
+[22:27:01] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:27:01] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:27:01] action err: 'Keyboard' object has no attribute 'insertText'
+[22:27:05] Rule 9: 'The Roman numerals in your password must multiply to 35.'
+[22:27:05] roman: replacing 'C' (p 100 -> 1) with -VII-V
+[22:27:05] action err: 'Keyboard' object has no attribute 'insertText'

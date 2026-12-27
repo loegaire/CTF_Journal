@@ -1,0 +1,11 @@
+HTTP/2 400 
+content-type: application/json
+vary: Cookie
+x-cloud-trace-context: 3f55ac85663e006bf246483bda3b2617
+date: Wed, 02 Dec 2026 16:07:45 GMT
+server: Google Frontend
+content-length: 53
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000
+
+{"error":"Database error: near \")\": syntax error"}

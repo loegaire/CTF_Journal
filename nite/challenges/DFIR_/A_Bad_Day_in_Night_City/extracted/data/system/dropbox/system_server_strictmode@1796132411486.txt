@@ -1,0 +1,17 @@
+SystemUptimeMs: 5985696
+Process: unknown
+Build: google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.043/12960925:userdebug/dev-keys
+System-App: true
+Uptime-Millis: 5985696
+
+android.os.strictmode.LeakedClosableViolation: A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks. Callsite: release
+	at android.os.StrictMode$AndroidCloseGuardReporter.report(StrictMode.java:2016)
+	at dalvik.system.CloseGuard.warnIfOpen(CloseGuard.java:338)
+	at android.view.SurfaceControl.finalize(SurfaceControl.java:1543)
+	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:370)
+	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:350)
+	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:322)
+	at java.lang.Daemons$Daemon.run(Daemons.java:131)
+	at java.lang.Thread.run(Thread.java:1012)
+
+A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks. Callsite: release

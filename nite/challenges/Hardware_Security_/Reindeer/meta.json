@@ -1,0 +1,16 @@
+{
+  "id": 26,
+  "name": "Reindeer",
+  "category": "Hardware Security",
+  "value": 500,
+  "description": "A device loads a profile record for each request and tags it with a per-profile key.<br>Wrap the keys in hex inside <code>nite{}</code> for the flag.<br>\nExample: <code>nite{0123456789abcd}</code><br>\n\n<p style=\"color: #ffcc00;\">Author: v1truv1an, vikaran</p>\n",
+  "connection_info": null,
+  "files": [
+    "/files/4ea25af0bceb6f1ef4dbad78fa85d03e/handout.zip?token=eyJ1c2VyX2lkIjoyMDIwLCJ0ZWFtX2lkIjo1NTYsImZpbGVfaWQiOjIwfQ.axvuFg.XHbbh9T_-Qkqdm2nCpcGvfCvKvc"
+  ],
+  "tags": [
+    "Hardware Security"
+  ],
+  "hints": [],
+  "solves": 0
+}

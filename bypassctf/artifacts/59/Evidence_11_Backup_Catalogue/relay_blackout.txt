@@ -1,0 +1,2 @@
+Confirmed blackout: 2034-09-17T20:00:00Z
+Only the latest VERIFIED snapshot at or before the confirmed blackout may establish provenance.

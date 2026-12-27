@@ -1,0 +1,67 @@
+[     472ms] Error: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at t5 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:24670)
+    at t9 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:25042)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:99410
+    at iu (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:103867)
+    at ia (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:95223)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91088
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91095
+    at oZ (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91200)
+    at MessagePort.T (http://136.71.2.216:6012/_next/static/chunks/23-cbbd9e3af8bf5d6a.js:1:83894)
+[     473ms] Error: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at t5 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:24670)
+    at t9 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:25042)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:99410
+    at iu (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:103867)
+    at ia (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:95223)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91088
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91095
+    at oZ (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91200)
+    at MessagePort.T (http://136.71.2.216:6012/_next/static/chunks/23-cbbd9e3af8bf5d6a.js:1:83894)
+[     473ms] Error: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at t5 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:24670)
+    at t9 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:25042)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:99410
+    at iu (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:103867)
+    at ia (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:95223)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91088
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91095
+    at oZ (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91200)
+    at MessagePort.T (http://136.71.2.216:6012/_next/static/chunks/23-cbbd9e3af8bf5d6a.js:1:83894)
+[     473ms] Error: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at t5 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:24670)
+    at t9 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:25042)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:99410
+    at iu (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:103867)
+    at ia (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:95223)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91088
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91095
+    at oZ (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91200)
+    at MessagePort.T (http://136.71.2.216:6012/_next/static/chunks/23-cbbd9e3af8bf5d6a.js:1:83894)
+[     473ms] Error: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at t5 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:24670)
+    at t9 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:25042)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:99410
+    at iu (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:103867)
+    at ia (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:95223)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91088
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91095
+    at oZ (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91200)
+    at MessagePort.T (http://136.71.2.216:6012/_next/static/chunks/23-cbbd9e3af8bf5d6a.js:1:83894)
+[     473ms] Error: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at t5 (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:24670)
+    at iZ (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:120535)
+    at ia (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:95162)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91088
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91095
+    at oZ (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91200)
+    at MessagePort.T (http://136.71.2.216:6012/_next/static/chunks/23-cbbd9e3af8bf5d6a.js:1:83894)
+[     473ms] Error: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at iZ (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:118349)
+    at ia (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:95162)
+    at http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:94984
+    at il (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:94991)
+    at oJ (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:92347)
+    at oZ (http://136.71.2.216:6012/_next/static/chunks/fd9d1056-be48aeae6e94b8d1.js:1:91766)
+    at MessagePort.T (http://136.71.2.216:6012/_next/static/chunks/23-cbbd9e3af8bf5d6a.js:1:83894)
+[     663ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://136.71.2.216:6012/x:1

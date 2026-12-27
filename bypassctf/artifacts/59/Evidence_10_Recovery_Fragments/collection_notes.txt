@@ -1,0 +1,1 @@
+Recovery service exported alternate candidate byte streams for each fragment index. For the audited bundle and revision, concatenate one candidate from every ascending index, with NO separators. Compare the full reconstruction SHA-256 with the committed journal digest. Keep unmodified file bytes.

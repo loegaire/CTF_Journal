@@ -1,0 +1,17 @@
+{
+  "id": 16,
+  "name": "Monolith",
+  "category": "Cryptography",
+  "value": 50,
+  "description": "I unboxed a weird yellow sphere with a smiley face in my world and it transported me here. Now it won't let me leave until I give it the world seed.<br>\nThe flag is the world seed hex enclosed in <code>nite{...}</code>. Example flag: <code>nite{123456789abcdef0123456789abcdef0}</code><br>\n\n<p style=\"color: #ffcc00;\">Author: goosbo</p>\n",
+  "connection_info": null,
+  "files": [
+    "/files/2c557b90332db56df7ace95cb28ee6de/handout.zip?token=eyJ1c2VyX2lkIjoyMDIwLCJ0ZWFtX2lkIjo1NTYsImZpbGVfaWQiOjE2fQ.axvtiQ.mWdHwgtDsm5GYH1vm4HZuTRvdX8"
+  ],
+  "tags": [
+    "Cryptography",
+    "Reverse Engineering"
+  ],
+  "hints": [],
+  "solves": 80
+}

@@ -1,0 +1,1 @@
+{"id":"A15","record":"Quotient-ring parcel","specification":"A*X=B in F257[t]/(t^17-t-1). Values are constant-first polynomials padded to seventeen coefficients. A is a unit. Return X coefficients.","observations":{"p":257,"A":[46,115,36,29,219,85,11,211,137,5,96,178,197,216,108,254,40],"B":[157,102,139,6,28,63,178,169,244,201,237,106,196,252,46,75,241]}}

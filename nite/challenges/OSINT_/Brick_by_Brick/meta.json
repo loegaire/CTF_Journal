@@ -1,0 +1,14 @@
+{
+  "id": 28,
+  "name": "Brick by Brick",
+  "category": "OSINT",
+  "value": 500,
+  "description": "Atleast kiss the brick before throwing it at me.<br>\n<p style=\"color: #ffcc00;\">Author: Kafka</p>\n",
+  "connection_info": "https://osint.nitectf.com",
+  "files": [],
+  "tags": [
+    "OSINT"
+  ],
+  "hints": [],
+  "solves": 0
+}

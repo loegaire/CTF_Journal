@@ -1,0 +1,122 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+vary: Cookie
+set-cookie: session=.eJyrVirKTFGyUkozMEpJSbFM0U00MjPWNbE0StNNNDa01E1KMzK1MDSzsDS0sFTSUSpOLS7OzM-LR9ED0gLSAdKAor4WANOAGa4.axAyBw.Kgl8-jsrJoph1dbhf7VBuKgHtBU; HttpOnly; Path=/
+x-cloud-trace-context: 7adfcb1ec36e0d25fa9e8a967c401f00
+date: Wed, 02 Dec 2026 14:58:15 GMT
+server: Google Frontend
+content-length: 4627
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Pole Task Tracker - Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script>
+        function initializeSnowflakes() {
+            const snowflakes = document.querySelectorAll('.snowflake');
+            snowflakes.forEach((snowflake) => {
+                // Random horizontal position (0-100%)
+                const randomX = Math.random() * 100;
+                snowflake.style.left = randomX + '%';
+                
+                // Random size between 75% and 200%
+                const randomSize = 0.75 + Math.random() * 1.25;
+                snowflake.style.fontSize = (1.5 * randomSize) + 'em';
+                
+                // Random animation duration (8s to 15s)
+                const randomDuration = 8 + Math.random() * 7;
+                snowflake.style.animationDuration = randomDuration + 's';
+                
+                // Use negative animation delay to make snowflakes appear at random positions initially
+                // This simulates the animation already being in progress
+                const randomDelay = -Math.random() * randomDuration;
+                snowflake.style.animationDelay = randomDelay + 's';
+            });
+        }
+
+        function validateInputLength(input, feedbackId) {
+            const feedback = document.getElementById(feedbackId);
+            if (input.value.length > 20) {
+                feedback.textContent = "Maximum 20 characters allowed.";
+                feedback.style.color = "red";
+            } else {
+                feedback.textContent = "";
+            }
+        }
+
+        function validateAlphanumeric(input, feedbackId) {
+            const feedback = document.getElementById(feedbackId);
+            const alphanumericRegex = /^[a-zA-Z0-9]*$/;
+            if (!alphanumericRegex.test(input.value)) {
+                feedback.textContent = "Only alphanumeric characters are allowed.";
+                feedback.style.color = "red";
+            } else {
+                feedback.textContent = "";
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeSnowflakes();
+
+            const usernameInput = document.getElementById('username');
+            const passwordInput = document.getElementById('password');
+
+            usernameInput.addEventListener('input', () => {
+                validateInputLength(usernameInput, 'username-feedback');
+                validateAlphanumeric(usernameInput, 'username-feedback');
+            });
+
+            passwordInput.addEventListener('input', () => validateInputLength(passwordInput, 'password-feedback'));
+        });
+    </script>
+</head>
+<body>
+    <div class="snowflakes" aria-hidden="true">
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❄</div>
+    </div>
+    <div class="top-bar">
+        <div id="completion-banner" class="completion-banner" role="status" hidden>Thanks for retrieving my TODO list items. Your progress has been saved. You can close this window.</div>
+        <div class="logout-button">
+            <form method="POST" action="/reset">
+                <button type="submit" class="reset-button">Reset</button>
+            </form>
+        </div>
+    </div>
+    <div class="container">
+        <h1>Welcome to the North Pole Task Tracker</h1>
+        <form method="POST" action="/login">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+            <span id="username-feedback"></span>
+            <br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <span id="password-feedback"></span>
+            <br>
+            <button type="submit">Login</button>
+        </form>
+        
+        <p>Don't have an account? <a href="/signup">Sign up here</a></p>
+    </div>
+</body>
+</html>

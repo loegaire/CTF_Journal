@@ -1,0 +1,24 @@
+===== [0] exit 07CC543958EBAAA29E40ACCD03F52C2B10752474
+  ctl: b'250 OK' b'250 OK'
+  exit ip: 192.42.116.116
+  warmup: https://www.google.com/search?q=weather&hl=en&sei=iOYwa5vPLd captcha: True
+  url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fvsrid%3DCLmYyfeA0b6tIBAC | title: https://www.google.com/search?vsrid=CLmYyfeA0b6tIBACGAEiJDUx | len: 888 | cip: 192.42.116.116
+  CAPTCHA
+===== [1] exit 0B0F6499F92B04FBE4614EB132E5EBAC7293A46A
+  ctl: b'250 OK' b'250 OK'
+  exit ip: 192.42.116.116
+  warmup: https://www.google.com/search?q=weather&hl=en&sei=ruYwa-mlBI captcha: True
+  url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fvsrid%3DCOSUqcWbiIHkdRAC | title: https://www.google.com/search?vsrid=COSUqcWbiIHkdRACGAEiJDkx | len: 888 | cip: 192.42.116.116
+  CAPTCHA
+===== [2] exit 11119014A50BE0F311A52FB6536D066C990ADF49
+  ctl: b'250 OK' b'250 OK'
+  exit ip: 192.42.116.116
+  warmup: https://www.google.com/search?q=weather&hl=en&sei=3uYwa8eyOO captcha: True
+  no inp
+===== [3] exit 4722F09F4941067B93B273A8A03F6DAEE162C200
+  ctl: b'250 OK' b'250 OK'
+  exit ip: 192.42.116.55
+  warmup: weather - Google Search captcha: False
+  url: https://www.google.com/search?vsrid=CISI2Zmtgf3hnAEQAhgBIiRjZDVhNzQ1My00Nzg0LTRkMGMtODZmOC1lYjFkMjQy | title: Google Search | len: 6885 | cip: -
+  POSSIBLE RESULTS! head: Skip to main content | Accessibility help | Translate | Sign in | All | Exact matches | Visual matches | Feedback | Search Results | Visual matches | Trip.com | Pracheen Shiv Mandir Jheel ka Pyaau , Bahadurshah Jafarar ... | CupShup | Gumanpura Hoarding in Kota - Rates, Sizes | CupShup | Evendo | Best Bars Near Padmashree Moahmmed Rafi Chowk (Nagpur) | Evendo | Trip.com | Parshuram Park Tickets [2026] - Promos, Prices, Reviews ... | DreamWeddingHub | Geeta Marriage Hall - Wedding Venue in Jaipur | Justdial | Laal Bahadur Shastri Samudayik Bhawan in Subhash Nagar ... | Schools Universe | Kerala Vidhyalayam Higher Secondary School, Chennai 
+DONE {'ok': True}
